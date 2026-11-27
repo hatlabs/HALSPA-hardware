@@ -497,8 +497,7 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508)
-						(xy 1.524 0.508)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -510,8 +509,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508)
-						(xy 1.524 -0.508)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3302)
@@ -710,8 +708,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -721,6 +723,8 @@
 			)
 			(property "Value" "TPD4E05U06DQA"
 				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -730,47 +734,57 @@
 			)
 			(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "4-channel unidirectional ESD protection array, IO to GND, 5.5 V, USON-10. Use the flow-through footprint, where each pin number covers both pads of a pair."
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "ESD protection TVS array"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "USON*2.5x1.0mm*P0.5mm*FlowThrough*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "TPD4E05U06DQA_0_1"
@@ -799,43 +813,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -1.905) (xy 0 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.905) (xy 0 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -3.175) (xy 0.762 -3.175) (xy 0 -1.9049999999999998) (xy -0.762 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.9049999999999998) (xy 0.762 -1.9049999999999998)
+						(xy -0.762 1.905) (xy 0.762 1.905)
 					)
 					(stroke
 						(width 0)
@@ -859,7 +837,43 @@
 				)
 				(polyline
 					(pts
-						(xy -0.762 1.905) (xy 0.762 1.905)
+						(xy -0.762 -1.905) (xy 0.762 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -3.175) (xy 0.762 -3.175) (xy 0 -1.905) (xy -0.762 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.905) (xy 0 0.635)
 					)
 					(stroke
 						(width 0)
@@ -908,6 +922,24 @@
 					)
 				)
 				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "IO3"
@@ -936,24 +968,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1505,8 +1519,7 @@
 			(symbol "+3.3V_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27)
-						(xy 0 2.54)
+						(xy -0.762 1.27) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1518,8 +1531,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0.762 1.27)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -1531,8 +1543,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1647,8 +1658,7 @@
 			(symbol "+5V_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27)
-						(xy 0 2.54)
+						(xy -0.762 1.27) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1660,8 +1670,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0.762 1.27)
+						(xy 0 2.54) (xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -1673,8 +1682,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1789,12 +1797,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -1848,8 +1851,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 124.46)
-			(xy 36.83 124.46)
+			(xy 39.37 124.46) (xy 36.83 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1859,8 +1861,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 74.93)
-			(xy 143.51 74.93)
+			(xy 161.29 74.93) (xy 143.51 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1870,8 +1871,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 133.35)
-			(xy 38.1 133.35)
+			(xy 36.83 133.35) (xy 38.1 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1881,8 +1881,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 123.19)
-			(xy 38.1 121.92)
+			(xy 38.1 123.19) (xy 38.1 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1892,8 +1891,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 69.85)
-			(xy 143.51 69.85)
+			(xy 148.59 69.85) (xy 143.51 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1903,8 +1901,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 161.29)
-			(xy 38.1 160.02)
+			(xy 38.1 161.29) (xy 38.1 160.02)
 		)
 		(stroke
 			(width 0)
@@ -1914,8 +1911,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 128.27)
-			(xy 53.34 127)
+			(xy 53.34 128.27) (xy 53.34 127)
 		)
 		(stroke
 			(width 0)
@@ -1925,8 +1921,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 157.48)
-			(xy 52.07 157.48)
+			(xy 53.34 157.48) (xy 52.07 157.48)
 		)
 		(stroke
 			(width 0)
@@ -1936,8 +1931,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 152.4)
-			(xy 52.07 152.4)
+			(xy 53.34 152.4) (xy 52.07 152.4)
 		)
 		(stroke
 			(width 0)
@@ -1947,8 +1941,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 123.19)
-			(xy 53.34 123.19)
+			(xy 54.61 123.19) (xy 53.34 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1958,8 +1951,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 121.92)
-			(xy 52.07 121.92)
+			(xy 53.34 121.92) (xy 52.07 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1969,8 +1961,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 158.75)
-			(xy 53.34 157.48)
+			(xy 53.34 158.75) (xy 53.34 157.48)
 		)
 		(stroke
 			(width 0)
@@ -1980,8 +1971,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 128.27)
-			(xy 53.34 128.27)
+			(xy 54.61 128.27) (xy 53.34 128.27)
 		)
 		(stroke
 			(width 0)
@@ -1991,8 +1981,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 49.53)
-			(xy 135.89 59.69)
+			(xy 135.89 49.53) (xy 135.89 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2002,8 +1991,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 156.21)
-			(xy 53.34 154.94)
+			(xy 53.34 156.21) (xy 53.34 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2013,8 +2001,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 158.75)
-			(xy 38.1 158.75)
+			(xy 36.83 158.75) (xy 38.1 158.75)
 		)
 		(stroke
 			(width 0)
@@ -2024,8 +2011,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 154.94)
-			(xy 36.83 154.94)
+			(xy 39.37 154.94) (xy 36.83 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2035,8 +2021,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 72.39)
-			(xy 180.34 72.39)
+			(xy 162.56 72.39) (xy 180.34 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2046,8 +2031,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 77.47)
-			(xy 123.19 77.47)
+			(xy 118.11 77.47) (xy 123.19 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2057,8 +2041,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 163.83)
-			(xy 53.34 163.83)
+			(xy 54.61 163.83) (xy 53.34 163.83)
 		)
 		(stroke
 			(width 0)
@@ -2068,8 +2051,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 132.08)
-			(xy 39.37 132.08)
+			(xy 38.1 132.08) (xy 39.37 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2079,8 +2061,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 87.63)
-			(xy 123.19 87.63)
+			(xy 118.11 87.63) (xy 123.19 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2090,8 +2071,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 158.75)
-			(xy 53.34 158.75)
+			(xy 54.61 158.75) (xy 53.34 158.75)
 		)
 		(stroke
 			(width 0)
@@ -2101,8 +2081,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 82.55)
-			(xy 97.79 82.55)
+			(xy 85.09 82.55) (xy 97.79 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2112,8 +2091,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 87.63)
-			(xy 143.51 87.63)
+			(xy 167.64 87.63) (xy 143.51 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2123,8 +2101,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 153.67)
-			(xy 38.1 152.4)
+			(xy 38.1 153.67) (xy 38.1 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2134,8 +2111,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 127)
-			(xy 39.37 127)
+			(xy 38.1 127) (xy 39.37 127)
 		)
 		(stroke
 			(width 0)
@@ -2145,8 +2121,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 87.63)
-			(xy 180.34 87.63)
+			(xy 175.26 87.63) (xy 180.34 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2156,8 +2131,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 154.94)
-			(xy 52.07 154.94)
+			(xy 53.34 154.94) (xy 52.07 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2167,8 +2141,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 133.35)
-			(xy 38.1 132.08)
+			(xy 38.1 133.35) (xy 38.1 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2178,8 +2151,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 162.56)
-			(xy 52.07 162.56)
+			(xy 53.34 162.56) (xy 52.07 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2189,8 +2161,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 82.55)
-			(xy 143.51 82.55)
+			(xy 154.94 82.55) (xy 143.51 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2200,8 +2171,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 163.83)
-			(xy 38.1 162.56)
+			(xy 38.1 163.83) (xy 38.1 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2211,8 +2181,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 129.54)
-			(xy 39.37 129.54)
+			(xy 38.1 129.54) (xy 39.37 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2222,8 +2191,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 77.47)
-			(xy 180.34 77.47)
+			(xy 175.26 77.47) (xy 180.34 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2233,8 +2201,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 74.93)
-			(xy 104.14 74.93)
+			(xy 85.09 74.93) (xy 104.14 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2244,8 +2211,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 35.56)
-			(xy 135.89 49.53)
+			(xy 135.89 35.56) (xy 135.89 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2255,8 +2221,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 153.67)
-			(xy 53.34 152.4)
+			(xy 53.34 153.67) (xy 53.34 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2266,8 +2231,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 87.63)
-			(xy 110.49 87.63)
+			(xy 85.09 87.63) (xy 110.49 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2277,8 +2241,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 157.48)
-			(xy 39.37 157.48)
+			(xy 38.1 157.48) (xy 39.37 157.48)
 		)
 		(stroke
 			(width 0)
@@ -2288,8 +2251,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 72.39)
-			(xy 97.79 72.39)
+			(xy 85.09 72.39) (xy 97.79 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2299,8 +2261,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 158.75)
-			(xy 38.1 157.48)
+			(xy 38.1 158.75) (xy 38.1 157.48)
 		)
 		(stroke
 			(width 0)
@@ -2310,8 +2271,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 85.09)
-			(xy 123.19 85.09)
+			(xy 111.76 85.09) (xy 123.19 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2321,8 +2281,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 69.85)
-			(xy 91.44 69.85)
+			(xy 85.09 69.85) (xy 91.44 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2332,8 +2291,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 128.27)
-			(xy 38.1 128.27)
+			(xy 36.83 128.27) (xy 38.1 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2343,8 +2301,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 152.4)
-			(xy 39.37 152.4)
+			(xy 38.1 152.4) (xy 39.37 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2354,8 +2311,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 82.55)
-			(xy 180.34 82.55)
+			(xy 162.56 82.55) (xy 180.34 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2365,8 +2321,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 67.31)
-			(xy 123.19 57.15)
+			(xy 123.19 67.31) (xy 123.19 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2376,8 +2331,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 49.53)
-			(xy 140.97 49.53)
+			(xy 135.89 49.53) (xy 140.97 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2387,8 +2341,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 123.19)
-			(xy 38.1 123.19)
+			(xy 36.83 123.19) (xy 38.1 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2398,8 +2351,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 72.39)
-			(xy 123.19 72.39)
+			(xy 105.41 72.39) (xy 123.19 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2409,8 +2361,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 49.53)
-			(xy 120.65 49.53)
+			(xy 118.11 49.53) (xy 120.65 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2420,8 +2371,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 85.09)
-			(xy 143.51 85.09)
+			(xy 161.29 85.09) (xy 143.51 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2431,8 +2381,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 127)
-			(xy 52.07 127)
+			(xy 53.34 127) (xy 52.07 127)
 		)
 		(stroke
 			(width 0)
@@ -2442,8 +2391,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 35.56)
-			(xy 130.81 49.53)
+			(xy 130.81 35.56) (xy 130.81 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2453,8 +2401,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 160.02)
-			(xy 54.61 160.02)
+			(xy 52.07 160.02) (xy 54.61 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2464,8 +2411,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 85.09)
-			(xy 180.34 85.09)
+			(xy 168.91 85.09) (xy 180.34 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2475,8 +2421,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 69.85)
-			(xy 123.19 69.85)
+			(xy 99.06 69.85) (xy 123.19 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2486,8 +2431,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 162.56)
-			(xy 39.37 162.56)
+			(xy 38.1 162.56) (xy 39.37 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2497,8 +2441,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 160.02)
-			(xy 39.37 160.02)
+			(xy 38.1 160.02) (xy 39.37 160.02)
 		)
 		(stroke
 			(width 0)
@@ -2508,8 +2451,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 49.53)
-			(xy 148.59 49.53)
+			(xy 146.05 49.53) (xy 148.59 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2519,8 +2461,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 57.15)
-			(xy 130.81 59.69)
+			(xy 130.81 57.15) (xy 130.81 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2530,8 +2471,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 85.09)
-			(xy 104.14 85.09)
+			(xy 85.09 85.09) (xy 104.14 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2541,8 +2481,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 123.19)
-			(xy 53.34 121.92)
+			(xy 53.34 123.19) (xy 53.34 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2552,8 +2491,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 72.39)
-			(xy 143.51 72.39)
+			(xy 154.94 72.39) (xy 143.51 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2563,8 +2501,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 129.54)
-			(xy 54.61 129.54)
+			(xy 52.07 129.54) (xy 54.61 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2574,8 +2511,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 82.55)
-			(xy 123.19 82.55)
+			(xy 105.41 82.55) (xy 123.19 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2585,8 +2521,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 130.81)
-			(xy 38.1 130.81)
+			(xy 36.83 130.81) (xy 38.1 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2596,8 +2531,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 77.47)
-			(xy 143.51 77.47)
+			(xy 167.64 77.47) (xy 143.51 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2607,8 +2541,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 132.08)
-			(xy 52.07 132.08)
+			(xy 53.34 132.08) (xy 52.07 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2618,8 +2551,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 80.01)
-			(xy 180.34 80.01)
+			(xy 156.21 80.01) (xy 180.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2629,8 +2561,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 133.35)
-			(xy 53.34 133.35)
+			(xy 54.61 133.35) (xy 53.34 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2640,8 +2571,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 80.01)
-			(xy 123.19 80.01)
+			(xy 99.06 80.01) (xy 123.19 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2651,8 +2581,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 133.35)
-			(xy 53.34 132.08)
+			(xy 53.34 133.35) (xy 53.34 132.08)
 		)
 		(stroke
 			(width 0)
@@ -2662,8 +2591,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 124.46)
-			(xy 52.07 124.46)
+			(xy 53.34 124.46) (xy 52.07 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2673,8 +2601,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 125.73)
-			(xy 53.34 124.46)
+			(xy 53.34 125.73) (xy 53.34 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2684,8 +2611,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 156.21)
-			(xy 53.34 156.21)
+			(xy 54.61 156.21) (xy 53.34 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2695,8 +2621,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 80.01)
-			(xy 91.44 80.01)
+			(xy 85.09 80.01) (xy 91.44 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2706,8 +2631,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 128.27)
-			(xy 38.1 127)
+			(xy 38.1 128.27) (xy 38.1 127)
 		)
 		(stroke
 			(width 0)
@@ -2717,8 +2641,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 153.67)
-			(xy 53.34 153.67)
+			(xy 54.61 153.67) (xy 53.34 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2728,8 +2651,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 74.93)
-			(xy 180.34 74.93)
+			(xy 168.91 74.93) (xy 180.34 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2739,8 +2661,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 153.67)
-			(xy 38.1 153.67)
+			(xy 36.83 153.67) (xy 38.1 153.67)
 		)
 		(stroke
 			(width 0)
@@ -2750,8 +2671,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 49.53)
-			(xy 130.81 57.15)
+			(xy 130.81 49.53) (xy 130.81 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2761,8 +2681,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 80.01)
-			(xy 143.51 80.01)
+			(xy 148.59 80.01) (xy 143.51 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2772,8 +2691,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 57.15)
-			(xy 130.81 57.15)
+			(xy 123.19 57.15) (xy 130.81 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2783,8 +2701,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 163.83)
-			(xy 53.34 162.56)
+			(xy 53.34 163.83) (xy 53.34 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2794,8 +2711,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 161.29)
-			(xy 38.1 161.29)
+			(xy 36.83 161.29) (xy 38.1 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2805,8 +2721,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 125.73)
-			(xy 53.34 125.73)
+			(xy 54.61 125.73) (xy 53.34 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2816,8 +2731,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 77.47)
-			(xy 110.49 77.47)
+			(xy 85.09 77.47) (xy 110.49 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2827,8 +2741,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 69.85)
-			(xy 180.34 69.85)
+			(xy 156.21 69.85) (xy 180.34 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2838,8 +2751,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 49.53)
-			(xy 130.81 49.53)
+			(xy 125.73 49.53) (xy 130.81 49.53)
 		)
 		(stroke
 			(width 0)
@@ -2849,8 +2761,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 130.81)
-			(xy 38.1 129.54)
+			(xy 38.1 130.81) (xy 38.1 129.54)
 		)
 		(stroke
 			(width 0)
@@ -2860,8 +2771,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 121.92)
-			(xy 39.37 121.92)
+			(xy 38.1 121.92) (xy 39.37 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2871,8 +2781,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 74.93)
-			(xy 123.19 74.93)
+			(xy 111.76 74.93) (xy 123.19 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2882,14 +2791,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 163.83)
-			(xy 38.1 163.83)
+			(xy 36.83 163.83) (xy 38.1 163.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ffe8235b-9e39-460b-8985-ec8017dad80a")
+	)
+	(label "Ac5"
+		(at 71.12 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0200ee47-6bd4-494b-b914-3be963876d22")
 	)
 	(label "Bc4"
 		(at 180.34 77.47 0)
@@ -2970,6 +2888,16 @@
 			(justify left bottom)
 		)
 		(uuid "216f3800-f35c-448b-b442-36c1876edfeb")
+	)
+	(label "Ac6"
+		(at 71.12 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "233e1081-b4a7-43e6-9b9a-4c10af0378a0")
 	)
 	(label "A8"
 		(at 121.92 87.63 180)
@@ -3081,6 +3009,16 @@
 		)
 		(uuid "485833c2-8679-41ef-84af-cea17eee294c")
 	)
+	(label "Bc4"
+		(at 71.12 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4bac35e9-19fe-4ff9-8379-d29d5d5a16de")
+	)
 	(label "A2"
 		(at 121.92 72.39 180)
 		(effects
@@ -3090,6 +3028,16 @@
 			(justify right bottom)
 		)
 		(uuid "4c11ef85-0abc-4b72-91c5-54e32c9738e7")
+	)
+	(label "Bc3"
+		(at 71.12 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51a7d808-2599-42e8-a7df-7abc2a46c76a")
 	)
 	(label "Ac1"
 		(at 36.83 123.19 180)
@@ -3151,6 +3099,16 @@
 		)
 		(uuid "7df3b7f4-b635-493b-981a-77fdbe3126b3")
 	)
+	(label "Bc1"
+		(at 71.12 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "862310dc-5bb8-4674-a6ab-9237aa8c0d21")
+	)
 	(label "A1"
 		(at 121.92 69.85 180)
 		(effects
@@ -3211,6 +3169,36 @@
 		)
 		(uuid "a0823f65-9dcd-4098-b2bb-b443a2d567f2")
 	)
+	(label "Bc8"
+		(at 71.12 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a09cddb5-b688-4fc3-a5d1-1a0a0076aa11")
+	)
+	(label "Ac4"
+		(at 71.12 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a39a1fb6-6de0-4320-85bf-839112ac10ae")
+	)
+	(label "Bc5"
+		(at 71.12 163.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a67710bc-022b-499e-948b-9f8466e0ea1c")
+	)
 	(label "Ac6"
 		(at 36.83 130.81 180)
 		(effects
@@ -3220,6 +3208,16 @@
 			(justify right bottom)
 		)
 		(uuid "a8593df9-0033-47bc-888e-125414890738")
+	)
+	(label "Ac8"
+		(at 71.12 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa880d63-4b3e-461f-9ac1-1caea3f4e4cb")
 	)
 	(label "Bc3"
 		(at 180.34 74.93 0)
@@ -3261,6 +3259,16 @@
 		)
 		(uuid "bbd5f43e-c318-4455-b423-1922f89bff26")
 	)
+	(label "Bc2"
+		(at 71.12 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bf7b199e-d978-42d5-8e9f-2d636f94a437")
+	)
 	(label "Bc1"
 		(at 36.83 153.67 180)
 		(effects
@@ -3291,6 +3299,16 @@
 		)
 		(uuid "c2b01961-dc0f-464c-9c6d-5c4e7c957966")
 	)
+	(label "Ac7"
+		(at 71.12 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c7688e74-4f0d-4f4a-8ed1-2f85e64afb05")
+	)
 	(label "Ac8"
 		(at 54.61 133.35 0)
 		(effects
@@ -3310,6 +3328,26 @@
 			(justify right bottom)
 		)
 		(uuid "c77cf1c9-fbaf-41a6-adf9-b1df8139ac9f")
+	)
+	(label "Ac2"
+		(at 71.12 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cac9b20b-1994-4379-a90f-7badc823ef84")
+	)
+	(label "Ac3"
+		(at 71.12 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbb03771-a301-499f-9a5b-c34b559653ff")
 	)
 	(label "Bc8"
 		(at 180.34 87.63 0)
@@ -3331,6 +3369,26 @@
 		)
 		(uuid "cfa89762-910c-4d4c-8a9b-21a74841e3a0")
 	)
+	(label "Ac1"
+		(at 71.12 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1080fc9-f066-4d83-aca5-ba3c480dc811")
+	)
+	(label "Bc7"
+		(at 71.12 168.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d444449a-8890-4493-9f5b-5ca4bedc58ff")
+	)
 	(label "B8"
 		(at 144.78 87.63 0)
 		(effects
@@ -3350,6 +3408,16 @@
 			(justify left bottom)
 		)
 		(uuid "ddc28468-59bd-47b8-b262-5da863256424")
+	)
+	(label "Bc6"
+		(at 71.12 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0deec95-296b-4cb0-8a29-f8aa322e5770")
 	)
 	(label "Bc7"
 		(at 36.83 163.83 180)
@@ -3390,166 +3458,6 @@
 			(justify right bottom)
 		)
 		(uuid "fbc5157a-4da0-43d9-9590-033a86053f93")
-	)
-	(label "Ac1"
-		(at 71.12 110.49 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d1080fc9-f066-4d83-aca5-ba3c480dc811")
-	)
-	(label "Ac2"
-		(at 71.12 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cac9b20b-1994-4379-a90f-7badc823ef84")
-	)
-	(label "Ac3"
-		(at 71.12 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cbb03771-a301-499f-9a5b-c34b559653ff")
-	)
-	(label "Ac4"
-		(at 71.12 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a39a1fb6-6de0-4320-85bf-839112ac10ae")
-	)
-	(label "Ac5"
-		(at 71.12 128.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0200ee47-6bd4-494b-b914-3be963876d22")
-	)
-	(label "Ac6"
-		(at 71.12 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "233e1081-b4a7-43e6-9b9a-4c10af0378a0")
-	)
-	(label "Ac7"
-		(at 71.12 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c7688e74-4f0d-4f4a-8ed1-2f85e64afb05")
-	)
-	(label "Ac8"
-		(at 71.12 135.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "aa880d63-4b3e-461f-9ac1-1caea3f4e4cb")
-	)
-	(label "Bc1"
-		(at 71.12 146.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "862310dc-5bb8-4674-a6ab-9237aa8c0d21")
-	)
-	(label "Bc2"
-		(at 71.12 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bf7b199e-d978-42d5-8e9f-2d636f94a437")
-	)
-	(label "Bc3"
-		(at 71.12 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "51a7d808-2599-42e8-a7df-7abc2a46c76a")
-	)
-	(label "Bc4"
-		(at 71.12 153.67 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4bac35e9-19fe-4ff9-8379-d29d5d5a16de")
-	)
-	(label "Bc5"
-		(at 71.12 163.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a67710bc-022b-499e-948b-9f8466e0ea1c")
-	)
-	(label "Bc6"
-		(at 71.12 166.37 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e0deec95-296b-4cb0-8a29-f8aa322e5770")
-	)
-	(label "Bc7"
-		(at 71.12 168.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d444449a-8890-4493-9f5b-5ca4bedc58ff")
-	)
-	(label "Bc8"
-		(at 71.12 171.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a09cddb5-b688-4fc3-a5d1-1a0a0076aa11")
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -4114,6 +4022,107 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 76.2 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c882e04-8ba2-4fa7-9984-a16ff5b88864")
+		(property "Reference" "U79"
+			(at 80.01 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 80.01 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 76.2 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 76.2 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 76.2 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 76.2 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c80d69e4-34de-4ac6-a53f-1c0edcb048ea")
+		)
+		(pin "2"
+			(uuid "b70ad358-1d8e-45b0-8b92-b5041a1c2408")
+		)
+		(pin "3"
+			(uuid "5a36f2fd-546e-4bbc-867e-d2fee0ea4407")
+		)
+		(pin "4"
+			(uuid "0f42ea10-4546-4cbc-970f-79955677d6bf")
+		)
+		(pin "5"
+			(uuid "d4436571-c4f8-49c7-b41a-8cfbf5fbdac5")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "U79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Logic_LevelTranslator:TXS0108EPW")
 		(at 133.35 77.47 0)
 		(unit 1)
@@ -4478,6 +4487,107 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
 					(reference "R97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 76.2 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "232e8577-cbec-4f2c-89e6-f49acb7a2e96")
+		(property "Reference" "U76"
+			(at 80.01 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 80.01 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a5cf2027-188b-422c-811b-d5c34e80e99e")
+		)
+		(pin "1"
+			(uuid "4dea4fd7-bb87-41d9-b312-b2c021e14654")
+		)
+		(pin "3"
+			(uuid "6c0ca15e-afc7-404d-bf0e-72eb7fc9ca83")
+		)
+		(pin "4"
+			(uuid "336ec660-2d84-4b6d-a6a4-1ecbfa9b4df1")
+		)
+		(pin "5"
+			(uuid "c3ef6cd7-e204-4a96-999b-c93f8982120f")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "U76")
 					(unit 1)
 				)
 			)
@@ -5248,6 +5358,107 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 76.2 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4304b6a7-6777-41d5-bf80-5a857b1f4ba6")
+		(property "Reference" "U78"
+			(at 80.01 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 80.01 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "757cf42c-a1af-46f4-a767-50f5a9f764a4")
+		)
+		(pin "2"
+			(uuid "942a1fcd-172f-4ed8-9966-84d3fb563971")
+		)
+		(pin "3"
+			(uuid "64304ac9-fc19-469b-83b3-616ed9606700")
+		)
+		(pin "4"
+			(uuid "4d91eff9-3e2c-4175-b4be-93592c5d71e0")
+		)
+		(pin "5"
+			(uuid "3730f2f6-7de3-4860-9ee9-19ba35d468cc")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "U78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 152.4 80.01 90)
 		(unit 1)
@@ -5551,6 +5762,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 71.12 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "985eda10-a9e9-48a5-9e82-f1d3381ca5b5")
+		(property "Reference" "#PWR0411"
+			(at 71.12 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51410de9-e540-4878-a879-009bc1f96a26")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "#PWR0411")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 152.4 69.85 90)
 		(unit 1)
@@ -5646,6 +5934,83 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
 					(reference "R100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0c0c236-c142-460e-9260-c1d3f9656693")
+		(property "Reference" "#PWR0408"
+			(at 71.12 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2296ea08-086c-4c21-a30a-576105409867")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "#PWR0408")
 					(unit 1)
 				)
 			)
@@ -5827,6 +6192,83 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
 					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9afb054-87ba-4440-9a2a-333a25f31b92")
+		(property "Reference" "#PWR0409"
+			(at 71.12 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "629d2fa3-6f46-4dd6-a7a3-aa0cece99dd1")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "#PWR0409")
 					(unit 1)
 				)
 			)
@@ -6120,6 +6562,83 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
 					(reference "J35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d07e44f8-0d97-4a59-825d-7719c4b8be73")
+		(property "Reference" "#PWR0410"
+			(at 71.12 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a49f6e6d-488e-483c-858b-324f637602aa")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
@@ -6520,146 +7039,19 @@
 	)
 	(symbol
 		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 76.2 115.57 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "232e8577-cbec-4f2c-89e6-f49acb7a2e96")
-		(property "Reference" "U76"
-			(at 80.01 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 80.01 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 76.2 115.57 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 76.2 115.57 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 76.2 115.57 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 76.2 115.57 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "U76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 71.12 120.65 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b0c0c236-c142-460e-9260-c1d3f9656693")
-		(property "Reference" "#PWR0408"
-			(at 71.12 127 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 120.65 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 120.65 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 120.65 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "#PWR0408")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
 		(at 76.2 133.35 0)
 		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffb3602b-5440-486f-9694-2c9674a6e3bc")
 		(property "Reference" "U77"
 			(at 80.01 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6669,6 +7061,8 @@
 		)
 		(property "Value" "TPD4E05U06DQAR"
 			(at 80.01 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6679,6 +7073,8 @@
 		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
 			(at 76.2 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6688,6 +7084,8 @@
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
 			(at 76.2 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6697,6 +7095,8 @@
 		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
 			(at 76.2 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6706,341 +7106,33 @@
 		(property "LCSC" "C22390021"
 			(at 76.2 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "f1e3ae9d-441d-4d70-b6dc-9047943742a9")
+		)
+		(pin "2"
+			(uuid "b8904f33-daac-4ca6-a5b8-85fb73779600")
+		)
+		(pin "3"
+			(uuid "e201e431-e17b-4821-9efd-a13713e19078")
+		)
+		(pin "4"
+			(uuid "ab0d9a17-f65d-4b6b-81d7-0b12e1f5d5e7")
+		)
+		(pin "5"
+			(uuid "0cd09bd6-d6e5-454e-9fde-06506210bbf2")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
 					(reference "U77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 71.12 138.43 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c9afb054-87ba-4440-9a2a-333a25f31b92")
-		(property "Reference" "#PWR0409"
-			(at 71.12 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 138.43 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 138.43 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 138.43 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "#PWR0409")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 76.2 151.13 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4304b6a7-6777-41d5-bf80-5a857b1f4ba6")
-		(property "Reference" "U78"
-			(at 80.01 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 80.01 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 76.2 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 76.2 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 76.2 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 76.2 151.13 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "U78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 71.12 156.21 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d07e44f8-0d97-4a59-825d-7719c4b8be73")
-		(property "Reference" "#PWR0410"
-			(at 71.12 162.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 156.21 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "#PWR0410")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 76.2 168.91 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1c882e04-8ba2-4fa7-9984-a16ff5b88864")
-		(property "Reference" "U79"
-			(at 80.01 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 80.01 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 76.2 168.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 76.2 168.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 76.2 168.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 76.2 168.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "U79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 71.12 173.99 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "985eda10-a9e9-48a5-9e82-f1d3381ca5b5")
-		(property "Reference" "#PWR0411"
-			(at 71.12 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 71.12 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 173.99 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/47d24875-8df4-4f2a-9eb7-424cf9f25e0d"
-					(reference "#PWR0411")
 					(unit 1)
 				)
 			)

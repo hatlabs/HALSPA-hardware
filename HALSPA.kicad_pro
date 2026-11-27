@@ -708,6 +708,18 @@
       "/Analog IO/A2_4": [
         "Digital"
       ],
+      "/Analog IO/Analog MUX 1/VDD": [
+        "Power"
+      ],
+      "/Analog IO/Analog MUX 2/VDD": [
+        "Power"
+      ],
+      "/Analog IO/Analog MUX 3/VDD": [
+        "Power"
+      ],
+      "/Analog IO/Analog MUX 4/VDD": [
+        "Power"
+      ],
       "/Analog IO/~{EN_1}": [
         "Digital"
       ],
@@ -1188,7 +1200,7 @@
         "uuid": "7eeba806-440e-4671-bc07-69fe183910a7"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG1-2,#FLG23",
     "variants": []
   },
   "sheets": [
@@ -1351,6 +1363,10 @@
     [
       "cc1ba0fb-a13b-4e22-ab60-a00b505ad8dd",
       "RS-485 2"
+    ],
+    [
+      "8b39b11a-fe78-4846-84e3-ff13436e4cf3",
+      "Control Header"
     ]
   ],
   "text_variables": {},
