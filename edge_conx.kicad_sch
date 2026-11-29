@@ -1490,8 +1490,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:SZNUP2105L"
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1500,51 +1504,26 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 5.715 2.54 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "SZNUP2105L"
-				(at 5.715 0.635 0)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.715 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-				(at 3.175 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1555,7 +1534,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "can esd protection suppression transient automotive"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1566,7 +1545,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1577,44 +1556,47 @@
 					)
 				)
 			)
-			(symbol "SZNUP2105L_0_0"
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(symbol "SZNUP2105L_0_1"
-				(rectangle
-					(start -4.445 2.54)
-					(end 4.445 -2.54)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
 				(polyline
 					(pts
-						(xy -3.81 1.27) (xy -3.175 0.635) (xy -1.905 0.635) (xy -1.27 0)
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -1623,103 +1605,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 2.54) (xy -2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -1.905 -0.635) (xy -3.175 -0.635) (xy -2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -3.175 1.905) (xy -1.905 1.905) (xy -2.54 0.635) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.905 0.635) (xy 2.54 0.635) (xy 3.175 0.635) (xy 3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 1.905 -0.635) (xy 3.175 -0.635) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 3.175 1.905) (xy 1.905 1.905) (xy 2.54 0.635)
+						(xy 1.27 0) (xy -1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -1730,11 +1616,11 @@
 					)
 				)
 			)
-			(symbol "SZNUP2105L_1_1"
+			(symbol "D_TVS_1_1"
 				(pin passive line
-					(at -2.54 5.08 270)
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "K"
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1750,9 +1636,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 5.08 270)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "K"
+					(name "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1893,10 +1779,52 @@
 		(uuid "0c5af2ad-1b0d-43ca-9694-53bf79ea87e4")
 	)
 	(junction
-		(at 193.04 142.24)
+		(at 139.7 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2990ccd1-0cd5-4bd9-b19e-9cbe020fd7f0")
+		(uuid "19534181-cb73-4f69-b944-5cc2f7f7dfbd")
+	)
+	(junction
+		(at 160.02 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b6a41d6-5be6-4e55-a80b-a13369dc6647")
+	)
+	(junction
+		(at 149.86 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ce6b4c9-251d-49eb-8474-9473cb88a50d")
+	)
+	(junction
+		(at 99.06 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "202dba0a-c00c-455e-9bfd-66dfb8e312de")
+	)
+	(junction
+		(at 91.44 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2df01487-fea3-458e-8fac-a4fca07ad19f")
+	)
+	(junction
+		(at 129.54 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37d0cc8c-b1cd-45b4-8bb9-80da06903e3f")
+	)
+	(junction
+		(at 170.18 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "393a3930-57b6-4e1b-a399-0ba42629eefc")
+	)
+	(junction
+		(at 109.22 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39b41ea4-38d3-4e5b-bab4-861dfb8ed1c5")
 	)
 	(junction
 		(at 77.47 52.07)
@@ -1911,34 +1839,64 @@
 		(uuid "4542497d-e124-45f5-a81c-0971aad00e0a")
 	)
 	(junction
-		(at 208.28 58.42)
+		(at 160.02 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4682f614-110a-4656-8229-5e28ede3ce87")
+		(uuid "49c2cbbe-74fc-40a4-baf4-0ead4bb7dd79")
 	)
 	(junction
-		(at 177.8 142.24)
+		(at 109.22 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "474ce2fa-a025-4652-b86a-89783f8cb506")
+		(uuid "4dd56d7f-e584-4b28-86cc-158b2cdae6a2")
 	)
 	(junction
-		(at 116.84 58.42)
+		(at 129.54 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4c85b9c0-f86c-4a34-9e0d-1471078f0ac3")
+		(uuid "5e46598a-63ac-423f-89f1-700296c00dbd")
 	)
 	(junction
-		(at 147.32 142.24)
+		(at 109.22 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "503da8c9-13ab-4326-8d2f-3465dafef95b")
+		(uuid "636a7008-8b14-4e19-b857-f7590b3918d2")
 	)
 	(junction
-		(at 162.56 58.42)
+		(at 91.44 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "830abdf3-ea13-48b5-84a0-c13a1bc8b0db")
+		(uuid "69542b60-f393-426b-81cb-dbc014fe3ab9")
+	)
+	(junction
+		(at 99.06 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6eac9196-7d34-43ec-abea-01f67db9f48c")
+	)
+	(junction
+		(at 139.7 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79be1378-63ed-47db-8105-7828b5292567")
+	)
+	(junction
+		(at 109.22 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bea0f93-fdee-48f8-8fb8-8619571810be")
+	)
+	(junction
+		(at 99.06 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f4d3d6a-24c9-4cac-9e5b-0219303a43b6")
+	)
+	(junction
+		(at 139.7 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82891bea-66dd-4b36-be75-599b96b13791")
 	)
 	(junction
 		(at 52.07 59.69)
@@ -1947,28 +1905,10 @@
 		(uuid "8e0fdd25-93de-4e11-afd8-5aa928e71eac")
 	)
 	(junction
-		(at 132.08 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91291475-e41f-491a-964e-bc39a165ac86")
-	)
-	(junction
-		(at 101.6 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91d7cf41-dd24-4dc7-a3b1-83dc8d308ff6")
-	)
-	(junction
 		(at 31.75 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94b6c7e2-3b30-43e7-9f29-fb7e521c5fdf")
-	)
-	(junction
-		(at 177.8 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9b29c9c3-8d64-4eb5-bace-8f3591529d49")
 	)
 	(junction
 		(at 46.99 153.67)
@@ -1977,10 +1917,40 @@
 		(uuid "9c6a48bc-03ad-43d0-ad03-a416def10e32")
 	)
 	(junction
+		(at 160.02 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a522a6be-c256-4f88-be84-136cfabe4b9e")
+	)
+	(junction
+		(at 129.54 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a80e5ee3-9226-4c69-a378-4f63be827f48")
+	)
+	(junction
+		(at 119.38 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab2f846d-d023-41db-82f6-75bda6ccf726")
+	)
+	(junction
+		(at 99.06 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad64dea7-b6d3-43ac-8760-1dc26cdebca4")
+	)
+	(junction
 		(at 72.39 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aff5e9a4-d742-4369-88f1-c5973ca2e4f0")
+	)
+	(junction
+		(at 119.38 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b288990d-c04a-4671-a57f-c3f41068a021")
 	)
 	(junction
 		(at 52.07 52.07)
@@ -1989,10 +1959,46 @@
 		(uuid "b6c76f5d-90de-436c-9f38-05409d64be0d")
 	)
 	(junction
-		(at 223.52 58.42)
+		(at 139.7 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cc36f4da-b62c-4215-aedd-20f774deea1f")
+		(uuid "b7ae942a-9073-4fc3-af4d-ee37ce69c768")
+	)
+	(junction
+		(at 160.02 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7d54a6b-9a5a-42e5-9078-8b6198c06a77")
+	)
+	(junction
+		(at 119.38 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb212a5c-bd9e-45b0-9a2f-f8a1513e526a")
+	)
+	(junction
+		(at 149.86 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8e324b1-fa3f-4963-8160-59537b71dc55")
+	)
+	(junction
+		(at 180.34 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7b17bdf-af72-4205-adff-d17b47b51de0")
+	)
+	(junction
+		(at 180.34 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da533c1e-8301-4663-81ba-9dbbefde5a8f")
+	)
+	(junction
+		(at 119.38 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db74345b-4706-4e17-a774-53479f9e3f67")
 	)
 	(junction
 		(at 57.15 146.05)
@@ -2001,40 +2007,28 @@
 		(uuid "dd95aece-80d0-4173-ab85-15cfe1bd5de0")
 	)
 	(junction
-		(at 147.32 58.42)
+		(at 149.86 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e5b37d9d-491f-4140-97bb-3a09c0db03c0")
+		(uuid "eb539757-907d-422a-8cb2-eb3b293fd11a")
 	)
 	(junction
-		(at 116.84 142.24)
+		(at 149.86 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ed4c5126-0e37-4948-8812-e93e4b4d28ca")
+		(uuid "ec08bfb0-6172-4052-87f9-dcba73975931")
 	)
 	(junction
-		(at 162.56 142.24)
+		(at 170.18 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ef063ca3-67f3-46e0-89ad-a6745bb8be73")
+		(uuid "eddb8411-b4f2-4b7a-948c-c2b75dbe5d84")
 	)
 	(junction
-		(at 132.08 142.24)
+		(at 129.54 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f2b3617b-c5b3-4775-8d63-e45373528d13")
-	)
-	(junction
-		(at 193.04 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe7d8652-9dac-4a38-a863-e76a7ae5c9fa")
-	)
-	(junction
-		(at 101.6 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe99451e-651a-4861-a4e4-75f2c0582544")
+		(uuid "f3060c95-4a9d-48e6-a443-d4138200e6ff")
 	)
 	(wire
 		(pts
@@ -2088,13 +2082,23 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 142.24) (xy 208.28 142.24)
+			(xy 129.54 162.56) (xy 129.54 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "091b4bf2-5122-43a2-b203-54484a6fd3a5")
+		(uuid "08ab2917-91a3-437d-85af-1cbc48348164")
+	)
+	(wire
+		(pts
+			(xy 99.06 162.56) (xy 99.06 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1001f4ba-7c7d-4769-b997-da96deb797f3")
 	)
 	(wire
 		(pts
@@ -2115,6 +2119,26 @@
 			(type default)
 		)
 		(uuid "16d644af-7e2b-4de3-bc95-665bbc26d1ec")
+	)
+	(wire
+		(pts
+			(xy 109.22 137.16) (xy 109.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1890ef05-6da0-4676-9fe7-044b0a1a8389")
+	)
+	(wire
+		(pts
+			(xy 190.5 53.34) (xy 190.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a738a30-f295-4280-80d2-6c31b2799366")
 	)
 	(wire
 		(pts
@@ -2148,6 +2172,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 162.56) (xy 109.22 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c7ee448-0689-4877-bfe1-cafcd275c49f")
+	)
+	(wire
+		(pts
+			(xy 119.38 78.74) (xy 119.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed879ad-f7f5-4c97-b3e7-563a5f7d0abc")
+	)
+	(wire
+		(pts
 			(xy 30.48 133.35) (xy 33.02 133.35)
 		)
 		(stroke
@@ -2158,13 +2202,33 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 139.7) (xy 162.56 142.24)
+			(xy 149.86 162.56) (xy 149.86 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "251e6e69-9895-4632-af95-4fa92f9201eb")
+		(uuid "23a9b7c4-59ac-43d7-ab7d-19a74ac88670")
+	)
+	(wire
+		(pts
+			(xy 139.7 162.56) (xy 139.7 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25e8be26-f944-4fbe-9150-f3d4fefdbfe7")
+	)
+	(wire
+		(pts
+			(xy 119.38 53.34) (xy 119.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "268e8935-28bf-48a0-9cef-d624c5922753")
 	)
 	(wire
 		(pts
@@ -2178,6 +2242,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 167.64) (xy 170.18 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ab40c71-2219-485d-b511-fe819ed80b10")
+	)
+	(wire
+		(pts
 			(xy 48.26 146.05) (xy 45.72 146.05)
 		)
 		(stroke
@@ -2185,16 +2259,6 @@
 			(type default)
 		)
 		(uuid "2b410cc9-bc2a-45fe-837b-4f0d9df0d3d1")
-	)
-	(wire
-		(pts
-			(xy 223.52 55.88) (xy 223.52 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c8902ce-2ff1-435d-ace3-1d15ad274661")
 	)
 	(wire
 		(pts
@@ -2258,6 +2322,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 78.74) (xy 139.7 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "459ca5d5-1dc4-42ce-af67-625d4d9a8e20")
+	)
+	(wire
+		(pts
 			(xy 46.99 138.43) (xy 46.99 153.67)
 		)
 		(stroke
@@ -2265,6 +2339,26 @@
 			(type default)
 		)
 		(uuid "47aa3de4-2035-4803-b0b0-265a6ba77eec")
+	)
+	(wire
+		(pts
+			(xy 180.34 78.74) (xy 180.34 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a9ecf94-c188-47a0-8ec2-7235c9664ecd")
+	)
+	(wire
+		(pts
+			(xy 119.38 137.16) (xy 119.38 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd74073-7580-4bdc-9e45-c6a435eb4b47")
 	)
 	(wire
 		(pts
@@ -2288,23 +2382,23 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 58.42) (xy 238.76 58.42)
+			(xy 190.5 78.74) (xy 190.5 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "514263d2-d19e-48fd-97de-a618a4ec4479")
+		(uuid "53bd00b5-769d-40bc-a658-10a2ffbd9c68")
 	)
 	(wire
 		(pts
-			(xy 147.32 55.88) (xy 147.32 58.42)
+			(xy 160.02 78.74) (xy 160.02 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "59d81a0a-0174-4c98-985a-e97abd667355")
+		(uuid "54d640d3-71fa-46a6-a619-9ef8efc1a270")
 	)
 	(wire
 		(pts
@@ -2338,6 +2432,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 78.74) (xy 99.06 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e7c8d92-a233-49a0-ad22-3cceddbd2c51")
+	)
+	(wire
+		(pts
 			(xy 30.48 148.59) (xy 33.02 148.59)
 		)
 		(stroke
@@ -2345,6 +2449,16 @@
 			(type default)
 		)
 		(uuid "5ec70715-9148-44e4-920a-9c6e81704422")
+	)
+	(wire
+		(pts
+			(xy 160.02 53.34) (xy 160.02 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649705f3-3827-4a7c-be35-cacaf58b2c25")
 	)
 	(wire
 		(pts
@@ -2358,6 +2472,26 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 53.34) (xy 149.86 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a55d69a-2832-47f1-8032-e518d16dc411")
+	)
+	(wire
+		(pts
+			(xy 119.38 162.56) (xy 119.38 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71a76b9a-2b46-467b-86d7-65a9e669ca28")
+	)
+	(wire
+		(pts
 			(xy 73.66 130.81) (xy 71.12 130.81)
 		)
 		(stroke
@@ -2368,6 +2502,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 162.56) (xy 160.02 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7666469d-d54f-4c62-9820-e2bc8ec9a3f6")
+	)
+	(wire
+		(pts
 			(xy 73.66 140.97) (xy 71.12 140.97)
 		)
 		(stroke
@@ -2375,6 +2519,16 @@
 			(type default)
 		)
 		(uuid "775fc588-bcc2-412a-b2d5-6cf5b59ed40e")
+	)
+	(wire
+		(pts
+			(xy 91.44 142.24) (xy 91.44 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78e98295-2509-4787-9fba-e67106eecb04")
 	)
 	(wire
 		(pts
@@ -2398,23 +2552,13 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 139.7) (xy 147.32 142.24)
+			(xy 170.18 53.34) (xy 170.18 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "81af5d45-67fb-47f1-b5e0-1f2628fe5cc4")
-	)
-	(wire
-		(pts
-			(xy 132.08 55.88) (xy 132.08 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8231eed8-5d06-4ef2-8e20-0ef79a9829b6")
+		(uuid "82e76c06-ee4f-4583-9c78-72687a4a2911")
 	)
 	(wire
 		(pts
@@ -2458,23 +2602,13 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 139.7) (xy 193.04 142.24)
+			(xy 160.02 137.16) (xy 160.02 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8e4ef147-66b8-4d13-85a1-9af1b12691b0")
-	)
-	(wire
-		(pts
-			(xy 177.8 55.88) (xy 177.8 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f9eba4e-cbad-430c-95ca-11825987d9f7")
+		(uuid "902bf041-c31e-457b-b660-561ed176b43e")
 	)
 	(wire
 		(pts
@@ -2508,6 +2642,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 142.24) (xy 170.18 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "962629ac-822b-497f-a528-1296891658f5")
+	)
+	(wire
+		(pts
 			(xy 30.48 140.97) (xy 33.02 140.97)
 		)
 		(stroke
@@ -2518,13 +2662,13 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 139.7) (xy 116.84 142.24)
+			(xy 91.44 58.42) (xy 91.44 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9d4e378d-fe95-422b-b67d-6cb4851a05ee")
+		(uuid "9b74314a-ddf5-456f-b78b-3193b16e67a4")
 	)
 	(wire
 		(pts
@@ -2538,16 +2682,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 55.88) (xy 193.04 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5624641-322d-4dde-b197-b8ace9ab3c05")
-	)
-	(wire
-		(pts
 			(xy 71.12 138.43) (xy 72.39 138.43)
 		)
 		(stroke
@@ -2555,16 +2689,6 @@
 			(type default)
 		)
 		(uuid "ab875ba5-359d-4e39-ae86-f1396fc9bfe8")
-	)
-	(wire
-		(pts
-			(xy 208.28 55.88) (xy 208.28 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac7ac139-ce3c-4730-bf1f-bb575d6c0b85")
 	)
 	(wire
 		(pts
@@ -2578,6 +2702,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 162.56) (xy 170.18 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17531ce-009e-4759-a66f-450a0de8fa8e")
+	)
+	(wire
+		(pts
 			(xy 48.26 151.13) (xy 45.72 151.13)
 		)
 		(stroke
@@ -2585,6 +2719,16 @@
 			(type default)
 		)
 		(uuid "b7387da6-45e6-4782-b94e-4741350b80ef")
+	)
+	(wire
+		(pts
+			(xy 139.7 53.34) (xy 139.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baf6f010-1dd4-4d8e-9149-96894c747169")
 	)
 	(wire
 		(pts
@@ -2608,6 +2752,46 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 137.16) (xy 149.86 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be1623a3-821a-4c91-a9e5-0227d94ac23d")
+	)
+	(wire
+		(pts
+			(xy 99.06 53.34) (xy 99.06 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf36f7ba-57e3-4048-86c0-6c57085b8483")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 170.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfde54ac-2df3-4e65-9052-6c93926bb09f")
+	)
+	(wire
+		(pts
+			(xy 139.7 137.16) (xy 139.7 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0ed6d49-2a2c-4898-b2ef-8b2fb3e72e57")
+	)
+	(wire
+		(pts
 			(xy 45.72 138.43) (xy 46.99 138.43)
 		)
 		(stroke
@@ -2628,23 +2812,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 55.88) (xy 101.6 58.42)
+			(xy 129.54 78.74) (xy 129.54 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c768d1e8-a78c-4ff2-8db4-fee06701e059")
+		(uuid "c8f06fbc-87be-453c-95d9-e6020bf33272")
 	)
 	(wire
 		(pts
-			(xy 101.6 139.7) (xy 101.6 142.24)
+			(xy 180.34 53.34) (xy 180.34 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c78fb8dc-bc03-4690-a03e-0a6689f0b7fc")
+		(uuid "c990e7a8-a571-4842-969d-d0ae6968ff8f")
 	)
 	(wire
 		(pts
@@ -2658,6 +2842,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 137.16) (xy 170.18 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd4356da-d935-4221-af50-48b9dc1f67f4")
+	)
+	(wire
+		(pts
+			(xy 91.44 83.82) (xy 190.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf1da739-0332-45b1-8623-341076c36c59")
+	)
+	(wire
+		(pts
 			(xy 57.15 130.81) (xy 57.15 146.05)
 		)
 		(stroke
@@ -2668,23 +2872,33 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 139.7) (xy 208.28 142.24)
+			(xy 109.22 53.34) (xy 109.22 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cfc18d42-ff7b-41ef-9976-e627d68326f5")
+		(uuid "d317e79d-e7a9-40b8-83bd-e93a1101e82f")
 	)
 	(wire
 		(pts
-			(xy 177.8 139.7) (xy 177.8 142.24)
+			(xy 129.54 137.16) (xy 129.54 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d633f266-7574-48c3-9006-434dd2537382")
+		(uuid "d51a7fa4-c56f-48ce-a856-eb6c0ef9002d")
+	)
+	(wire
+		(pts
+			(xy 109.22 78.74) (xy 109.22 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d825adae-6db3-42d8-9f37-834db779871f")
 	)
 	(wire
 		(pts
@@ -2748,13 +2962,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 139.7) (xy 132.08 142.24)
+			(xy 91.44 58.42) (xy 190.5 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e95de30b-fba5-4243-ba9c-6ad82886d1b2")
+		(uuid "e981f417-54be-4bf2-a444-4bafd1ed201b")
 	)
 	(wire
 		(pts
@@ -2768,13 +2982,13 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 55.88) (xy 116.84 58.42)
+			(xy 99.06 137.16) (xy 99.06 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eca3f122-962b-4911-bf57-e8ad75ae3088")
+		(uuid "f0cf5d22-8671-4e94-ba5a-56b1f2758984")
 	)
 	(wire
 		(pts
@@ -2788,26 +3002,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 55.88) (xy 162.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2a570b2-c105-44c2-b6bd-27ea898acd57")
-	)
-	(wire
-		(pts
-			(xy 238.76 55.88) (xy 238.76 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3bccc27-e85b-4d55-977b-949723fe7e36")
-	)
-	(wire
-		(pts
 			(xy 55.88 135.89) (xy 58.42 135.89)
 		)
 		(stroke
@@ -2815,6 +3009,26 @@
 			(type default)
 		)
 		(uuid "f3e79ec1-3e58-470b-8c94-1d5a35c9cbc8")
+	)
+	(wire
+		(pts
+			(xy 129.54 53.34) (xy 129.54 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5b137cf-dc5b-4b6d-9c04-046b14766e6c")
+	)
+	(wire
+		(pts
+			(xy 149.86 78.74) (xy 149.86 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9485ae5-8134-4312-b4c2-638ca3b49d3b")
 	)
 	(wire
 		(pts
@@ -2877,7 +3091,7 @@
 		(uuid "feae71fb-57ff-4d67-a435-9fc087a441d5")
 	)
 	(label "D14"
-		(at 175.26 129.54 90)
+		(at 119.38 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2887,7 +3101,7 @@
 		(uuid "013842ca-865a-428e-926e-72f3e773f961")
 	)
 	(label "A18"
-		(at 205.74 45.72 90)
+		(at 139.7 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2977,7 +3191,7 @@
 		(uuid "13804766-8a95-4d26-b478-3c5d3dd20b0f")
 	)
 	(label "A13"
-		(at 175.26 45.72 90)
+		(at 99.06 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2987,7 +3201,7 @@
 		(uuid "13a49920-380a-4722-ab94-928cb45f091e")
 	)
 	(label "D7"
-		(at 134.62 129.54 90)
+		(at 149.86 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3037,7 +3251,7 @@
 		(uuid "230d5fdf-eefa-4265-9e05-8e5640ffb52c")
 	)
 	(label "A2"
-		(at 104.14 45.72 90)
+		(at 109.22 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3097,7 +3311,7 @@
 		(uuid "36360e94-3739-47b1-9db3-ec1d525a820f")
 	)
 	(label "A17"
-		(at 195.58 45.72 90)
+		(at 129.54 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3107,7 +3321,7 @@
 		(uuid "37ad16ad-adca-44df-ba9b-797e1af531ca")
 	)
 	(label "D12"
-		(at 165.1 129.54 90)
+		(at 109.22 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3157,7 +3371,7 @@
 		(uuid "3ad89ee9-fec9-49a4-b53f-55cb769e011d")
 	)
 	(label "D9"
-		(at 144.78 129.54 90)
+		(at 160.02 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3167,7 +3381,7 @@
 		(uuid "3f7d265e-4208-4655-8d73-e91f35a7cb13")
 	)
 	(label "D5"
-		(at 119.38 129.54 90)
+		(at 129.54 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3197,7 +3411,7 @@
 		(uuid "54e4c28a-f89f-438b-aca7-9052f33e7acd")
 	)
 	(label "D19"
-		(at 210.82 129.54 90)
+		(at 170.18 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3237,7 +3451,7 @@
 		(uuid "5d115829-9311-471e-94a7-0ae9d4410b77")
 	)
 	(label "D15"
-		(at 180.34 129.54 90)
+		(at 129.54 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3277,7 +3491,7 @@
 		(uuid "6a30f44c-ca7f-4bc9-b9f7-749df856cfa9")
 	)
 	(label "D10"
-		(at 149.86 129.54 90)
+		(at 170.18 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3307,7 +3521,7 @@
 		(uuid "7709e5ff-c8ab-4ee4-be60-a7e7c310abe7")
 	)
 	(label "A11"
-		(at 160.02 45.72 90)
+		(at 180.34 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3317,7 +3531,7 @@
 		(uuid "7859add3-f649-4b78-b01a-dc35fd140ef0")
 	)
 	(label "A3"
-		(at 114.3 45.72 90)
+		(at 119.38 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3327,7 +3541,7 @@
 		(uuid "820d8992-3041-40bc-90e4-fb07458a90be")
 	)
 	(label "D18"
-		(at 205.74 129.54 90)
+		(at 160.02 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3337,7 +3551,7 @@
 		(uuid "841612bc-8c19-4e08-916e-cba39e2aef8e")
 	)
 	(label "A22"
-		(at 226.06 45.72 90)
+		(at 170.18 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3347,7 +3561,7 @@
 		(uuid "8426fb74-8663-48f2-8e2c-939d945d1200")
 	)
 	(label "D16"
-		(at 190.5 129.54 90)
+		(at 139.7 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3377,7 +3591,7 @@
 		(uuid "8684e3af-bf2b-4ae8-886b-117f5ba92e62")
 	)
 	(label "A6"
-		(at 129.54 45.72 90)
+		(at 139.7 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3407,7 +3621,7 @@
 		(uuid "8cf75c0b-fb15-4438-b654-8b27324e7c13")
 	)
 	(label "A14"
-		(at 180.34 45.72 90)
+		(at 109.22 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3417,7 +3631,7 @@
 		(uuid "8d638f63-0195-42bd-8c7e-5861f1ce4bcc")
 	)
 	(label "D17"
-		(at 195.58 129.54 90)
+		(at 149.86 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3437,7 +3651,7 @@
 		(uuid "8f960db2-8bec-4627-b984-02c2fc973e95")
 	)
 	(label "A5"
-		(at 119.38 45.72 90)
+		(at 129.54 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3537,7 +3751,7 @@
 		(uuid "a9fa9831-d077-4600-ae91-22fb7239b458")
 	)
 	(label "A8"
-		(at 144.78 45.72 90)
+		(at 160.02 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3577,7 +3791,7 @@
 		(uuid "af781471-2f32-48b9-af2c-d574784ca2a8")
 	)
 	(label "A24"
-		(at 241.3 45.72 90)
+		(at 190.5 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3617,7 +3831,7 @@
 		(uuid "b7bf66e7-01ac-4933-a32c-60603f4445d5")
 	)
 	(label "A23"
-		(at 236.22 45.72 90)
+		(at 180.34 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3697,7 +3911,7 @@
 		(uuid "c2ea583e-261b-4222-beee-7529fd732b45")
 	)
 	(label "A10"
-		(at 149.86 45.72 90)
+		(at 170.18 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3747,7 +3961,7 @@
 		(uuid "d421cf94-6271-4a5c-be78-268677cd7ebf")
 	)
 	(label "D3"
-		(at 104.14 129.54 90)
+		(at 109.22 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3777,7 +3991,7 @@
 		(uuid "d674e2ec-d629-469d-9dc9-1710fbf7b913")
 	)
 	(label "D4"
-		(at 114.3 129.54 90)
+		(at 119.38 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3787,7 +4001,7 @@
 		(uuid "d89f8618-a60a-42ca-b761-a45315a81f59")
 	)
 	(label "A7"
-		(at 134.62 45.72 90)
+		(at 149.86 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3807,7 +4021,7 @@
 		(uuid "e3bbf86a-7698-423d-81dc-6bd06f64d745")
 	)
 	(label "A19"
-		(at 210.82 45.72 90)
+		(at 149.86 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3827,7 +4041,7 @@
 		(uuid "e778511b-50e2-449b-80b9-723e370340ee")
 	)
 	(label "A20"
-		(at 220.98 45.72 90)
+		(at 160.02 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3857,7 +4071,7 @@
 		(uuid "f401959e-d536-4d6c-9a47-f3c4855e46d8")
 	)
 	(label "D11"
-		(at 160.02 129.54 90)
+		(at 99.06 154.94 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3867,7 +4081,7 @@
 		(uuid "f453466a-e7e3-4086-9254-40870d32fc0d")
 	)
 	(label "A15"
-		(at 190.5 45.72 90)
+		(at 119.38 71.12 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3887,7 +4101,7 @@
 		(uuid "f74d48e2-1ecc-43c9-a401-180159e63654")
 	)
 	(label "D6"
-		(at 129.54 129.54 90)
+		(at 139.7 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3897,7 +4111,7 @@
 		(uuid "f7f6ff62-1e5c-4796-a9a0-321233f474c8")
 	)
 	(label "A12"
-		(at 165.1 45.72 90)
+		(at 190.5 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3957,8 +4171,8 @@
 		(uuid "ff3f413d-aaf6-40c3-ac77-76e94ccdac7a")
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 132.08 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 139.7 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3966,9 +4180,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "227c1a6e-1cda-4820-b497-daeb561b15e0")
-		(property "Reference" "D117"
-			(at 132.08 146.05 0)
+		(uuid "1096bddb-f20b-48cf-acfa-32ae4d5b1a70")
+		(property "Reference" "D209"
+			(at 139.7 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3977,8 +4191,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 132.08 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 139.7 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3987,8 +4201,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 132.08 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,8 +4212,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 132.08 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4009,8 +4223,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 132.08 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4020,8 +4234,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 132.08 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4030,28 +4244,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "70670c89-b684-4144-bb2f-421a8605bb31")
 		)
 		(pin "1"
-			(uuid "32f3f152-c5c4-457e-8806-f6924660a780")
+			(uuid "077f9ced-f276-4c75-918a-6cafc835a168")
 		)
 		(pin "2"
-			(uuid "236370e4-6961-4e10-b4ce-6b76600df90c")
+			(uuid "b552dc4b-23db-40f4-87bf-f83acd3636d4")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D117")
+					(reference "D209")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 132.08 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 129.54 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4059,9 +4270,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "28a884d3-7664-47c0-80ed-f9422b173ef4")
-		(property "Reference" "D115"
-			(at 132.08 62.23 0)
+		(uuid "1111ed26-b91e-4e7a-9f87-0b8e9addb119")
+		(property "Reference" "D208"
+			(at 129.54 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4070,8 +4281,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 132.08 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 129.54 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4080,8 +4291,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 132.08 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,8 +4302,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 132.08 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4102,8 +4313,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 132.08 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4113,8 +4324,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 132.08 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 129.54 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,28 +4334,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "ad02328b-9d42-4316-9ade-1e6a39167810")
 		)
 		(pin "1"
-			(uuid "8ef0c526-c11c-4059-8836-e377731fa2f6")
+			(uuid "43a35358-f1d1-4364-9db2-e83c06921e4f")
 		)
 		(pin "2"
-			(uuid "770f7f38-eb5c-4389-82b8-67938d04e11e")
+			(uuid "b0e5dab6-70f0-47e3-ba53-2f9cdcf6d055")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D115")
+					(reference "D208")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 162.56 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 119.38 49.53 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4152,9 +4360,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "30df48dc-fcdc-4d07-a37e-13417d033a94")
-		(property "Reference" "D124"
-			(at 162.56 146.05 0)
+		(uuid "12445073-add3-4af4-80a8-e645b22dc9ea")
+		(property "Reference" "D207"
+			(at 119.38 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4163,8 +4371,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 162.56 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 119.38 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4173,8 +4381,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 162.56 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4184,8 +4392,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 162.56 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4195,8 +4403,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 162.56 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4206,8 +4414,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 162.56 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 119.38 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4216,28 +4424,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "330c3219-85a8-4abb-8a9a-846396c4355e")
 		)
 		(pin "1"
-			(uuid "6a1b0312-105b-49b7-aee7-36bed8a1234e")
+			(uuid "630413c4-b5c0-4117-9f78-acecca1f3e9e")
 		)
 		(pin "2"
-			(uuid "90d16713-5fc7-45bc-8cce-e3b9a644665f")
+			(uuid "cf70acce-db2f-49a9-b978-a8d98755a192")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D124")
+					(reference "D207")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 116.84 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 180.34 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4245,9 +4450,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "35ab315e-984d-4757-a131-341bc2ccb05f")
-		(property "Reference" "D111"
-			(at 116.84 62.23 0)
+		(uuid "1f762005-7fa6-4098-8128-5f59a5a6a930")
+		(property "Reference" "D223"
+			(at 180.34 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4256,8 +4461,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 116.84 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 180.34 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4266,8 +4471,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 116.84 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 180.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4277,8 +4482,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 116.84 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 180.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,8 +4493,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 116.84 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 180.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,8 +4504,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 116.84 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 180.34 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4309,28 +4514,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "55baa839-2736-4a8a-b673-478e172e5cfb")
 		)
 		(pin "1"
-			(uuid "c3c404d1-7833-4113-8b5d-1de27b4ba0bd")
+			(uuid "c56d03d2-5118-427f-a352-2008ca396a66")
 		)
 		(pin "2"
-			(uuid "1f98a056-89b5-4675-98a7-a28d95eb931c")
+			(uuid "1610b93f-b4a6-41d9-9df4-846ab7c9bb84")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D111")
+					(reference "D223")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 101.6 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 139.7 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4338,9 +4540,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3b59ce63-fc42-4013-b810-60152be204da")
-		(property "Reference" "D107"
-			(at 101.6 62.23 0)
+		(uuid "206172f3-2bfe-41f3-b620-0a0a001d7fe5")
+		(property "Reference" "D219"
+			(at 139.7 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4349,8 +4551,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 101.6 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 139.7 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4359,8 +4561,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4370,8 +4572,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 101.6 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4381,8 +4583,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 101.6 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4392,8 +4594,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 101.6 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 139.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4402,28 +4604,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "28f50e77-7471-4122-a9b5-5023257728ae")
 		)
 		(pin "1"
-			(uuid "7b837abe-38fa-4e7a-8efe-cc7131050b97")
+			(uuid "39d4e336-1a30-4455-924e-f7e8d32fe1e9")
 		)
 		(pin "2"
-			(uuid "cd9ddaea-6c39-49ce-a4fa-5d9797687741")
+			(uuid "0d1ec8d3-40d0-432c-a7d7-0fd12a565c91")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D107")
+					(reference "D219")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 147.32 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 160.02 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4431,9 +4630,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3bf4dd5b-1c5f-4daa-8f47-be4e5491b597")
-		(property "Reference" "D121"
-			(at 147.32 146.05 0)
+		(uuid "267d75d5-f710-4e25-9cab-ba0a934c05d3")
+		(property "Reference" "D239"
+			(at 160.02 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4442,8 +4641,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 147.32 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 160.02 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4452,8 +4651,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 147.32 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 160.02 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4463,8 +4662,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 147.32 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 160.02 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4474,8 +4673,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 147.32 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 160.02 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4485,8 +4684,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 147.32 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 160.02 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4495,28 +4694,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "88d415f2-257a-46e6-9462-dc256562075a")
 		)
 		(pin "1"
-			(uuid "974b3b22-9da1-475f-87b9-badc4258edfe")
+			(uuid "5882b808-3c2d-480f-ba27-274dcd2f4154")
 		)
 		(pin "2"
-			(uuid "ea61f0a6-5564-417a-9151-d7090d66c213")
+			(uuid "74616c6b-7de5-42e4-a071-b3678a13cf38")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D121")
+					(reference "D239")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 177.8 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 119.38 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4524,9 +4720,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "409ec9be-2cdd-419f-a285-bf0e02367357")
-		(property "Reference" "D126"
-			(at 177.8 62.23 0)
+		(uuid "2b572799-12d4-4d14-b925-197b6d6d0fef")
+		(property "Reference" "D227"
+			(at 119.38 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4535,8 +4731,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 177.8 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 119.38 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4545,8 +4741,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 177.8 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,8 +4752,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 177.8 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4567,8 +4763,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 177.8 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4578,8 +4774,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 177.8 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 119.38 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4588,28 +4784,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "72bbc436-c535-43a2-bafc-f94b5bfc63b8")
 		)
 		(pin "1"
-			(uuid "37564d62-f010-49c7-ac7c-4170873dfab2")
+			(uuid "28bcc786-3383-4552-b25f-9088f9227dd0")
 		)
 		(pin "2"
-			(uuid "ecb505c3-76b4-4375-9abc-abd3e92ff330")
+			(uuid "6fd32c2d-43ec-496b-bbbf-ac4b32dc669a")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D126")
+					(reference "D227")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 177.8 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 170.18 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4617,9 +4810,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "418edef9-059c-4ad4-b880-8d9b960893e4")
-		(property "Reference" "D127"
-			(at 177.8 146.05 0)
+		(uuid "30316593-f790-4af3-8930-1c85b982bf5d")
+		(property "Reference" "D240"
+			(at 170.18 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4628,8 +4821,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 177.8 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 170.18 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4638,8 +4831,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 177.8 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 170.18 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4649,8 +4842,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 177.8 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 170.18 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4660,8 +4853,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 177.8 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 170.18 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4671,8 +4864,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 177.8 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 170.18 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,28 +4874,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "8e6800fd-e3dc-4465-b533-a0b96a960326")
 		)
 		(pin "1"
-			(uuid "a48ede24-6f53-45cd-909b-5ea2b405c29f")
+			(uuid "d529cc7b-30a9-4d88-9295-29d2b4285812")
 		)
 		(pin "2"
-			(uuid "5ad25c54-9ad6-493a-a3e3-614ddd1f1501")
+			(uuid "c296c3e7-151f-4f12-a6bb-d1f96f6e1675")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D127")
+					(reference "D240")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 208.28 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 129.54 133.35 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4710,9 +4900,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4197066c-9a95-440b-a8a5-8b78f48c3a8c")
-		(property "Reference" "D131"
-			(at 208.28 146.05 0)
+		(uuid "37cf0218-a67b-451b-901c-6b4f806e8d7d")
+		(property "Reference" "D228"
+			(at 129.54 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4721,8 +4911,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 208.28 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 129.54 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4731,8 +4921,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 208.28 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,8 +4932,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 208.28 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,8 +4943,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 208.28 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,8 +4954,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 208.28 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 129.54 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,28 +4964,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "da43d162-11d2-445c-a418-596af210360d")
 		)
 		(pin "1"
-			(uuid "d4231340-5f72-4b36-add7-04fbaa4e1b28")
+			(uuid "5751610b-95f9-4fb1-b2fa-5bdf7e804380")
 		)
 		(pin "2"
-			(uuid "1a4e851f-6d39-4734-a714-025753ca7356")
+			(uuid "cdfe3551-d40b-46b3-88a6-999ac29718e3")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D131")
+					(reference "D228")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 162.56 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 149.86 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4803,9 +4990,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "44115f85-409e-4137-858f-056dc934264a")
-		(property "Reference" "D123"
-			(at 162.56 62.23 0)
+		(uuid "4001e78c-4273-4954-8d36-cf5d455f08e1")
+		(property "Reference" "D238"
+			(at 149.86 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4814,8 +5001,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 162.56 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 149.86 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4824,8 +5011,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 162.56 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 149.86 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4835,8 +5022,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 162.56 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 149.86 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4846,8 +5033,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 162.56 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 149.86 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,8 +5044,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 162.56 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 149.86 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4867,20 +5054,557 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "95c1ccf3-78e6-49c7-8cfe-ba125cca171b")
 		)
 		(pin "1"
-			(uuid "a3aebbc4-f45f-4d36-871e-fee9902ef58c")
+			(uuid "dc957258-4c19-4a50-b418-6adbcf52c6c4")
 		)
 		(pin "2"
-			(uuid "41d17de5-17e7-410b-b482-5b3f92522e7e")
+			(uuid "f59f6808-44c8-4dbb-9648-9b61aa6db84c")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D123")
+					(reference "D238")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 149.86 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "430b9e8b-d5ee-4cb2-82cb-a87f56d691f0")
+		(property "Reference" "D210"
+			(at 149.86 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 149.86 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "435b695a-642b-4357-9132-eb527687cecd")
+		)
+		(pin "2"
+			(uuid "ce2d4282-3f0b-4df9-9eeb-967806fa4cac")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D210")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 149.86 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43c2918b-8ff4-46f1-9bb6-4727ba31b94f")
+		(property "Reference" "D230"
+			(at 149.86 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 149.86 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 149.86 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 149.86 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 149.86 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 149.86 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "296cef3a-5a2e-4571-ab03-229c1ccf93ab")
+		)
+		(pin "2"
+			(uuid "3a5b29d6-1796-42cf-b00b-50a7cda23461")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D230")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 129.54 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bc4eb01-37e9-4db8-963a-79594279f0f5")
+		(property "Reference" "D218"
+			(at 129.54 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 129.54 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95ce3d07-3dc6-444c-8c07-fe32b852463a")
+		)
+		(pin "2"
+			(uuid "d7c629e0-dfc2-490e-9940-02ca1301a0ed")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D218")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 180.34 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d50daef-4aa9-4a7f-86d1-7667a94aad12")
+		(property "Reference" "D213"
+			(at 180.34 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 180.34 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 180.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 180.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 180.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 180.34 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a08923a2-2107-43b0-8b89-8a63ff12b802")
+		)
+		(pin "2"
+			(uuid "a000c37c-cffb-4235-8c46-cc1a11de9784")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D213")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 109.22 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51027b3f-2fc9-4b77-b2a3-58dab4afdf25")
+		(property "Reference" "D216"
+			(at 109.22 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 109.22 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 109.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 109.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 109.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 109.22 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "240e761b-b337-4346-a033-af474bb2f7c3")
+		)
+		(pin "2"
+			(uuid "91fee7e1-a092-472d-b1bb-90bca2aca929")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D216")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 190.5 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55609440-7358-4568-95a5-93067a393fe3")
+		(property "Reference" "D214"
+			(at 190.5 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 190.5 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9d8390d-b123-4060-8dc3-2e1d54f35596")
+		)
+		(pin "2"
+			(uuid "2dc0fced-e4db-48fd-bfbc-bbbf57695904")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D214")
 					(unit 1)
 				)
 			)
@@ -5043,8 +5767,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 208.28 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 149.86 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5052,9 +5776,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "59b677fd-4101-49cc-b61f-512551f84543")
-		(property "Reference" "D130"
-			(at 208.28 62.23 0)
+		(uuid "5b55a4e9-afe2-4c72-a243-27031a263354")
+		(property "Reference" "D220"
+			(at 149.86 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5063,8 +5787,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 208.28 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 149.86 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5073,8 +5797,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 208.28 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,8 +5808,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 208.28 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5095,8 +5819,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 208.28 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5106,8 +5830,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 208.28 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 149.86 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5116,20 +5840,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "dc865140-0563-49c3-878d-09b5bc8e67e1")
 		)
 		(pin "1"
-			(uuid "a3243500-f2a2-4985-816b-4702c7226d09")
+			(uuid "12c1f326-496a-44ff-9fcd-fd73ba6da9c4")
 		)
 		(pin "2"
-			(uuid "fc0cd3aa-20ba-4e21-b758-c933fa2b16c5")
+			(uuid "c2bfd3f3-3d27-4761-bdae-cda37582b2d1")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D130")
+					(reference "D220")
 					(unit 1)
 				)
 			)
@@ -5137,7 +5858,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 142.24 0)
+		(at 91.44 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5148,7 +5869,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ef7000c-7d4d-4031-a5be-1334226c220c")
 		(property "Reference" "#PWR0450"
-			(at 91.44 148.59 0)
+			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5159,7 +5880,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 147.32 0)
+			(at 91.44 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5169,7 +5890,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 142.24 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5180,7 +5901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 142.24 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5191,7 +5912,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 142.24 0)
+			(at 91.44 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5214,8 +5935,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 238.76 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 170.18 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5223,9 +5944,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7269f5fc-e5e7-41ba-9dfc-1b38891284cf")
-		(property "Reference" "D133"
-			(at 238.76 62.23 0)
+		(uuid "6093fb02-af05-4720-a01b-9dcf5dab824e")
+		(property "Reference" "D222"
+			(at 170.18 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5234,8 +5955,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 238.76 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 170.18 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5244,8 +5965,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 238.76 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 170.18 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5255,8 +5976,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 238.76 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 170.18 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5266,8 +5987,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 238.76 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 170.18 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5277,8 +5998,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 238.76 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 170.18 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,20 +6008,557 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "b2db1b50-64d3-4741-971c-8938127f1d88")
 		)
 		(pin "1"
-			(uuid "0c79aad8-01a8-4f22-bd64-e2bc12bf8f10")
+			(uuid "1f10bbf1-9ed8-4ea9-9cbc-deda93817641")
 		)
 		(pin "2"
-			(uuid "8362b50d-e339-47f2-bba3-02fc98671b7c")
+			(uuid "50bfa767-c893-4fc2-afe7-6bca78f3a701")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D133")
+					(reference "D222")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 129.54 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6212bfbb-2010-44a0-a65b-d8d52e3cfc2d")
+		(property "Reference" "D236"
+			(at 129.54 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 129.54 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 129.54 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 129.54 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 129.54 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 129.54 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "896777f8-f522-4736-ac05-2b80b6e73314")
+		)
+		(pin "2"
+			(uuid "605243ba-25fa-4864-b60d-0ba2068bc5fe")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D236")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 139.7 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "634f9f04-5259-458a-b1e2-3789239a5da4")
+		(property "Reference" "D237"
+			(at 139.7 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 139.7 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 139.7 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 139.7 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 139.7 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 139.7 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72c48714-fdee-415e-8a15-566c796ab9ef")
+		)
+		(pin "2"
+			(uuid "b5d54b4d-7a27-4007-96a4-193790ec8a28")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D237")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 160.02 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6938d50b-f733-43bd-be2c-d9dbdd0d2198")
+		(property "Reference" "D231"
+			(at 160.02 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 160.02 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 160.02 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 160.02 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 160.02 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 160.02 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9847f372-e58b-41ad-9370-d18e6deff010")
+		)
+		(pin "2"
+			(uuid "6e2dbecb-8459-460a-9d47-cdcec62fc3e4")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D231")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 139.7 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cf84ab3-bf5c-4307-ad7d-d10791b2510e")
+		(property "Reference" "D229"
+			(at 139.7 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 139.7 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 139.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 139.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 139.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 139.7 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a65664d-4f19-480e-9829-c40d485b0ddf")
+		)
+		(pin "2"
+			(uuid "2cd9fd23-352a-4cf6-91c7-583c5ceef2fc")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D229")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 99.06 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "711a39be-e162-4753-b0cf-2c2f986ff418")
+		(property "Reference" "D205"
+			(at 99.06 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 99.06 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 99.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 99.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 99.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 99.06 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed20dd5c-2d41-41dd-ae9b-34128bd6cd09")
+		)
+		(pin "2"
+			(uuid "deac2bf3-24b0-47d9-863e-24d619bc986b")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 109.22 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73503058-2474-48a8-a22a-ff25a4961334")
+		(property "Reference" "D206"
+			(at 109.22 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 109.22 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 109.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60b8bf54-9b57-424c-be50-61e90c150b76")
+		)
+		(pin "2"
+			(uuid "caa7e222-564c-4eef-a085-ec8cf1aa7719")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D206")
 					(unit 1)
 				)
 			)
@@ -5541,6 +6799,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 170.18 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "825d5c3b-50ce-42ca-9574-97cc409b32fc")
+		(property "Reference" "D212"
+			(at 170.18 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 170.18 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 170.18 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 170.18 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 170.18 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 170.18 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37403a6f-ffad-440a-8180-a45b7a02d6ac")
+		)
+		(pin "2"
+			(uuid "5c449110-3313-423e-8ea2-b60adbd079f4")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D212")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 72.39 157.48 0)
 		(mirror y)
@@ -5620,8 +6968,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 193.04 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 99.06 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5629,9 +6977,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a9163b21-6d56-4e19-9126-154a9e95f7d3")
-		(property "Reference" "D129"
-			(at 193.04 146.05 0)
+		(uuid "923bfe90-a190-43d1-be87-1d1e76b1ab6d")
+		(property "Reference" "D215"
+			(at 99.06 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5640,8 +6988,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 193.04 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 99.06 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5650,8 +6998,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 193.04 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 99.06 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5661,8 +7009,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 193.04 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 99.06 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5672,8 +7020,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 193.04 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 99.06 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5683,8 +7031,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 193.04 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 99.06 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5693,28 +7041,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "bade9ab5-4d7f-4fd7-8bc5-d7a2d323b2a1")
 		)
 		(pin "1"
-			(uuid "8ed8b5f3-8182-4d8e-a40d-9ea15c280a65")
+			(uuid "c6d824a0-57d6-4795-8e1c-7f63978fe60d")
 		)
 		(pin "2"
-			(uuid "30cdb828-db22-4020-a161-982cc9aaeb63")
+			(uuid "429d3efc-27bd-47cf-9e8b-685c3f3bda22")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D129")
+					(reference "D215")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 147.32 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 190.5 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5722,9 +7067,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "aa59201a-9516-4da6-a62d-a77f8a81eed6")
-		(property "Reference" "D119"
-			(at 147.32 62.23 0)
+		(uuid "a53360f7-8447-471b-8955-7999f2e81cb4")
+		(property "Reference" "D224"
+			(at 190.5 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5733,8 +7078,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 147.32 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 190.5 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5743,8 +7088,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 147.32 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,8 +7099,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 147.32 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5765,8 +7110,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 147.32 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5776,8 +7121,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 147.32 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5786,28 +7131,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "3634db28-68bc-48c3-8363-983b2c5d3ff0")
 		)
 		(pin "1"
-			(uuid "f8e8b04d-a5cc-4c4c-81fb-9855e8115b29")
+			(uuid "c4997d1a-264c-4e45-b98f-c663ffa175ec")
 		)
 		(pin "2"
-			(uuid "f8c1b19d-8313-48ad-a1d8-a3bddd9fe1cd")
+			(uuid "be453cb2-21cf-4a15-ab24-ae25756500b8")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D119")
+					(reference "D224")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 116.84 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 160.02 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5815,9 +7157,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ae9d8613-7098-42aa-b1d2-d0ce7103ecd8")
-		(property "Reference" "D113"
-			(at 116.84 146.05 0)
+		(uuid "b2f44829-f41f-413c-b5ea-68c4af92d25e")
+		(property "Reference" "D221"
+			(at 160.02 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5826,8 +7168,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 116.84 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 160.02 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5836,8 +7178,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 116.84 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5847,8 +7189,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 116.84 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5858,8 +7200,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 116.84 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5869,8 +7211,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 116.84 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 160.02 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,20 +7221,107 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "9ada9f76-06a0-450c-862f-6b1918e1495b")
 		)
 		(pin "1"
-			(uuid "57f1cc2c-9782-4bc4-9055-eb87bb65503d")
+			(uuid "1af1a011-8a77-4557-b06e-5eebb70605f4")
 		)
 		(pin "2"
-			(uuid "60777d5c-0a24-4f6b-b4bb-373f9086f1d8")
+			(uuid "0410fa1c-55f8-4353-8f16-dc4aec934e93")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D113")
+					(reference "D221")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 170.18 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b708f10a-d6d3-4423-8b63-b745638077ee")
+		(property "Reference" "D232"
+			(at 170.18 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 170.18 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 170.18 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8434c59-3bd6-4cef-a31a-22404620fb86")
+		)
+		(pin "2"
+			(uuid "d762c436-bfdd-4ef3-b5be-f4336a705fec")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D232")
 					(unit 1)
 				)
 			)
@@ -6066,8 +7495,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 193.04 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 99.06 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6075,9 +7504,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c533d90c-680e-47bf-93a4-751aa5dc810e")
-		(property "Reference" "D128"
-			(at 193.04 62.23 0)
+		(uuid "c222b96b-28c8-4723-a5c2-4f14a29df1b4")
+		(property "Reference" "D233"
+			(at 99.06 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6086,8 +7515,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 193.04 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 99.06 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6096,8 +7525,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 193.04 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6107,8 +7536,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 193.04 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6118,8 +7547,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 193.04 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,8 +7558,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 193.04 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 99.06 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6139,28 +7568,25 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "5f4ea068-3bf3-4ba2-b2e5-a5ba9b7249a0")
 		)
 		(pin "1"
-			(uuid "8251af8b-91c2-4f52-849d-c2d6e6aa265a")
+			(uuid "6d5064a5-c84d-45bc-a561-58025eb44ac4")
 		)
 		(pin "2"
-			(uuid "d90e4ac6-045b-408f-9c26-a18391ef86fd")
+			(uuid "8b776c40-ab42-4851-a5a3-cb27640cf33c")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D128")
+					(reference "D233")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 101.6 134.62 0)
+		(lib_id "Device:D_TVS")
+		(at 109.22 158.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6168,9 +7594,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d70df1da-20c2-443e-9ba7-4228f9954830")
-		(property "Reference" "D109"
-			(at 101.6 146.05 0)
+		(uuid "d1227fea-5c9a-47e6-9a16-ca4539163266")
+		(property "Reference" "D234"
+			(at 109.22 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6179,8 +7605,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 101.6 148.59 0)
+		(property "Value" "H24VL10B"
+			(at 109.22 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6189,8 +7615,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 101.6 134.62 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 109.22 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6200,8 +7626,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 101.6 134.62 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 109.22 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6211,8 +7637,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 101.6 134.62 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 109.22 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,8 +7648,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 101.6 134.62 0)
+		(property "LCSC" "C20617912"
+			(at 109.22 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,20 +7658,197 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "4ad61ef1-07ff-415d-9121-2cc1f0e247cc")
 		)
 		(pin "1"
-			(uuid "118a5318-8116-46f0-8237-2786a9da3644")
+			(uuid "296cc048-61a3-4e60-a1a3-767edf4616ab")
 		)
 		(pin "2"
-			(uuid "43a4b910-64ce-4da8-9cf6-7bad68fb3a88")
+			(uuid "13833d99-6f55-4a48-9967-7c1deda6866d")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D109")
+					(reference "D234")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 119.38 158.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d698c178-d502-4dd4-8040-566e1f7655cb")
+		(property "Reference" "D235"
+			(at 119.38 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 119.38 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 119.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 119.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 119.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 119.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e933e502-efab-4c21-a5a4-1b46eb82b899")
+		)
+		(pin "2"
+			(uuid "4b663002-988a-4cb1-bb21-f2bc3efae761")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D235")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 99.06 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d83279c8-4119-47dc-82ae-19b776ed8e10")
+		(property "Reference" "D225"
+			(at 99.06 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 99.06 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 99.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "847d468e-dfec-4d90-87f4-3ae336402eeb")
+		)
+		(pin "2"
+			(uuid "5a05582d-d6bc-407d-9130-12d0acd0463a")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D225")
 					(unit 1)
 				)
 			)
@@ -6421,7 +8024,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 58.42 0)
+		(at 91.44 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6432,7 +8035,7 @@
 		(fields_autoplaced yes)
 		(uuid "e98a235b-e91a-48ea-b5d6-16bb7662d5bb")
 		(property "Reference" "#PWR0448"
-			(at 91.44 64.77 0)
+			(at 91.44 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6443,7 +8046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 63.5 0)
+			(at 91.44 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6453,7 +8056,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 58.42 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +8067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 58.42 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6475,7 +8078,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 58.42 0)
+			(at 91.44 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6492,6 +8095,96 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
 					(reference "#PWR0448")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 109.22 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f29dd1d7-a2f1-4e61-bc1f-29b101057de5")
+		(property "Reference" "D226"
+			(at 109.22 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 109.22 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 109.22 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5bc9cba-b6e5-4646-907c-90fe8f5bbe58")
+		)
+		(pin "2"
+			(uuid "e1801bb9-594a-476a-a22b-291afe571cb0")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D226")
 					(unit 1)
 				)
 			)
@@ -6732,8 +8425,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 223.52 50.8 0)
+		(lib_id "Device:D_TVS")
+		(at 119.38 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6741,9 +8434,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "faf125a5-7846-4913-b3e6-638d7101dd4e")
-		(property "Reference" "D132"
-			(at 223.52 62.23 0)
+		(uuid "fc5c0bf3-627e-467e-a094-59205b90bfb0")
+		(property "Reference" "D217"
+			(at 119.38 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6752,8 +8445,8 @@
 				)
 			)
 		)
-		(property "Value" "SZNUP2105L"
-			(at 223.52 64.77 0)
+		(property "Value" "H24VL10B"
+			(at 119.38 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6762,8 +8455,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 223.52 50.8 0)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6773,8 +8466,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 223.52 50.8 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6784,8 +8477,8 @@
 				)
 			)
 		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 223.52 50.8 0)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6795,8 +8488,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C233494"
-			(at 223.52 50.8 0)
+		(property "LCSC" "C20617912"
+			(at 119.38 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6805,20 +8498,107 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "3"
-			(uuid "bc316b48-405f-449a-9cf3-1cf5ce35e23e")
 		)
 		(pin "1"
-			(uuid "2c82fddf-37c7-4480-b23c-92e8668a2523")
+			(uuid "ac65faa5-6b85-4630-ac78-3f46f3ffe8a3")
 		)
 		(pin "2"
-			(uuid "8069cb0d-50e7-4af7-87bf-74bba0b51248")
+			(uuid "a0630c97-4bb4-406d-93ae-04190ec04284")
 		)
 		(instances
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
-					(reference "D132")
+					(reference "D217")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 160.02 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fce34e34-a9aa-419a-8c25-3636f39d4a01")
+		(property "Reference" "D211"
+			(at 160.02 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 160.02 64.77 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 160.02 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 160.02 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 160.02 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 160.02 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70083e82-e2b3-4b68-9dd0-c5bec54b1eb2")
+		)
+		(pin "2"
+			(uuid "5b961324-bd36-4b95-b44c-b28ef4bb3e20")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/1d2395d0-965a-4393-a175-ebb441a2cd54"
+					(reference "D211")
 					(unit 1)
 				)
 			)
