@@ -758,6 +758,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 90.17) (xy 50.8 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b311df6-dbfc-4ee5-b9ed-725dc2e40ad2")
+	)
+	(wire
+		(pts
 			(xy 153.67 137.16) (xy 151.13 137.16)
 		)
 		(stroke
@@ -765,6 +775,16 @@
 			(type default)
 		)
 		(uuid "373d3459-3af9-41f8-905c-44152a296b72")
+	)
+	(wire
+		(pts
+			(xy 48.26 93.98) (xy 50.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37cb1460-36e6-4d4f-b78d-d908f1b4d327")
 	)
 	(wire
 		(pts
@@ -838,6 +858,26 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 105.41) (xy 50.8 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d8cbb8-31b6-4340-beff-f8b4e7ccc463")
+	)
+	(wire
+		(pts
+			(xy 48.26 97.79) (xy 50.8 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a94bfccc-ef5b-4262-b065-c22dce4e6a00")
+	)
+	(wire
+		(pts
 			(xy 93.98 146.05) (xy 99.06 146.05)
 		)
 		(stroke
@@ -878,46 +918,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 146.05) (xy 104.14 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff368af8-d67e-41cb-9368-413424a1c104")
-	)
-	(wire
-		(pts
-			(xy 48.26 90.17) (xy 50.8 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b311df6-dbfc-4ee5-b9ed-725dc2e40ad2")
-	)
-	(wire
-		(pts
-			(xy 48.26 93.98) (xy 50.8 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37cb1460-36e6-4d4f-b78d-d908f1b4d327")
-	)
-	(wire
-		(pts
-			(xy 48.26 97.79) (xy 50.8 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a94bfccc-ef5b-4262-b065-c22dce4e6a00")
-	)
-	(wire
-		(pts
 			(xy 48.26 101.6) (xy 50.8 101.6)
 		)
 		(stroke
@@ -925,16 +925,6 @@
 			(type default)
 		)
 		(uuid "dfe9d656-bfe6-4b6b-b9ab-6bac534f3fb8")
-	)
-	(wire
-		(pts
-			(xy 48.26 105.41) (xy 50.8 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7d8cbb8-31b6-4340-beff-f8b4e7ccc463")
 	)
 	(wire
 		(pts
@@ -956,6 +946,26 @@
 		)
 		(uuid "f3b4af27-ea9a-436c-9df8-064cbea991b4")
 	)
+	(wire
+		(pts
+			(xy 109.22 146.05) (xy 104.14 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff368af8-d67e-41cb-9368-413424a1c104")
+	)
+	(label "UEN"
+		(at 50.8 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "344772e0-9e50-4bf3-b85e-0eaded45b4ba")
+	)
 	(label "AAL2"
 		(at 260.35 72.39 0)
 		(effects
@@ -976,6 +986,36 @@
 		)
 		(uuid "4452624b-d93a-4161-a627-7a7daf38cf0a")
 	)
+	(label "AAL2"
+		(at 50.8 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4def266f-cbf2-4fc0-aedb-b374f8a9fa32")
+	)
+	(label "AAL1"
+		(at 50.8 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b08e4b3-9164-43bb-9938-d1cec6f29e6c")
+	)
+	(label "~{DINT2}"
+		(at 50.8 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72a0b2e6-633b-4cd1-b66a-e30c623ae25c")
+	)
 	(label "~{DINT2}"
 		(at 205.74 48.26 0)
 		(effects
@@ -985,6 +1025,16 @@
 			(justify left bottom)
 		)
 		(uuid "76847e1c-1618-4594-ac0c-a67dd0317b95")
+	)
+	(label "~{DINT1}"
+		(at 50.8 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ad07c7a-a6af-4d1f-b39f-9ce3d0fac2c6")
 	)
 	(label "~{PINT}"
 		(at 153.67 90.17 0)
@@ -1007,6 +1057,16 @@
 		(uuid "9eab924c-9fd2-46cb-b561-fb049d3fe053")
 	)
 	(label "~{UFLT}"
+		(at 50.8 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a61dbecb-d737-44a7-98f5-40d7e5a6b348")
+	)
+	(label "~{UFLT}"
 		(at 153.67 137.16 0)
 		(effects
 			(font
@@ -1015,16 +1075,6 @@
 			(justify left bottom)
 		)
 		(uuid "c201b924-5338-496f-87e7-4b5ac6b7c8d3")
-	)
-	(label "UEN"
-		(at 125.73 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e87583cd-5a58-494c-8d3d-924be5fb03de")
 	)
 	(label "~{PINT}"
 		(at 50.8 90.17 0)
@@ -1037,64 +1087,14 @@
 		(uuid "c5a54800-d026-438a-8414-8fd6c1b8a426")
 	)
 	(label "UEN"
-		(at 50.8 93.98 0)
+		(at 125.73 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "344772e0-9e50-4bf3-b85e-0eaded45b4ba")
-	)
-	(label "~{UFLT}"
-		(at 50.8 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a61dbecb-d737-44a7-98f5-40d7e5a6b348")
-	)
-	(label "~{DINT1}"
-		(at 50.8 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ad07c7a-a6af-4d1f-b39f-9ce3d0fac2c6")
-	)
-	(label "~{DINT2}"
-		(at 50.8 105.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72a0b2e6-633b-4cd1-b66a-e30c623ae25c")
-	)
-	(label "AAL1"
-		(at 50.8 109.22 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b08e4b3-9164-43bb-9938-d1cec6f29e6c")
-	)
-	(label "AAL2"
-		(at 50.8 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4def266f-cbf2-4fc0-aedb-b374f8a9fa32")
+		(uuid "e87583cd-5a58-494c-8d3d-924be5fb03de")
 	)
 	(global_label "SDA"
 		(shape input)
@@ -1933,6 +1933,122 @@
 		)
 	)
 	(sheet
+		(at 25.4 86.36)
+		(size 22.86 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8b39b11a-fe78-4846-84e3-ff13436e4cf3")
+		(property "Sheetname" "Control Header"
+			(at 25.4 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "control_header.kicad_sch"
+			(at 25.4 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "~{PINT}" input
+			(at 48.26 90.17 0)
+			(uuid "fa1f299e-66c1-43ba-9689-dea4b8e34ba8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UEN" output
+			(at 48.26 93.98 0)
+			(uuid "502767df-f14a-4e5a-9725-43c6a134eb80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{UFLT}" input
+			(at 48.26 97.79 0)
+			(uuid "e4a923b9-3f12-4580-b6ca-fe719896986c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DINT1}" input
+			(at 48.26 101.6 0)
+			(uuid "0f18cc11-27d7-468a-b011-d35a7b052687")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DINT2}" input
+			(at 48.26 105.41 0)
+			(uuid "4224b273-0a58-4958-a349-d75cbf687486")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AAL1" input
+			(at 48.26 109.22 0)
+			(uuid "24c70773-d564-4316-bb3f-1774914b6d68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AAL2" input
+			(at 48.26 113.03 0)
+			(uuid "8ca3c84e-4ed6-4969-bf37-7559866edb45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7"
+					(page "41")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 234.95 87.63)
 		(size 22.86 12.7)
 		(exclude_from_sim no)
@@ -2382,122 +2498,6 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7"
 					(page "12")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 25.4 86.36)
-		(size 22.86 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "8b39b11a-fe78-4846-84e3-ff13436e4cf3")
-		(property "Sheetname" "Control Header"
-			(at 25.4 85.6484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "control_header.kicad_sch"
-			(at 25.4 117.4246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "~{PINT}" input
-			(at 48.26 90.17 0)
-			(uuid "fa1f299e-66c1-43ba-9689-dea4b8e34ba8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "UEN" output
-			(at 48.26 93.98 0)
-			(uuid "502767df-f14a-4e5a-9725-43c6a134eb80")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{UFLT}" input
-			(at 48.26 97.79 0)
-			(uuid "e4a923b9-3f12-4580-b6ca-fe719896986c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{DINT1}" input
-			(at 48.26 101.6 0)
-			(uuid "0f18cc11-27d7-468a-b011-d35a7b052687")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{DINT2}" input
-			(at 48.26 105.41 0)
-			(uuid "4224b273-0a58-4958-a349-d75cbf687486")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AAL1" input
-			(at 48.26 109.22 0)
-			(uuid "24c70773-d564-4316-bb3f-1774914b6d68")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "AAL2" input
-			(at 48.26 113.03 0)
-			(uuid "8ca3c84e-4ed6-4969-bf37-7559866edb45")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7"
-					(page "41")
 				)
 			)
 		)

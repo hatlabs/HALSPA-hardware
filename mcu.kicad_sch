@@ -2141,6 +2141,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -3152,8 +3318,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
 				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3163,6 +3333,8 @@
 			)
 			(property "Value" "TPD4E05U06DQA"
 				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3172,47 +3344,57 @@
 			)
 			(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "4-channel unidirectional ESD protection array, IO to GND, 5.5 V, USON-10. Use the flow-through footprint, where each pin number covers both pads of a pair."
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "ESD protection TVS array"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "USON*2.5x1.0mm*P0.5mm*FlowThrough*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "TPD4E05U06DQA_0_1"
@@ -3241,43 +3423,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -1.905) (xy 0 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.905) (xy 0 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -3.175) (xy 0.762 -3.175) (xy 0 -1.905) (xy -0.762 -3.175)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.905) (xy 0.762 -1.905)
+						(xy -0.762 1.905) (xy 0.762 1.905)
 					)
 					(stroke
 						(width 0)
@@ -3301,7 +3447,43 @@
 				)
 				(polyline
 					(pts
-						(xy -0.762 1.905) (xy 0.762 1.905)
+						(xy -0.762 -1.905) (xy 0.762 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -3.175) (xy 0.762 -3.175) (xy 0 -1.905) (xy -0.762 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.905) (xy 0 0.635)
 					)
 					(stroke
 						(width 0)
@@ -3350,6 +3532,24 @@
 					)
 				)
 				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "IO3"
@@ -3378,24 +3578,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3451,7 +3633,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3462,7 +3644,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3500,7 +3682,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3512,19 +3694,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3536,19 +3706,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3560,7 +3718,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -3570,8 +3728,8 @@
 			)
 			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -3588,8 +3746,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -4117,10 +4275,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 111.76 144.78)
-		(uuid "a5870ede-bebd-4525-a787-83824c88779c")
-	)
 	(junction
 		(at 72.39 57.15)
 		(diameter 0)
@@ -4258,12 +4412,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f17b77d-76a6-403f-9a12-4977d4066d2f")
-	)
-	(junction
-		(at 176.53 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "30668963-1395-45fc-ab62-9b371805d9c4")
 	)
 	(junction
 		(at 138.43 26.67)
@@ -4608,6 +4756,12 @@
 		(uuid "bc2baf2e-c4e5-4b66-b6e2-885fe2cd4869")
 	)
 	(junction
+		(at 162.56 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c16e228c-cd3c-41f5-bbca-e10e216cedcc")
+	)
+	(junction
 		(at 138.43 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4709,9 +4863,17 @@
 		(color 0 0 0 0)
 		(uuid "fffae25a-840b-407c-a1fb-e272ef4fc5f5")
 	)
+	(no_connect
+		(at 38.1 113.03)
+		(uuid "1db741b1-b677-4bf6-a3c9-b38bb2a0cbb6")
+	)
+	(no_connect
+		(at 38.1 115.57)
+		(uuid "1f2dd0ab-7530-448e-b571-a92e7854612c")
+	)
 	(wire
 		(pts
-			(xy 201.93 104.14) (xy 205.74 104.14)
+			(xy 210.82 102.87) (xy 213.36 102.87)
 		)
 		(stroke
 			(width 0)
@@ -4771,7 +4933,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 191.77) (xy 40.64 191.77)
+			(xy 26.67 185.42) (xy 44.45 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4811,6 +4973,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 167.64) (xy 140.97 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b0c366f-e2cf-40c7-80b2-21a0a3f54c4b")
+	)
+	(wire
+		(pts
 			(xy 138.43 39.37) (xy 120.65 39.37)
 		)
 		(stroke
@@ -4841,7 +5013,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 189.23) (xy 88.9 189.23)
+			(xy 74.93 182.88) (xy 93.98 182.88)
 		)
 		(stroke
 			(width 0)
@@ -4851,7 +5023,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 186.69) (xy 88.9 186.69)
+			(xy 74.93 180.34) (xy 93.98 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4931,7 +5103,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 191.77) (xy 52.07 191.77)
+			(xy 54.61 185.42) (xy 58.42 185.42)
 		)
 		(stroke
 			(width 0)
@@ -4958,6 +5130,16 @@
 			(type default)
 		)
 		(uuid "14d80570-1495-48be-8fba-9553f7a0c854")
+	)
+	(wire
+		(pts
+			(xy 133.35 156.21) (xy 133.35 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14e2649a-643a-47ba-9606-5cd5c420eeaf")
 	)
 	(wire
 		(pts
@@ -4988,6 +5170,16 @@
 			(type default)
 		)
 		(uuid "16f7b0fa-922f-44df-9f96-ce86377931c7")
+	)
+	(wire
+		(pts
+			(xy 162.56 39.37) (xy 144.78 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1787ce25-eea9-4aea-bef3-dd8f795d9a12")
 	)
 	(wire
 		(pts
@@ -5111,7 +5303,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 176.53) (xy 40.64 176.53)
+			(xy 26.67 170.18) (xy 44.45 170.18)
 		)
 		(stroke
 			(width 0)
@@ -5131,7 +5323,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 189.23) (xy 100.33 189.23)
+			(xy 104.14 182.88) (xy 106.68 182.88)
 		)
 		(stroke
 			(width 0)
@@ -5141,7 +5333,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 106.68) (xy 194.31 106.68)
+			(xy 181.61 105.41) (xy 200.66 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5151,7 +5343,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 194.31) (xy 40.64 194.31)
+			(xy 26.67 187.96) (xy 44.45 187.96)
 		)
 		(stroke
 			(width 0)
@@ -5161,7 +5353,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 189.23) (xy 52.07 189.23)
+			(xy 54.61 182.88) (xy 58.42 182.88)
 		)
 		(stroke
 			(width 0)
@@ -5171,7 +5363,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 109.22) (xy 194.31 109.22)
+			(xy 181.61 107.95) (xy 200.66 107.95)
 		)
 		(stroke
 			(width 0)
@@ -5191,23 +5383,13 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 189.23) (xy 40.64 189.23)
+			(xy 26.67 182.88) (xy 44.45 182.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "29fc5c13-59c7-48ee-9ffd-511ce27faa04")
-	)
-	(wire
-		(pts
-			(xy 176.53 39.37) (xy 207.01 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29fec234-ef03-4baf-a66d-2ceb711a33bc")
 	)
 	(wire
 		(pts
@@ -5371,7 +5553,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 194.31) (xy 100.33 194.31)
+			(xy 104.14 187.96) (xy 106.68 187.96)
 		)
 		(stroke
 			(width 0)
@@ -5441,7 +5623,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 176.53) (xy 100.33 176.53)
+			(xy 104.14 170.18) (xy 106.68 170.18)
 		)
 		(stroke
 			(width 0)
@@ -5561,7 +5743,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 181.61) (xy 88.9 181.61)
+			(xy 74.93 175.26) (xy 93.98 175.26)
 		)
 		(stroke
 			(width 0)
@@ -5591,7 +5773,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 186.69) (xy 52.07 186.69)
+			(xy 54.61 180.34) (xy 58.42 180.34)
 		)
 		(stroke
 			(width 0)
@@ -5621,7 +5803,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 173.99) (xy 52.07 173.99)
+			(xy 54.61 167.64) (xy 58.42 167.64)
 		)
 		(stroke
 			(width 0)
@@ -5631,7 +5813,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 191.77) (xy 100.33 191.77)
+			(xy 104.14 185.42) (xy 106.68 185.42)
 		)
 		(stroke
 			(width 0)
@@ -5731,7 +5913,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 176.53) (xy 52.07 176.53)
+			(xy 54.61 170.18) (xy 58.42 170.18)
 		)
 		(stroke
 			(width 0)
@@ -5758,6 +5940,16 @@
 			(type default)
 		)
 		(uuid "5feb17e9-e235-4a64-99cc-0d0268493064")
+	)
+	(wire
+		(pts
+			(xy 133.35 146.05) (xy 133.35 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "607c01c2-4bde-473c-b75f-dc407535f903")
 	)
 	(wire
 		(pts
@@ -5801,7 +5993,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 96.52) (xy 194.31 96.52)
+			(xy 181.61 95.25) (xy 200.66 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5841,7 +6033,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 91.44) (xy 205.74 91.44)
+			(xy 210.82 90.17) (xy 213.36 90.17)
 		)
 		(stroke
 			(width 0)
@@ -6021,6 +6213,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 172.72) (xy 154.94 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803c51b1-cc5d-4f5f-934e-58132a97188f")
+	)
+	(wire
+		(pts
 			(xy 57.15 64.77) (xy 57.15 52.07)
 		)
 		(stroke
@@ -6061,7 +6263,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 173.99) (xy 40.64 173.99)
+			(xy 26.67 167.64) (xy 44.45 167.64)
 		)
 		(stroke
 			(width 0)
@@ -6111,7 +6313,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 176.53) (xy 88.9 176.53)
+			(xy 74.93 170.18) (xy 93.98 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6161,7 +6363,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 93.98) (xy 205.74 93.98)
+			(xy 210.82 92.71) (xy 213.36 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6201,7 +6403,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 93.98) (xy 194.31 93.98)
+			(xy 181.61 92.71) (xy 200.66 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6351,7 +6553,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 109.22) (xy 205.74 109.22)
+			(xy 210.82 107.95) (xy 213.36 107.95)
 		)
 		(stroke
 			(width 0)
@@ -6421,7 +6623,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 101.6) (xy 205.74 101.6)
+			(xy 210.82 100.33) (xy 213.36 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6431,7 +6633,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 88.9) (xy 205.74 88.9)
+			(xy 210.82 87.63) (xy 213.36 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6451,7 +6653,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 181.61) (xy 100.33 181.61)
+			(xy 104.14 175.26) (xy 106.68 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6481,7 +6683,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 194.31) (xy 88.9 194.31)
+			(xy 74.93 187.96) (xy 93.98 187.96)
 		)
 		(stroke
 			(width 0)
@@ -6491,7 +6693,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 173.99) (xy 100.33 173.99)
+			(xy 104.14 167.64) (xy 106.68 167.64)
 		)
 		(stroke
 			(width 0)
@@ -6511,7 +6713,17 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 96.52) (xy 205.74 96.52)
+			(xy 162.56 39.37) (xy 162.56 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a3c191-1a76-449f-b749-806ec7225091")
+	)
+	(wire
+		(pts
+			(xy 210.82 95.25) (xy 213.36 95.25)
 		)
 		(stroke
 			(width 0)
@@ -6531,7 +6743,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 179.07) (xy 88.9 179.07)
+			(xy 74.93 172.72) (xy 93.98 172.72)
 		)
 		(stroke
 			(width 0)
@@ -6631,13 +6843,23 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 179.07) (xy 40.64 179.07)
+			(xy 26.67 172.72) (xy 44.45 172.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "af0cc32a-4df3-475a-9b9f-4ddc76bc24e9")
+	)
+	(wire
+		(pts
+			(xy 151.13 167.64) (xy 154.94 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe95e0d-2a79-49eb-8386-18105ce364e2")
 	)
 	(wire
 		(pts
@@ -6711,7 +6933,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 88.9) (xy 194.31 88.9)
+			(xy 181.61 87.63) (xy 200.66 87.63)
 		)
 		(stroke
 			(width 0)
@@ -6761,7 +6983,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 106.68) (xy 205.74 106.68)
+			(xy 210.82 105.41) (xy 213.36 105.41)
 		)
 		(stroke
 			(width 0)
@@ -6781,7 +7003,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 181.61) (xy 40.64 181.61)
+			(xy 26.67 175.26) (xy 44.45 175.26)
 		)
 		(stroke
 			(width 0)
@@ -6821,7 +7043,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 91.44) (xy 194.31 91.44)
+			(xy 181.61 90.17) (xy 200.66 90.17)
 		)
 		(stroke
 			(width 0)
@@ -6831,7 +7053,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 186.69) (xy 40.64 186.69)
+			(xy 26.67 180.34) (xy 44.45 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6841,7 +7063,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 26.67) (xy 162.56 52.07)
+			(xy 162.56 26.67) (xy 162.56 39.37)
 		)
 		(stroke
 			(width 0)
@@ -6851,7 +7073,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 194.31) (xy 52.07 194.31)
+			(xy 54.61 187.96) (xy 58.42 187.96)
 		)
 		(stroke
 			(width 0)
@@ -6861,7 +7083,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 186.69) (xy 100.33 186.69)
+			(xy 104.14 180.34) (xy 106.68 180.34)
 		)
 		(stroke
 			(width 0)
@@ -6951,7 +7173,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 179.07) (xy 52.07 179.07)
+			(xy 54.61 172.72) (xy 58.42 172.72)
 		)
 		(stroke
 			(width 0)
@@ -7021,7 +7243,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 39.37) (xy 144.78 39.37)
+			(xy 162.56 39.37) (xy 207.01 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7061,7 +7283,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 181.61) (xy 52.07 181.61)
+			(xy 54.61 175.26) (xy 58.42 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7071,7 +7293,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 191.77) (xy 88.9 191.77)
+			(xy 74.93 185.42) (xy 93.98 185.42)
 		)
 		(stroke
 			(width 0)
@@ -7121,7 +7343,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 173.99) (xy 88.9 173.99)
+			(xy 74.93 167.64) (xy 93.98 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7171,7 +7393,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 101.6) (xy 194.31 101.6)
+			(xy 181.61 100.33) (xy 200.66 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7198,6 +7420,16 @@
 			(type default)
 		)
 		(uuid "ed6460b3-d98c-4372-8587-c9ee0bea5a49")
+	)
+	(wire
+		(pts
+			(xy 123.19 172.72) (xy 140.97 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed8f9a87-d108-4828-8f65-9d4bb96b4d78")
 	)
 	(wire
 		(pts
@@ -7231,7 +7463,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 104.14) (xy 194.31 104.14)
+			(xy 181.61 102.87) (xy 200.66 102.87)
 		)
 		(stroke
 			(width 0)
@@ -7301,7 +7533,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 179.07) (xy 100.33 179.07)
+			(xy 104.14 172.72) (xy 106.68 172.72)
 		)
 		(stroke
 			(width 0)
@@ -7400,7 +7632,7 @@
 		(uuid "06f350ba-1246-4e4a-95a2-81dec5a3bb7a")
 	)
 	(label "GPIO5"
-		(at 52.07 189.23 0)
+		(at 58.42 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7429,8 +7661,18 @@
 		)
 		(uuid "0bc41cd1-f320-451a-b1a7-d2bcbe636d1d")
 	)
+	(label "rGPIO4"
+		(at 128.27 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0c3bb165-a0c2-4f57-87e2-0027b408e617")
+	)
 	(label "GPIO26_ADC0"
-		(at 173.99 104.14 180)
+		(at 181.61 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7450,7 +7692,7 @@
 		(uuid "0cdd1cde-f250-4ddd-9883-6e3f63ef88d5")
 	)
 	(label "rGPIO1"
-		(at 20.32 176.53 180)
+		(at 26.67 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7510,7 +7752,7 @@
 		(uuid "167a6d50-c18e-4328-86b5-26e2b1c82880")
 	)
 	(label "GPIO14"
-		(at 100.33 191.77 0)
+		(at 106.68 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7529,6 +7771,16 @@
 		)
 		(uuid "19834d60-8dda-4ecb-acf8-d363ff0540ba")
 	)
+	(label "rGPIO28_ADC2"
+		(at 128.27 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a98b001-4586-4130-89a0-9f143b771daa")
+	)
 	(label "rGPIO17"
 		(at 257.81 68.58 0)
 		(effects
@@ -7540,7 +7792,7 @@
 		(uuid "1e88f3b7-9510-4631-b597-c0f4c090cc20")
 	)
 	(label "GPIO4"
-		(at 52.07 186.69 0)
+		(at 58.42 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7560,7 +7812,7 @@
 		(uuid "1f8897fe-39ca-4eb1-9d58-8d205814811f")
 	)
 	(label "GPIO16"
-		(at 173.99 88.9 180)
+		(at 181.61 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7578,6 +7830,16 @@
 			(justify right bottom)
 		)
 		(uuid "21e6eb32-4a93-4f1f-bb16-6b618c7bcd9b")
+	)
+	(label "SWDIO"
+		(at 38.1 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2553c846-5bb8-476a-a976-3df06f534bee")
 	)
 	(label "GPIO6"
 		(at 81.28 41.91 180)
@@ -7600,7 +7862,7 @@
 		(uuid "29556fbd-cf68-4c64-998c-81fae4c15330")
 	)
 	(label "rGPIO28_ADC2"
-		(at 205.74 109.22 0)
+		(at 213.36 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7608,6 +7870,26 @@
 			(justify left bottom)
 		)
 		(uuid "2b9cea45-8ae5-47c1-8b48-45174c82b958")
+	)
+	(label "PICO_SDA"
+		(at 154.94 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c59a98b-eecb-444e-8e8d-f9c007fbdd2a")
+	)
+	(label "rGPIO19"
+		(at 128.27 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2e889f23-5be0-4d05-9f22-ac52494722d0")
 	)
 	(label "rGPIO4"
 		(at 240.03 35.56 180)
@@ -7620,7 +7902,7 @@
 		(uuid "2eeb27f9-f9da-48ab-b995-e9b2ee3622c3")
 	)
 	(label "GPIO6"
-		(at 52.07 191.77 0)
+		(at 58.42 185.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7630,7 +7912,7 @@
 		(uuid "31ddc42f-eaf5-4da2-a63b-e84c844840a7")
 	)
 	(label "GPIO27_ADC1"
-		(at 173.99 106.68 180)
+		(at 181.61 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7649,8 +7931,18 @@
 		)
 		(uuid "3489b61b-a836-4d4a-a43a-d2165e1d7847")
 	)
+	(label "rGPIO13"
+		(at 128.27 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "36d0571b-04d5-4563-bf9c-5477f5137579")
+	)
 	(label "rGPIO27_ADC1"
-		(at 205.74 106.68 0)
+		(at 213.36 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7690,7 +7982,7 @@
 		(uuid "3d66421f-cbf9-4dd6-bb8b-290d62823e5d")
 	)
 	(label "GPIO2"
-		(at 52.07 179.07 0)
+		(at 58.42 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7710,7 +8002,7 @@
 		(uuid "3f52b463-6c4e-4906-b501-1cf856d2f3f8")
 	)
 	(label "rGPIO0"
-		(at 20.32 173.99 180)
+		(at 26.67 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7718,6 +8010,16 @@
 			(justify right bottom)
 		)
 		(uuid "40437003-deaa-4abb-ac0e-36654458dc78")
+	)
+	(label "rGPIO17"
+		(at 86.36 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4163fbdc-0a72-45e5-b61f-500687361ed6")
 	)
 	(label "ADC_VREF"
 		(at 257.81 35.56 0)
@@ -7729,6 +8031,16 @@
 		)
 		(uuid "4185dd45-87c8-423d-997e-613ec88f7c25")
 	)
+	(label "PICO_SCL"
+		(at 86.36 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "432d2e9b-ee1e-4826-8b44-afb30bc2a8d4")
+	)
 	(label "RUN"
 		(at 191.77 46.99 0)
 		(effects
@@ -7739,8 +8051,18 @@
 		)
 		(uuid "4652141d-c686-45a4-96ed-a57a741a3d41")
 	)
+	(label "SWDIO"
+		(at 259.08 91.44 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "48995fcf-264b-4b8c-87f9-89883d00fb0e")
+	)
 	(label "GPIO11"
-		(at 100.33 181.61 0)
+		(at 106.68 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7759,6 +8081,16 @@
 		)
 		(uuid "4e1a07cd-2a58-45ea-b37a-c0e82731be25")
 	)
+	(label "rGPIO27_ADC1"
+		(at 86.36 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52005fc4-87fc-441b-8f40-2cfab5404800")
+	)
 	(label "PICO_5V"
 		(at 257.81 22.86 0)
 		(effects
@@ -7770,7 +8102,7 @@
 		(uuid "536b972d-3ff1-4469-94ca-c76ebd1c8986")
 	)
 	(label "GPIO19"
-		(at 173.99 96.52 180)
+		(at 181.61 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7810,7 +8142,7 @@
 		(uuid "58255d30-f96a-456c-b1f0-c04c7f0efc29")
 	)
 	(label "rGPIO7"
-		(at 20.32 194.31 180)
+		(at 26.67 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7820,7 +8152,7 @@
 		(uuid "596b8fb7-fd90-422c-9cc1-9e4ba3bed116")
 	)
 	(label "GPIO1"
-		(at 52.07 176.53 0)
+		(at 58.42 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7830,7 +8162,7 @@
 		(uuid "5c6fa041-f0b9-4bbe-87d4-e8cc771df9cc")
 	)
 	(label "GPIO18"
-		(at 173.99 93.98 180)
+		(at 181.61 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7860,7 +8192,7 @@
 		(uuid "6253995b-e795-4d95-b35a-f43a78452940")
 	)
 	(label "rGPIO3"
-		(at 20.32 181.61 180)
+		(at 26.67 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7920,7 +8252,7 @@
 		(uuid "71a4bbc6-dd58-4efc-9b62-3dd084a34337")
 	)
 	(label "rGPIO14"
-		(at 68.58 191.77 180)
+		(at 74.93 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7940,7 +8272,7 @@
 		(uuid "7355b69c-e4ed-474c-a977-c45e2f7ba09f")
 	)
 	(label "rGPIO6"
-		(at 20.32 191.77 180)
+		(at 26.67 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7950,7 +8282,7 @@
 		(uuid "75693b27-5a83-44e1-a013-26962b5884da")
 	)
 	(label "rGPIO19"
-		(at 205.74 96.52 0)
+		(at 213.36 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7990,7 +8322,7 @@
 		(uuid "797115ca-ca53-4c3e-acb2-4be66299af5e")
 	)
 	(label "rGPIO11"
-		(at 68.58 181.61 180)
+		(at 74.93 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8020,7 +8352,7 @@
 		(uuid "7bb76d89-8386-42ba-91bc-2de81ca8eed3")
 	)
 	(label "GPIO15"
-		(at 100.33 194.31 0)
+		(at 106.68 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8028,6 +8360,26 @@
 			(justify left bottom)
 		)
 		(uuid "7fb98920-16c0-4c8f-a3ab-05da7188c652")
+	)
+	(label "rGPIO3"
+		(at 86.36 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "80d746c9-4a25-4716-a772-680f728a20f8")
+	)
+	(label "SWCLK"
+		(at 38.1 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81359cc2-0d54-438f-85fe-6344ec96e78a")
 	)
 	(label "rGPIO22"
 		(at 191.77 49.53 0)
@@ -8099,8 +8451,18 @@
 		)
 		(uuid "8c65fd4c-1ba9-49ce-98ed-9167add5ac39")
 	)
+	(label "rGPIO11"
+		(at 86.36 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8d4fcf40-881c-4d6d-a279-d183d969fd03")
+	)
 	(label "GPIO9"
-		(at 100.33 176.53 0)
+		(at 106.68 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8108,6 +8470,16 @@
 			(justify left bottom)
 		)
 		(uuid "8e8b5103-078e-463d-8c61-ea87f9b3a0b7")
+	)
+	(label "rGPIO9"
+		(at 128.27 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8feceaaa-452f-46d0-90bb-7e1a301f0277")
 	)
 	(label "PICO_3V3"
 		(at 191.77 31.75 0)
@@ -8120,7 +8492,7 @@
 		(uuid "90334972-2e20-4f0e-a2f9-39faf8cde0e1")
 	)
 	(label "GPIO13"
-		(at 100.33 189.23 0)
+		(at 106.68 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8149,8 +8521,18 @@
 		)
 		(uuid "91d3646e-754d-40d9-9cba-ca3d4a8010b0")
 	)
+	(label "rGPIO16"
+		(at 86.36 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "91d41ea0-f5e9-4c13-96f8-75a038059a59")
+	)
 	(label "rGPIO9"
-		(at 68.58 176.53 180)
+		(at 74.93 170.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8158,6 +8540,16 @@
 			(justify right bottom)
 		)
 		(uuid "92ae4010-c86f-44ed-baf1-ed012d224efa")
+	)
+	(label "PICO_SDA"
+		(at 86.36 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "936438fe-6c5d-44d1-b8a2-9224dbf99aa3")
 	)
 	(label "rGPIO17"
 		(at 191.77 67.31 0)
@@ -8170,7 +8562,7 @@
 		(uuid "94d257bc-8a28-4665-be78-8ce21bba6dfd")
 	)
 	(label "rGPIO13"
-		(at 68.58 189.23 180)
+		(at 74.93 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8178,6 +8570,16 @@
 			(justify right bottom)
 		)
 		(uuid "97fad9f1-8eb7-441f-b39d-c31a599670f6")
+	)
+	(label "rGPIO6"
+		(at 86.36 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a07674e-6ef3-4c1d-99ee-633d83d3eb18")
 	)
 	(label "rGPIO2"
 		(at 240.03 30.48 180)
@@ -8189,6 +8591,16 @@
 		)
 		(uuid "9a6644d2-d318-4167-b30f-b9035fd5d1d4")
 	)
+	(label "rGPIO5"
+		(at 128.27 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9aed7adb-e580-4231-95eb-a66f9d03980c")
+	)
 	(label "rGPIO13"
 		(at 35.56 62.23 180)
 		(effects
@@ -8198,6 +8610,16 @@
 			(justify right bottom)
 		)
 		(uuid "9c18da10-3126-4f4c-97a6-ced04a401ffa")
+	)
+	(label "SWCLK"
+		(at 254 91.44 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c691c68-68be-4c86-81e8-c56d51108fd7")
 	)
 	(label "GPIO27_ADC1"
 		(at 123.19 41.91 0)
@@ -8209,6 +8631,16 @@
 		)
 		(uuid "9db16940-dfe8-48b4-bb44-0188a2471731")
 	)
+	(label "rGPIO7"
+		(at 86.36 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e45b2b3-80a2-41e1-997d-e6ffaac64e80")
+	)
 	(label "GPIO2"
 		(at 81.28 29.21 180)
 		(effects
@@ -8219,8 +8651,28 @@
 		)
 		(uuid "a6c17f49-6772-46c1-bd56-f1963879f7b6")
 	)
+	(label "rGPIO18"
+		(at 128.27 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7a3560d-a365-4f42-9638-ed86ca31c18a")
+	)
+	(label "rGPIO12"
+		(at 128.27 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa54af13-0b11-4776-8bee-e738559629b1")
+	)
 	(label "rGPIO2"
-		(at 20.32 179.07 180)
+		(at 26.67 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8230,7 +8682,7 @@
 		(uuid "aa6c7c33-a698-4df2-b8fa-be84051df748")
 	)
 	(label "rGPIO17"
-		(at 205.74 91.44 0)
+		(at 213.36 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8249,6 +8701,16 @@
 		)
 		(uuid "aed35369-ebaa-4c07-a174-11596099d577")
 	)
+	(label "rGPIO2"
+		(at 86.36 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "afc55838-83cb-464f-8278-ab6c6de1ead0")
+	)
 	(label "rGPIO5"
 		(at 240.03 38.1 180)
 		(effects
@@ -8260,7 +8722,7 @@
 		(uuid "afe849fc-78db-4c6c-a614-e7aac80314fc")
 	)
 	(label "rGPIO4"
-		(at 20.32 186.69 180)
+		(at 26.67 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8290,7 +8752,7 @@
 		(uuid "b34eca17-9713-4ecc-8e7f-9dc46debee04")
 	)
 	(label "rGPIO18"
-		(at 205.74 93.98 0)
+		(at 213.36 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8310,7 +8772,7 @@
 		(uuid "b5af574a-ad87-4488-ab1f-1403ede6ad3b")
 	)
 	(label "GPIO7"
-		(at 52.07 194.31 0)
+		(at 58.42 187.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8320,7 +8782,7 @@
 		(uuid "b5c0d7f3-40ae-48d4-9ac3-82a1905390c9")
 	)
 	(label "GPIO3"
-		(at 52.07 181.61 0)
+		(at 58.42 175.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8330,7 +8792,7 @@
 		(uuid "b780f9b4-d522-4a6c-9e77-81e5a98d275c")
 	)
 	(label "GPIO8"
-		(at 100.33 173.99 0)
+		(at 106.68 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8348,6 +8810,16 @@
 			(justify left bottom)
 		)
 		(uuid "ba1c7896-505b-4e46-81b7-1ebe06a806b1")
+	)
+	(label "ADC_VREF"
+		(at 128.27 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc4c4479-0e39-457e-90e2-115bce94ce2a")
 	)
 	(label "rGPIO3"
 		(at 35.56 31.75 180)
@@ -8370,7 +8842,7 @@
 		(uuid "be7debe6-d114-4086-a81e-c52909920af1")
 	)
 	(label "rGPIO12"
-		(at 68.58 186.69 180)
+		(at 74.93 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8380,7 +8852,7 @@
 		(uuid "bfa6f737-3efd-4109-9c9e-61393050e104")
 	)
 	(label "GPIO12"
-		(at 100.33 186.69 0)
+		(at 106.68 180.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8388,6 +8860,16 @@
 			(justify left bottom)
 		)
 		(uuid "c150767f-4293-4df9-9e1f-8a8c34c4bd23")
+	)
+	(label "rGPIO15"
+		(at 86.36 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c1f6b5d7-3ef0-43ab-b6f8-b8b94b04e21f")
 	)
 	(label "GPIO8"
 		(at 81.28 46.99 180)
@@ -8408,6 +8890,16 @@
 			(justify right bottom)
 		)
 		(uuid "c71ae4f6-677c-497e-9f73-e00454199c06")
+	)
+	(label "rGPIO22"
+		(at 128.27 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c801ff8d-1ea3-49ac-bdcf-3fab3d22f31d")
 	)
 	(label "PICO_3V3"
 		(at 257.81 33.02 0)
@@ -8430,7 +8922,7 @@
 		(uuid "c8a2ee40-24bd-4d3e-803e-467db81f7b31")
 	)
 	(label "GPIO28_ADC2"
-		(at 173.99 109.22 180)
+		(at 181.61 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8450,7 +8942,7 @@
 		(uuid "cc73e392-0a04-4635-bd4d-24d8a2f4514c")
 	)
 	(label "GPIO0"
-		(at 52.07 173.99 0)
+		(at 58.42 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8459,8 +8951,18 @@
 		)
 		(uuid "ce3f63ed-3cb0-46be-84d5-43db3b23244e")
 	)
+	(label "rGPIO0"
+		(at 86.36 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce9482b2-38bf-46ef-a316-3211bba05a0a")
+	)
 	(label "GPIO10"
-		(at 100.33 179.07 0)
+		(at 106.68 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8480,7 +8982,7 @@
 		(uuid "cff4eb7b-c4e0-45e0-b411-0e260794421e")
 	)
 	(label "rGPIO16"
-		(at 205.74 88.9 0)
+		(at 213.36 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8520,7 +9022,7 @@
 		(uuid "d8fc9e4f-1e4c-48a2-a9d7-2faf4446d82f")
 	)
 	(label "GPIO22"
-		(at 173.99 101.6 180)
+		(at 181.61 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8550,7 +9052,7 @@
 		(uuid "d9f2a99e-ea1a-4afd-8546-9c6dd954361a")
 	)
 	(label "GPIO17"
-		(at 173.99 91.44 180)
+		(at 181.61 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8560,7 +9062,7 @@
 		(uuid "da154309-98f8-4e58-bd89-e74feead4e91")
 	)
 	(label "rGPIO5"
-		(at 20.32 189.23 180)
+		(at 26.67 182.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8590,7 +9092,7 @@
 		(uuid "ddccd5d4-be3d-44af-809f-620a57a155e6")
 	)
 	(label "rGPIO22"
-		(at 205.74 101.6 0)
+		(at 213.36 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8599,8 +9101,18 @@
 		)
 		(uuid "dfaf3c63-21cf-43da-8a80-3863539daba6")
 	)
+	(label "RUN"
+		(at 128.27 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfbdce7e-4e69-41b2-86a6-426549f230bb")
+	)
 	(label "rGPIO15"
-		(at 68.58 194.31 180)
+		(at 74.93 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8620,7 +9132,7 @@
 		(uuid "e32c4937-8f12-4202-b9fc-88e328dddc3b")
 	)
 	(label "rGPIO26_ADC0"
-		(at 205.74 104.14 0)
+		(at 213.36 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8628,6 +9140,26 @@
 			(justify left bottom)
 		)
 		(uuid "e32d779b-6909-4c31-9362-e7a91abc4120")
+	)
+	(label "rGPIO10"
+		(at 86.36 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e3535a4d-8242-4762-9413-b98f9cbea3d5")
+	)
+	(label "rGPIO14"
+		(at 86.36 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e35b99fe-57de-4e6d-b2ed-7e14314bc146")
 	)
 	(label "rGPIO19"
 		(at 191.77 59.69 0)
@@ -8638,6 +9170,16 @@
 			(justify left bottom)
 		)
 		(uuid "e4f24615-0d0f-458e-9ec8-661a4d49a8a2")
+	)
+	(label "rGPIO26_ADC0"
+		(at 86.36 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e528d71e-13ab-4b3f-af85-a73bce19cde9")
 	)
 	(label "VSYS"
 		(at 191.77 24.13 0)
@@ -8659,8 +9201,18 @@
 		)
 		(uuid "ebd587ec-8a2d-4dad-b2f5-0d8b0509582d")
 	)
+	(label "3V3_EN"
+		(at 133.35 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee427110-90a5-4725-ba3f-639b35681796")
+	)
 	(label "rGPIO10"
-		(at 68.58 179.07 180)
+		(at 74.93 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8709,6 +9261,16 @@
 		)
 		(uuid "f8e41478-7211-4170-a389-75052d2b2d30")
 	)
+	(label "rGPIO1"
+		(at 86.36 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f93198ca-9c60-482d-8ad3-be19cd809786")
+	)
 	(label "RUN"
 		(at 257.81 48.26 0)
 		(effects
@@ -8720,7 +9282,7 @@
 		(uuid "f95eaabf-9df2-463c-9b0b-b2465df67bd7")
 	)
 	(label "rGPIO8"
-		(at 68.58 173.99 180)
+		(at 74.93 167.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8728,6 +9290,16 @@
 			(justify right bottom)
 		)
 		(uuid "fc22260b-c713-4f3f-bd31-6b692afbf6b3")
+	)
+	(label "PICO_SCL"
+		(at 154.94 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc96a0fe-ea87-4510-b067-044526bc2dc5")
 	)
 	(label "PICO_5V"
 		(at 191.77 21.59 0)
@@ -8749,9 +9321,19 @@
 		)
 		(uuid "fdbbbd34-76aa-4ea4-8235-753c1c330784")
 	)
+	(label "rGPIO8"
+		(at 128.27 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ff443294-eaf9-48a1-a9a6-6ad2f739da8e")
+	)
 	(global_label "SCL"
 		(shape input)
-		(at 116.84 179.07 180)
+		(at 123.19 172.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8761,7 +9343,7 @@
 		)
 		(uuid "382cb614-8642-45c5-bb7d-5cfaa15c1248")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 179.07 0)
+			(at 116.84 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8775,7 +9357,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 116.84 173.99 180)
+		(at 123.19 167.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8785,7 +9367,7 @@
 		)
 		(uuid "9a1c27d5-acc1-4e3a-80ba-86c5cde3a406")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 110.49 173.99 0)
+			(at 116.84 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8846,556 +9428,6 @@
 				(justify left)
 			)
 		)
-	)
-	(label "GPIO0"
-		(at 27.94 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d24e8d54-6383-4e73-b1ea-1baa33a01fc3")
-	)
-	(label "GPIO1"
-		(at 27.94 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7444b865-4e40-4760-b7b7-da05f536dada")
-	)
-	(label "GPIO2"
-		(at 27.94 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "155f9d45-990a-4e38-bb51-1101a817cefb")
-	)
-	(label "GPIO3"
-		(at 27.94 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "661de697-477f-4459-a0cf-ad421d27de88")
-	)
-	(label "rGPIO0"
-		(at 69.85 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ce9482b2-38bf-46ef-a316-3211bba05a0a")
-	)
-	(label "rGPIO1"
-		(at 69.85 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f93198ca-9c60-482d-8ad3-be19cd809786")
-	)
-	(label "rGPIO2"
-		(at 69.85 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "afc55838-83cb-464f-8278-ab6c6de1ead0")
-	)
-	(label "rGPIO3"
-		(at 69.85 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "80d746c9-4a25-4716-a772-680f728a20f8")
-	)
-	(label "GPIO4"
-		(at 27.94 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fe52fbb6-b8d2-4604-af80-f290b2705f05")
-	)
-	(label "GPIO5"
-		(at 27.94 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1eec09f7-d72f-42b5-a9cb-3a4740c5065c")
-	)
-	(label "GPIO6"
-		(at 27.94 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a3dd0656-e268-4b93-bc60-6fa822326fce")
-	)
-	(label "GPIO7"
-		(at 27.94 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ff0e35f9-2f33-4695-92a6-30c7c6c9c54d")
-	)
-	(label "rGPIO4"
-		(at 69.85 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0c3bb165-a0c2-4f57-87e2-0027b408e617")
-	)
-	(label "rGPIO5"
-		(at 69.85 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9aed7adb-e580-4231-95eb-a66f9d03980c")
-	)
-	(label "rGPIO6"
-		(at 69.85 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9a07674e-6ef3-4c1d-99ee-633d83d3eb18")
-	)
-	(label "rGPIO7"
-		(at 69.85 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9e45b2b3-80a2-41e1-997d-e6ffaac64e80")
-	)
-	(label "GPIO8"
-		(at 27.94 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4ece0fee-ab1c-4eb3-b679-454098b956fe")
-	)
-	(label "GPIO9"
-		(at 27.94 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dcebca31-6b96-4cd3-8ec6-bec68591a3c7")
-	)
-	(label "GPIO10"
-		(at 27.94 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c24115b6-9604-4ac5-8fe8-9d2cc46f1745")
-	)
-	(label "GPIO11"
-		(at 27.94 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8a4513db-bb40-4254-a144-d92122cb34b8")
-	)
-	(label "rGPIO8"
-		(at 69.85 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ff443294-eaf9-48a1-a9a6-6ad2f739da8e")
-	)
-	(label "rGPIO9"
-		(at 69.85 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8feceaaa-452f-46d0-90bb-7e1a301f0277")
-	)
-	(label "rGPIO10"
-		(at 69.85 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e3535a4d-8242-4762-9413-b98f9cbea3d5")
-	)
-	(label "rGPIO11"
-		(at 69.85 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8d4fcf40-881c-4d6d-a279-d183d969fd03")
-	)
-	(label "GPIO12"
-		(at 27.94 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9370cfcf-85be-4e81-bf31-8bfe888dcfbd")
-	)
-	(label "GPIO13"
-		(at 27.94 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3605f2b5-51bf-4e46-9f2f-7037622ce8f6")
-	)
-	(label "GPIO14"
-		(at 27.94 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b39795ba-26d2-4deb-9b42-7e78a620255d")
-	)
-	(label "GPIO15"
-		(at 27.94 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "33277e8c-7cd8-483d-9872-1885bae6f410")
-	)
-	(label "rGPIO12"
-		(at 69.85 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "aa54af13-0b11-4776-8bee-e738559629b1")
-	)
-	(label "rGPIO13"
-		(at 69.85 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "36d0571b-04d5-4563-bf9c-5477f5137579")
-	)
-	(label "rGPIO14"
-		(at 69.85 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e35b99fe-57de-4e6d-b2ed-7e14314bc146")
-	)
-	(label "rGPIO15"
-		(at 69.85 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c1f6b5d7-3ef0-43ab-b6f8-b8b94b04e21f")
-	)
-	(label "GPIO16"
-		(at 27.94 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7ca656b-1b71-4fbc-804a-aa934dae615b")
-	)
-	(label "GPIO17"
-		(at 27.94 157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "70abd3cb-5bcb-435c-afb0-f0b2dd6d945a")
-	)
-	(label "GPIO18"
-		(at 27.94 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5897fb9b-629f-4662-bcb0-0d7a4767c1b8")
-	)
-	(label "GPIO19"
-		(at 27.94 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4876c640-a62b-43c4-9c11-473d4f02600a")
-	)
-	(label "rGPIO16"
-		(at 69.85 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "91d41ea0-f5e9-4c13-96f8-75a038059a59")
-	)
-	(label "rGPIO17"
-		(at 69.85 157.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4163fbdc-0a72-45e5-b61f-500687361ed6")
-	)
-	(label "rGPIO18"
-		(at 69.85 160.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7a3560d-a365-4f42-9638-ed86ca31c18a")
-	)
-	(label "rGPIO19"
-		(at 69.85 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2e889f23-5be0-4d05-9f22-ac52494722d0")
-	)
-	(label "GPIO22"
-		(at 111.76 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "def81a66-965c-44d6-a306-99302b42a3c7")
-	)
-	(label "GPIO26_ADC0"
-		(at 111.76 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7dd61f3e-5bb0-4c70-83c3-49ff9c5a6203")
-	)
-	(label "GPIO27_ADC1"
-		(at 111.76 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5663c624-fe09-4712-a228-4f6e733a15be")
-	)
-	(label "GPIO28_ADC2"
-		(at 111.76 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "455a41ff-b655-42fb-b8e9-38537044b20a")
-	)
-	(label "rGPIO22"
-		(at 111.76 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c801ff8d-1ea3-49ac-bdcf-3fab3d22f31d")
-	)
-	(label "rGPIO26_ADC0"
-		(at 111.76 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e528d71e-13ab-4b3f-af85-a73bce19cde9")
-	)
-	(label "rGPIO27_ADC1"
-		(at 111.76 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "52005fc4-87fc-441b-8f40-2cfab5404800")
-	)
-	(label "rGPIO28_ADC2"
-		(at 111.76 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1a98b001-4586-4130-89a0-9f143b771daa")
-	)
-	(label "SWCLK"
-		(at 111.76 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "81359cc2-0d54-438f-85fe-6344ec96e78a")
-	)
-	(label "SWDIO"
-		(at 111.76 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2553c846-5bb8-476a-a976-3df06f534bee")
-	)
-	(label "RUN"
-		(at 111.76 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dfbdce7e-4e69-41b2-86a6-426549f230bb")
-	)
-	(label "3V3_EN"
-		(at 111.76 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ee427110-90a5-4725-ba3f-639b35681796")
-	)
-	(label "PICO_SCL"
-		(at 111.76 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "432d2e9b-ee1e-4826-8b44-afb30bc2a8d4")
-	)
-	(label "PICO_SDA"
-		(at 111.76 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "936438fe-6c5d-44d1-b8a2-9224dbf99aa3")
-	)
-	(label "ADC_VREF"
-		(at 111.76 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bc4c4479-0e39-457e-90e2-115bce94ce2a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9470,6 +9502,161 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "#PWR0271")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0adb1fbd-45c5-4d8c-9a8b-cad01ade36b4")
+		(property "Reference" "#PWR0392"
+			(at 86.36 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ec22dd4-6301-44f8-8f0e-d022a3b31721")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0392")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f3cea7e-9c5f-437a-9ed4-4e70727ac033")
+		(property "Reference" "#PWR0355"
+			(at 102.87 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bd617b3-e351-4fa0-aa5c-0e9b18e0025c")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0355")
 					(unit 1)
 				)
 			)
@@ -9933,40 +10120,39 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 106.68 180)
+		(lib_id "power:GND")
+		(at 133.35 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "35a7e287-9103-4f1a-a0f2-6edb12c45eea")
-		(property "Reference" "JP56"
-			(at 200.66 105.41 0)
+		(uuid "1fea58a0-d9a2-49af-ad2e-d6ddf47c5d8c")
+		(property "Reference" "#PWR0458"
+			(at 133.35 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 105.41 0)
+		(property "Value" "GND"
+			(at 133.35 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -29.21 0)
+		(property "Footprint" ""
+			(at 133.35 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9977,7 +10163,162 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -29.21 0)
+			(at 133.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f192ab2b-66e4-4207-a037-c18f37da9a87")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0458")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "217ad060-7070-4d55-96d4-41db4f4bc0b2")
+		(property "Reference" "#PWR0393"
+			(at 86.36 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09536c7c-a4f4-4699-a47c-adb965dca341")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0393")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 205.74 105.41 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35a7e287-9103-4f1a-a0f2-6edb12c45eea")
+		(property "Reference" "JP56"
+			(at 208.28 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 203.2 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 157.48 -30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 -30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9988,7 +10329,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -29.21 0)
+			(at 157.48 -30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10008,6 +10349,107 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "JP56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 133.35 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35bd36bb-d528-4d61-b9a1-daba9ef1886e")
+		(property "Reference" "U66"
+			(at 137.16 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 137.16 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 133.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f78f7a93-e569-4d99-99d6-44a734115cc5")
+		)
+		(pin "2"
+			(uuid "63c1104d-f4dd-4940-8044-45aa35623be4")
+		)
+		(pin "3"
+			(uuid "304c9500-a283-439d-99a5-74711c4640ee")
+		)
+		(pin "4"
+			(uuid "f1844362-6247-411b-9155-939a953abcb2")
+		)
+		(pin "5"
+			(uuid "a11ebdd8-1e0f-494f-b562-e0a24b32a289")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U66")
 					(unit 1)
 				)
 			)
@@ -10217,7 +10659,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 189.23 180)
+		(at 49.53 182.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10227,7 +10669,7 @@
 		(dnp no)
 		(uuid "43c69e36-ce20-4ffc-8c35-70e2c4b12d82")
 		(property "Reference" "JP40"
-			(at 46.99 187.96 0)
+			(at 52.07 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10238,7 +10680,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 187.96 0)
+			(at 46.99 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10249,7 +10691,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 38.1 0)
+			(at 53.34 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10260,7 +10702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 38.1 0)
+			(at 53.34 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10271,7 +10713,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 38.1 0)
+			(at 53.34 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10376,7 +10818,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 140.97 179.07 180)
+		(at 146.05 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10386,7 +10828,7 @@
 		(dnp no)
 		(uuid "4a3b127a-0d8e-46f3-94b4-865f4331b083")
 		(property "Reference" "JP53"
-			(at 143.51 177.8 0)
+			(at 148.59 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10397,7 +10839,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 138.43 177.8 0)
+			(at 143.51 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10408,7 +10850,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 176.53 80.01 0)
+			(at 181.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10419,7 +10861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 80.01 0)
+			(at 181.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10430,7 +10872,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 176.53 80.01 0)
+			(at 181.61 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10457,7 +10899,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 191.77 180)
+		(at 99.06 185.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10467,7 +10909,7 @@
 		(dnp no)
 		(uuid "50172286-c40f-4d59-baa5-f91318c6d367")
 		(property "Reference" "JP49"
-			(at 95.25 190.5 0)
+			(at 101.6 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10478,7 +10920,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 190.5 0)
+			(at 96.52 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10489,7 +10931,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 68.58 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10500,7 +10942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 68.58 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10511,7 +10953,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 68.58 0)
+			(at 54.61 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10638,7 +11080,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 176.53 180)
+		(at 99.06 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10648,7 +11090,7 @@
 		(dnp no)
 		(uuid "54140ba7-0815-4ed0-8959-709b1fee9e42")
 		(property "Reference" "JP44"
-			(at 95.25 175.26 0)
+			(at 101.6 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10659,7 +11101,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 175.26 0)
+			(at 96.52 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10670,7 +11112,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 50.8 0)
+			(at 54.61 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10681,7 +11123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 50.8 0)
+			(at 54.61 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10692,7 +11134,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 50.8 0)
+			(at 54.61 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10718,8 +11160,109 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 91.44 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5acc39fc-2fb9-4a09-b4e8-85eaf39af396")
+		(property "Reference" "U60"
+			(at 95.25 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 95.25 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 91.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 91.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 91.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 91.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccc7a852-a582-4840-8527-1bda420b949d")
+		)
+		(pin "2"
+			(uuid "7297ef71-a097-49b7-a4b1-015ecad91a08")
+		)
+		(pin "3"
+			(uuid "f3b1dc13-e75b-470a-8b06-3be02f85e76f")
+		)
+		(pin "4"
+			(uuid "c20868af-9026-4d7f-9d16-d63bd2e0777c")
+		)
+		(pin "5"
+			(uuid "f1bbfcb3-b88c-439a-84b7-5a8fef1829c8")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 176.53 180)
+		(at 49.53 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10729,7 +11272,7 @@
 		(dnp no)
 		(uuid "5e30b10a-8056-4928-8ea7-3e0b7e787edb")
 		(property "Reference" "JP36"
-			(at 46.99 175.26 0)
+			(at 52.07 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10740,7 +11283,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 175.26 0)
+			(at 46.99 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10751,7 +11294,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 25.4 0)
+			(at 53.34 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10762,7 +11305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 25.4 0)
+			(at 53.34 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10773,7 +11316,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 25.4 0)
+			(at 53.34 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10799,40 +11342,39 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 186.69 180)
+		(lib_id "power:GND")
+		(at 128.27 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "613419e8-8edc-4990-b66e-cf7b030b13cf")
-		(property "Reference" "JP39"
-			(at 46.99 185.42 0)
+		(uuid "60968720-ea98-43ae-a362-06d7a4b3831f")
+		(property "Reference" "#PWR0398"
+			(at 128.27 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 185.42 0)
+		(property "Value" "GND"
+			(at 128.27 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 35.56 0)
+		(property "Footprint" ""
+			(at 128.27 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10843,7 +11385,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 35.56 0)
+			(at 128.27 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d4c49f0-daf7-45a7-9d2c-d1694d712b57")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0398")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 49.53 180.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "613419e8-8edc-4990-b66e-cf7b030b13cf")
+		(property "Reference" "JP39"
+			(at 52.07 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 46.99 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 53.34 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10854,7 +11474,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 35.56 0)
+			(at 53.34 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10982,7 +11602,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 93.98 180)
+		(at 205.74 92.71 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10992,7 +11612,7 @@
 		(dnp no)
 		(uuid "67c7646d-344d-4f5b-9c7f-542f91b617a2")
 		(property "Reference" "JP60"
-			(at 200.66 92.71 0)
+			(at 208.28 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11003,7 +11623,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 92.71 0)
+			(at 203.2 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11014,7 +11634,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -8.89 0)
+			(at 157.48 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11025,7 +11645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -8.89 0)
+			(at 157.48 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11036,7 +11656,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -8.89 0)
+			(at 157.48 -10.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11056,6 +11676,83 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "JP60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "680e4f6e-393e-45a4-bc7b-ab195bcf916c")
+		(property "Reference" "#PWR0399"
+			(at 128.27 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0aa5804c-5621-45d0-b5d5-887d026443c6")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0399")
 					(unit 1)
 				)
 			)
@@ -11170,8 +11867,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 133.35 152.4 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a57c93f-1476-482e-a3ab-324341ba8b74")
+		(property "Reference" "D241"
+			(at 135.89 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "H5VL10B"
+			(at 135.89 153.67000000000002 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 133.35 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/595e68ef375462f0ed359f09f0579884.pdf?productCode=C7420372"
+			(at 133.35 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5V bidirectional ESD diode, 15pF, DFN1006-2L"
+			(at 133.35 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7420372"
+			(at 133.35 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c950adba-7c7a-4fcb-a1b4-9f006ffdb3cb")
+		)
+		(pin "2"
+			(uuid "44c92679-9f28-4c25-8a1b-da756fc10105")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "D241")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 96.52 180)
+		(at 205.74 95.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11181,7 +11970,7 @@
 		(dnp no)
 		(uuid "6b6dd457-c351-4863-8d51-de440c10978d")
 		(property "Reference" "JP59"
-			(at 200.66 95.25 0)
+			(at 208.28 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11192,7 +11981,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 95.25 0)
+			(at 203.2 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11203,7 +11992,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -11.43 0)
+			(at 157.48 -12.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11214,7 +12003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -11.43 0)
+			(at 157.48 -12.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11225,7 +12014,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -11.43 0)
+			(at 157.48 -12.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11245,6 +12034,107 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "JP59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 91.44 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f79480b-adb9-45fa-b904-77183d083eb0")
+		(property "Reference" "U63"
+			(at 95.25 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 95.25 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 91.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 91.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 91.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 91.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9888cc5e-e108-4614-9709-b6ee8ff62e4c")
+		)
+		(pin "2"
+			(uuid "9f183676-c12f-4749-94e5-3d6bb71c00c8")
+		)
+		(pin "3"
+			(uuid "8babc797-7c3f-4549-98e6-bbac2e9d4579")
+		)
+		(pin "4"
+			(uuid "5455eb2d-bcf5-48df-b7bf-24ce96af23b4")
+		)
+		(pin "5"
+			(uuid "2d322000-1d4d-4fab-9187-001a2c4a78d9")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U63")
 					(unit 1)
 				)
 			)
@@ -11452,6 +12342,107 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 91.44 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "740e97e3-df36-41f0-83d1-2a274f1e89cb")
+		(property "Reference" "U61"
+			(at 95.25 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 95.25 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54abfc50-06de-488c-9bcf-5d0479a89912")
+		)
+		(pin "2"
+			(uuid "66bc9738-a815-4d33-afd9-828f352839e0")
+		)
+		(pin "3"
+			(uuid "a1557353-33e7-4ca2-9b04-9f4b13260e52")
+		)
+		(pin "4"
+			(uuid "36adad24-68f5-4f35-a89d-f0a5e49e0a92")
+		)
+		(pin "5"
+			(uuid "5f7aa8fa-72f0-42e0-a039-f594c6735038")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 44.45 41.91 90)
 		(unit 1)
@@ -11553,7 +12544,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 186.69 180)
+		(at 99.06 180.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11563,7 +12554,7 @@
 		(dnp no)
 		(uuid "759acb67-fd95-401c-9a00-e3c3a854d578")
 		(property "Reference" "JP47"
-			(at 95.25 185.42 0)
+			(at 101.6 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11574,7 +12565,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 185.42 0)
+			(at 96.52 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11585,7 +12576,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 60.96 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11596,7 +12587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 60.96 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11607,7 +12598,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 60.96 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11627,84 +12618,6 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "JP47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 176.53 19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "76395452-ec45-408b-8f2f-c49c795c9317")
-		(property "Reference" "#FLG018"
-			(at 176.53 12.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 176.53 13.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 170.18 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2a9bf94e-6534-488d-8d4a-d4f6bc7c2c16")
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#FLG018")
 					(unit 1)
 				)
 			)
@@ -11869,7 +12782,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 140.97 173.99 180)
+		(at 146.05 167.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11879,7 +12792,7 @@
 		(dnp no)
 		(uuid "7b5a9214-96f2-4a8a-87b0-0c91aea26354")
 		(property "Reference" "JP52"
-			(at 143.51 172.72 0)
+			(at 148.59 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11890,7 +12803,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 138.43 172.72 0)
+			(at 143.51 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11901,7 +12814,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 171.45 80.01 0)
+			(at 176.53 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11912,7 +12825,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 80.01 0)
+			(at 176.53 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11923,7 +12836,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 171.45 80.01 0)
+			(at 176.53 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12150,7 +13063,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 109.22 180)
+		(at 205.74 107.95 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12160,7 +13073,7 @@
 		(dnp no)
 		(uuid "7d88ab0a-3ea9-4703-89b3-79e4ec43bc93")
 		(property "Reference" "JP55"
-			(at 200.66 107.95 0)
+			(at 208.28 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12171,7 +13084,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 107.95 0)
+			(at 203.2 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12182,7 +13095,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -34.29 0)
+			(at 157.48 -35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12193,7 +13106,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -34.29 0)
+			(at 157.48 -35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12204,7 +13117,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -34.29 0)
+			(at 157.48 -35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12331,7 +13244,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 88.9 180)
+		(at 205.74 87.63 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12341,7 +13254,7 @@
 		(dnp no)
 		(uuid "7e4b6a08-a54c-4ca7-bbd2-b66a20774257")
 		(property "Reference" "JP62"
-			(at 200.66 87.63 0)
+			(at 208.28 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12352,7 +13265,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 87.63 0)
+			(at 203.2 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12363,7 +13276,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -1.27 0)
+			(at 157.48 -2.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12374,7 +13287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -1.27 0)
+			(at 157.48 -2.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12385,7 +13298,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -1.27 0)
+			(at 157.48 -2.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12412,7 +13325,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 101.6 180)
+		(at 205.74 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12422,7 +13335,7 @@
 		(dnp no)
 		(uuid "84b4c999-30d1-40f5-aa13-5d4effc79ed8")
 		(property "Reference" "JP58"
-			(at 200.66 100.33 0)
+			(at 208.28 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12433,7 +13346,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 100.33 0)
+			(at 203.2 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12444,7 +13357,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -21.59 0)
+			(at 157.48 -22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +13368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -21.59 0)
+			(at 157.48 -22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12466,7 +13379,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -21.59 0)
+			(at 157.48 -22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12693,7 +13606,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 91.44 180)
+		(at 205.74 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12703,7 +13616,7 @@
 		(dnp no)
 		(uuid "8a019722-9f4b-41cb-a36e-dfb6cae8c889")
 		(property "Reference" "JP61"
-			(at 200.66 90.17 0)
+			(at 208.28 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12714,7 +13627,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 90.17 0)
+			(at 203.2 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12725,7 +13638,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -3.81 0)
+			(at 157.48 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12736,7 +13649,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -3.81 0)
+			(at 157.48 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12747,7 +13660,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -3.81 0)
+			(at 157.48 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12773,29 +13686,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 189.23 180)
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 91.44 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "96079f3f-d3f5-4a79-8f79-072c75af4459")
-		(property "Reference" "JP48"
-			(at 95.25 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 187.96 0)
+		(uuid "8dd0f9ad-35d1-4129-abce-ef6e8c3f73c2")
+		(property "Reference" "U62"
+			(at 95.25 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12805,8 +13707,119 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 63.5 0)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 95.25 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 91.44 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a23e5c5-a210-4f30-939f-5d7d9ef8b5a4")
+		)
+		(pin "2"
+			(uuid "e06b2b25-95d3-47d1-af0c-54bb8b47d563")
+		)
+		(pin "3"
+			(uuid "37da6802-8177-48c2-a478-fc0b35c4d0fe")
+		)
+		(pin "4"
+			(uuid "14f5e18c-76a0-4cb6-870f-7da1ddefcbc4")
+		)
+		(pin "5"
+			(uuid "feda4575-723e-4c97-a135-7e3b88a97578")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f208714-a30f-45e0-9688-ef87ea4a244b")
+		(property "Reference" "#PWR0395"
+			(at 86.36 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12817,7 +13830,162 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 63.5 0)
+			(at 86.36 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2a95285-b4f5-4258-a194-63dd37157275")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0395")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "95a0eaed-b03a-4578-94a3-3336ce7eb0bb")
+		(property "Reference" "#PWR0397"
+			(at 38.1 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e87d07e-5da1-4dae-a31f-6da1d8e92e98")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0397")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 182.88 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96079f3f-d3f5-4a79-8f79-072c75af4459")
+		(property "Reference" "JP48"
+			(at 101.6 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 96.52 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 54.61 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12828,7 +13996,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 63.5 0)
+			(at 54.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12932,6 +14100,107 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 43.18 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98963e0c-ec82-4e23-b1cb-ed9952a15f2c")
+		(property "Reference" "U65"
+			(at 46.99 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 46.99 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26283221-6931-40d0-b034-190c92d517a9")
+		)
+		(pin "2"
+			(uuid "23f4e07f-b57d-4799-a9d7-a2ecdd7050f0")
+		)
+		(pin "3"
+			(uuid "76878e1d-ef4c-4750-82b3-15ffb8e8bb87")
+		)
+		(pin "4"
+			(uuid "0c79e4c4-e0cd-4e9d-8046-4c6040fab3ae")
+		)
+		(pin "5"
+			(uuid "7093c263-f9f3-4690-a237-50e230c657dd")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 44.45 54.61 90)
 		(unit 1)
@@ -13026,6 +14295,107 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "R126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 133.35 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ac2aaff-44a9-4d71-bee5-37ae53f68773")
+		(property "Reference" "U68"
+			(at 137.16 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 137.16 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 133.35 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 133.35 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 133.35 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 133.35 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "185d7a63-515f-4017-be42-87e983038455")
+		)
+		(pin "2"
+			(uuid "a6e5903a-8e5d-404c-a24a-0f61a10915bd")
+		)
+		(pin "3"
+			(uuid "9a478863-f279-4964-bf7e-de37f3dc001e")
+		)
+		(pin "4"
+			(uuid "0ea681a1-1cf8-44c6-bddb-23a603ebbbe4")
+		)
+		(pin "5"
+			(uuid "1a985eea-2c56-498a-8872-9b1f8578e5bd")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U68")
 					(unit 1)
 				)
 			)
@@ -13228,6 +14598,83 @@
 			(project "HALSPA"
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
 					(reference "R137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a322b1c1-abb9-4c0a-ac64-e1364a8bc3da")
+		(property "Reference" "#PWR0394"
+			(at 86.36 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1a07e68-99e9-47e7-a756-f6523329e6bc")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0394")
 					(unit 1)
 				)
 			)
@@ -13701,7 +15148,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 198.12 104.14 180)
+		(at 205.74 102.87 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13711,7 +15158,7 @@
 		(dnp no)
 		(uuid "bbfb3cbd-0512-4403-94e0-9d10b15f1635")
 		(property "Reference" "JP57"
-			(at 200.66 102.87 0)
+			(at 208.28 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13722,7 +15169,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 195.58 102.87 0)
+			(at 203.2 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13733,7 +15180,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 149.86 -26.67 0)
+			(at 157.48 -27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13744,7 +15191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 -26.67 0)
+			(at 157.48 -27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13755,7 +15202,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 149.86 -26.67 0)
+			(at 157.48 -27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13782,7 +15229,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 179.07 180)
+		(at 49.53 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13792,7 +15239,7 @@
 		(dnp no)
 		(uuid "bd7ff6e8-8dbb-4edc-85f8-5ca369d759cc")
 		(property "Reference" "JP37"
-			(at 46.99 177.8 0)
+			(at 52.07 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13803,7 +15250,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 177.8 0)
+			(at 46.99 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13814,7 +15261,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 30.48 0)
+			(at 53.34 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13825,7 +15272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 30.48 0)
+			(at 53.34 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13836,7 +15283,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 30.48 0)
+			(at 53.34 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13963,7 +15410,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 179.07 180)
+		(at 99.06 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13973,7 +15420,7 @@
 		(dnp no)
 		(uuid "c376f51d-7cf5-438f-964b-ee59991b6117")
 		(property "Reference" "JP45"
-			(at 95.25 177.8 0)
+			(at 101.6 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13984,7 +15431,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 177.8 0)
+			(at 96.52 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13995,7 +15442,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 55.88 0)
+			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14006,7 +15453,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 55.88 0)
+			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14017,7 +15464,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 55.88 0)
+			(at 54.61 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14346,7 +15793,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 173.99 180)
+		(at 49.53 167.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14356,7 +15803,7 @@
 		(dnp no)
 		(uuid "cb661a37-4dcb-4671-b673-5212fc24bee4")
 		(property "Reference" "JP35"
-			(at 46.99 172.72 0)
+			(at 52.07 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14367,7 +15814,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 172.72 0)
+			(at 46.99 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14378,7 +15825,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 22.86 0)
+			(at 53.34 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14389,7 +15836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 22.86 0)
+			(at 53.34 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14400,7 +15847,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 22.86 0)
+			(at 53.34 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14977,6 +16424,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 128.27 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d834c12b-a4b3-41a3-bef0-3733cc9bc9e3")
+		(property "Reference" "#PWR0400"
+			(at 128.27 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75b552cc-b543-4424-9257-d45ecb13dcae")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "#PWR0400")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 44.45 57.15 90)
 		(unit 1)
@@ -15078,7 +16602,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 173.99 180)
+		(at 99.06 167.64 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15088,7 +16612,7 @@
 		(dnp no)
 		(uuid "da44b125-082a-45b6-b0cb-e2e44899b53d")
 		(property "Reference" "JP43"
-			(at 95.25 172.72 0)
+			(at 101.6 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15099,7 +16623,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 172.72 0)
+			(at 96.52 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15110,7 +16634,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 48.26 0)
+			(at 54.61 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15121,7 +16645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 48.26 0)
+			(at 54.61 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15132,7 +16656,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 48.26 0)
+			(at 54.61 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15393,7 +16917,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 181.61 180)
+		(at 99.06 175.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15403,7 +16927,7 @@
 		(dnp no)
 		(uuid "e5c4ab3a-0d62-489a-a829-9c0572b56765")
 		(property "Reference" "JP46"
-			(at 95.25 180.34 0)
+			(at 101.6 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15414,7 +16938,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 180.34 0)
+			(at 96.52 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15425,7 +16949,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 58.42 0)
+			(at 54.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15436,7 +16960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 58.42 0)
+			(at 54.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15447,7 +16971,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 58.42 0)
+			(at 54.61 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15631,7 +17155,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 191.77 180)
+		(at 49.53 185.42 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15641,7 +17165,7 @@
 		(dnp no)
 		(uuid "ec6ab35c-d40b-4f99-b459-21089601ac9a")
 		(property "Reference" "JP41"
-			(at 46.99 190.5 0)
+			(at 52.07 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15652,7 +17176,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 190.5 0)
+			(at 46.99 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15663,7 +17187,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 43.18 0)
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15674,7 +17198,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 43.18 0)
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15685,7 +17209,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 43.18 0)
+			(at 53.34 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15947,7 +17471,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 194.31 180)
+		(at 49.53 187.96 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15957,7 +17481,7 @@
 		(dnp no)
 		(uuid "f4477c1b-6f59-40aa-8ce8-2d0dfdb90be0")
 		(property "Reference" "JP42"
-			(at 46.99 193.04 0)
+			(at 52.07 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15968,7 +17492,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 193.04 0)
+			(at 46.99 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15979,7 +17503,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 45.72 0)
+			(at 53.34 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15990,7 +17514,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 45.72 0)
+			(at 53.34 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16001,7 +17525,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 45.72 0)
+			(at 53.34 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16027,8 +17551,109 @@
 		)
 	)
 	(symbol
+		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
+		(at 133.35 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f80b629d-77b4-4579-a388-939ba3b6a4af")
+		(property "Reference" "U67"
+			(at 137.16 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPD4E05U06DQAR"
+			(at 137.16 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
+			(at 133.35 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
+			(at 133.35 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
+			(at 133.35 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22390021"
+			(at 133.35 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c33e00e2-0b41-4eee-82e1-25c030a6188f")
+		)
+		(pin "2"
+			(uuid "1636c8b0-a619-4535-97d7-66209f1f3dd5")
+		)
+		(pin "3"
+			(uuid "543bd11c-c444-402d-b5f7-9a15d4258fb1")
+		)
+		(pin "4"
+			(uuid "dc5b602f-6c9c-4b1f-965b-059b58a35a0b")
+		)
+		(pin "5"
+			(uuid "3ab700d7-f9a2-4ba1-bf31-48c15c15cff3")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
+					(reference "U67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 44.45 181.61 180)
+		(at 49.53 175.26 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16038,7 +17663,7 @@
 		(dnp no)
 		(uuid "ff734ec9-c35f-4a33-b486-846da47897d1")
 		(property "Reference" "JP38"
-			(at 46.99 180.34 0)
+			(at 52.07 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16049,7 +17674,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 41.91 180.34 0)
+			(at 46.99 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16060,7 +17685,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 33.02 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16071,7 +17696,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 33.02 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16082,7 +17707,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 33.02 0)
+			(at 53.34 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16109,7 +17734,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 92.71 194.31 180)
+		(at 99.06 187.96 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16119,7 +17744,7 @@
 		(dnp no)
 		(uuid "ff82f4aa-559c-43c5-bdea-a8283760e1fd")
 		(property "Reference" "JP50"
-			(at 95.25 193.04 0)
+			(at 101.6 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16130,7 +17755,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 90.17 193.04 0)
+			(at 96.52 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16141,7 +17766,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 48.26 71.12 0)
+			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16152,7 +17777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 71.12 0)
+			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16163,7 +17788,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 48.26 71.12 0)
+			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16187,2021 +17812,5 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 33.02 88.9 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eb039b6d-cdf8-46af-a4f2-40adcb442a61")
-		(property "Reference" "U55"
-			(at 36.83 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 36.83 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 33.02 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 33.02 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 33.02 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 33.02 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 93.98 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "725c5194-c2d2-4a35-8fc3-ff6df1fd5afd")
-		(property "Reference" "#PWR0387"
-			(at 27.94 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0387")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 74.93 88.9 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5acc39fc-2fb9-4a09-b4e8-85eaf39af396")
-		(property "Reference" "U60"
-			(at 78.74 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 78.74 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 74.93 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 74.93 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 74.93 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 74.93 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 93.98 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0adb1fbd-45c5-4d8c-9a8b-cad01ade36b4")
-		(property "Reference" "#PWR0392"
-			(at 69.85 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0392")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 33.02 106.68 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1ac5ecc0-3e5a-4528-9e87-7f14f45dd19e")
-		(property "Reference" "U56"
-			(at 36.83 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 36.83 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 33.02 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 111.76 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "43d661f5-e45f-41a9-bbef-70bc64f1ed30")
-		(property "Reference" "#PWR0388"
-			(at 27.94 118.11 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0388")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 74.93 106.68 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "740e97e3-df36-41f0-83d1-2a274f1e89cb")
-		(property "Reference" "U61"
-			(at 78.74 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 78.74 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 74.93 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 111.76 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "217ad060-7070-4d55-96d4-41db4f4bc0b2")
-		(property "Reference" "#PWR0393"
-			(at 69.85 118.11 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0393")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 33.02 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "22b44d26-6b4b-479e-b991-baaa2fbafd77")
-		(property "Reference" "U57"
-			(at 36.83 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 36.83 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 33.02 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 129.54 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c6815d00-f45a-462f-84d1-cda950ea93d5")
-		(property "Reference" "#PWR0389"
-			(at 27.94 135.89 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0389")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 74.93 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8dd0f9ad-35d1-4129-abce-ef6e8c3f73c2")
-		(property "Reference" "U62"
-			(at 78.74 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 78.74 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 74.93 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 74.93 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 74.93 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 74.93 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U62")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 129.54 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a322b1c1-abb9-4c0a-ac64-e1364a8bc3da")
-		(property "Reference" "#PWR0394"
-			(at 69.85 135.89 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0394")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 33.02 142.24 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e66bcb02-8f1e-4aa3-a160-d90f64d24e66")
-		(property "Reference" "U58"
-			(at 36.83 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 36.83 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 33.02 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 33.02 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 33.02 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 33.02 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 147.32 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ca616af0-7b2f-4534-8df1-ecd69c903c78")
-		(property "Reference" "#PWR0390"
-			(at 27.94 153.67 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0390")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 74.93 142.24 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6f79480b-adb9-45fa-b904-77183d083eb0")
-		(property "Reference" "U63"
-			(at 78.74 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 78.74 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 74.93 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 74.93 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 74.93 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 74.93 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 147.32 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8f208714-a30f-45e0-9688-ef87ea4a244b")
-		(property "Reference" "#PWR0395"
-			(at 69.85 153.67 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0395")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 33.02 160.02 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2e58e773-81a1-44fd-bb6a-3aa2774c1e08")
-		(property "Reference" "U59"
-			(at 36.83 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 36.83 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 33.02 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 33.02 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 33.02 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 33.02 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U59")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 165.1 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cede76b9-d1fe-48b7-9275-f172a1c733f1")
-		(property "Reference" "#PWR0391"
-			(at 27.94 171.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0391")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 74.93 160.02 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ee3cd165-593b-490b-92ed-a7297706a8a7")
-		(property "Reference" "U64"
-			(at 78.74 158.75 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 78.74 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 74.93 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 74.93 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 74.93 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 74.93 160.02 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 69.85 165.1 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1122d553-af18-4411-8397-bc6ece51b1fd")
-		(property "Reference" "#PWR0396"
-			(at 69.85 171.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 69.85 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0396")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 116.84 88.9 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8cb950c3-17d6-4091-a3c7-63e2f8da2606")
-		(property "Reference" "U65"
-			(at 120.65 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 120.65 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 116.84 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 116.84 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 116.84 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 116.84 88.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 93.98 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fa6e8335-8050-433c-baf8-846551782f2b")
-		(property "Reference" "#PWR0397"
-			(at 111.76 100.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 93.98 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0397")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 116.84 106.68 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "35bd36bb-d528-4d61-b9a1-daba9ef1886e")
-		(property "Reference" "U66"
-			(at 120.65 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 120.65 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 116.84 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 116.84 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 116.84 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 116.84 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 111.76 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "60968720-ea98-43ae-a362-06d7a4b3831f")
-		(property "Reference" "#PWR0398"
-			(at 111.76 118.11 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 111.76 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0398")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 116.84 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f80b629d-77b4-4579-a388-939ba3b6a4af")
-		(property "Reference" "U67"
-			(at 120.65 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 120.65 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 116.84 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 116.84 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 116.84 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 116.84 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 129.54 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "680e4f6e-393e-45a4-bc7b-ab195bcf916c")
-		(property "Reference" "#PWR0399"
-			(at 111.76 135.89 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0399")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 116.84 142.24 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9ac2aaff-44a9-4d71-bee5-37ae53f68773")
-		(property "Reference" "U68"
-			(at 120.65 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TPD4E05U06DQAR"
-			(at 120.65 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 116.84 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 116.84 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 116.84 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22390021"
-			(at 116.84 142.24 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "U68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 147.32 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d834c12b-a4b3-41a3-bef0-3733cc9bc9e3")
-		(property "Reference" "#PWR0400"
-			(at 111.76 153.67 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0400")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 176.53 39.37) (xy 176.53 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55d0f84d-3093-41ef-8119-ebd0b25bc430")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 102.87 74.93 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f3cea7e-9c5f-437a-9ed4-4e70727ac033")
-		(property "Reference" "#PWR0355"
-			(at 102.87 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 102.87 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 102.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5bd617b3-e351-4fa0-aa5c-0e9b18e0025c")
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16"
-					(reference "#PWR0355")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(label "SWCLK"
-		(at 254 91.44 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c691c68-68be-4c86-81e8-c56d51108fd7")
-	)
-	(label "SWDIO"
-		(at 259.08 91.44 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "48995fcf-264b-4b8c-87f9-89883d00fb0e")
-	)
-	(wire
-		(pts
-			(xy 116.84 173.99) (xy 137.16 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b0c366f-e2cf-40c7-80b2-21a0a3f54c4b")
-	)
-	(wire
-		(pts
-			(xy 144.78 173.99) (xy 148.59 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afe95e0d-2a79-49eb-8386-18105ce364e2")
-	)
-	(label "PICO_SDA"
-		(at 148.59 173.99 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2c59a98b-eecb-444e-8e8d-f9c007fbdd2a")
-	)
-	(wire
-		(pts
-			(xy 116.84 179.07) (xy 137.16 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed8f9a87-d108-4828-8f65-9d4bb96b4d78")
-	)
-	(wire
-		(pts
-			(xy 144.78 179.07) (xy 148.59 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "803c51b1-cc5d-4f5f-934e-58132a97188f")
-	)
-	(label "PICO_SCL"
-		(at 148.59 179.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fc96a0fe-ea87-4510-b067-044526bc2dc5")
 	)
 )
