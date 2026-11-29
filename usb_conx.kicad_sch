@@ -501,7 +501,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -551,7 +551,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -2620,7 +2620,7 @@
 		(uuid "642029f6-2408-431d-ae0a-c3aa1466b1d5")
 	)
 	(label "MHL+"
-		(at 208.28 68.58 180)
+		(at 208.28 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2630,7 +2630,7 @@
 		(uuid "9eb18e1a-7afa-465a-a69e-ac4a05a20f2c")
 	)
 	(label "MHL-"
-		(at 208.28 71.12 180)
+		(at 208.28 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
