@@ -959,7 +959,7 @@
 		(uuid "45d72227-d1fe-498f-8a06-6901b96e1768")
 	)
 	(label "UEN"
-		(at 147.32 110.49 180)
+		(at 147.32 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -969,7 +969,7 @@
 		(uuid "7ebc0b92-6fac-45eb-ba3f-7fdffd1b6887")
 	)
 	(label "~{UFLT}"
-		(at 147.32 107.95 180)
+		(at 147.32 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)

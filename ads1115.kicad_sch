@@ -1122,6 +1122,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1858,286 +2024,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:SZNUP2105L"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 5.715 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SZNUP2105L"
-				(at 5.715 0.635 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.715 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-				(at 3.175 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "can esd protection suppression transient automotive"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SZNUP2105L_0_0"
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SZNUP2105L_0_1"
-				(rectangle
-					(start -4.445 2.54)
-					(end 4.445 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 1.27) (xy -3.175 0.635) (xy -1.905 0.635) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -1.905 -0.635) (xy -3.175 -0.635) (xy -2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 0.635) (xy -3.175 1.905) (xy -1.905 1.905) (xy -2.54 0.635) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.905 0.635) (xy 2.54 0.635) (xy 3.175 0.635) (xy 3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 1.905 -0.635) (xy 3.175 -0.635) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 3.175 1.905) (xy 1.905 1.905) (xy 2.54 0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SZNUP2105L_1_1"
-				(pin passive line
-					(at -2.54 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -2519,6 +2405,18 @@
 		(uuid "b621840e-1769-42a7-ba1a-9db1f12dd896")
 	)
 	(junction
+		(at 35.56 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be64517c-5b5e-4898-a96f-4c786b6091b1")
+	)
+	(junction
+		(at 25.4 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfd511e0-f3d3-4ee5-9677-546f4572a60b")
+	)
+	(junction
 		(at 74.93 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2549,10 +2447,10 @@
 		(uuid "d727a564-6e20-4224-84d1-2beca7852a05")
 	)
 	(junction
-		(at 35.56 58.42)
+		(at 45.72 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fd2c8fe7-9352-4d78-8cd2-20d1638d836a")
+		(uuid "dec14f13-e8b5-4c36-bf13-f490af50d851")
 	)
 	(wire
 		(pts
@@ -2686,7 +2584,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 130.81) (xy 125.73 130.81)
+			(xy 113.03 130.81) (xy 114.3 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2736,7 +2634,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 146.05) (xy 125.73 146.05)
+			(xy 113.03 146.05) (xy 114.3 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2753,16 +2651,6 @@
 			(type default)
 		)
 		(uuid "28b393ae-e34d-473d-a924-f5b727539a47")
-	)
-	(wire
-		(pts
-			(xy 25.4 58.42) (xy 50.8 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a41be5d-412d-46e0-bbde-8a6e8246a1be")
 	)
 	(wire
 		(pts
@@ -2926,7 +2814,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 161.29) (xy 135.89 161.29)
+			(xy 121.92 161.29) (xy 135.89 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2956,13 +2844,23 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 135.89 146.05)
+			(xy 121.92 146.05) (xy 135.89 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "57271baa-0e6e-400c-a70b-5ed8ebb29a0c")
+	)
+	(wire
+		(pts
+			(xy 55.88 45.72) (xy 55.88 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5844b490-5eec-471a-a7e3-982860d431e3")
 	)
 	(wire
 		(pts
@@ -3046,7 +2944,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 115.57) (xy 125.73 115.57)
+			(xy 113.03 115.57) (xy 114.3 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3166,7 +3064,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 130.81) (xy 135.89 130.81)
+			(xy 121.92 130.81) (xy 135.89 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3376,6 +3274,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 45.72) (xy 35.56 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a593f702-8681-48b4-857b-14f2397bbdc2")
+	)
+	(wire
+		(pts
 			(xy 134.62 120.65) (xy 135.89 120.65)
 		)
 		(stroke
@@ -3386,17 +3294,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 55.88) (xy 50.8 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa0062be-1d1e-493d-9aa9-78fc44dfec7b")
-	)
-	(wire
-		(pts
-			(xy 133.35 115.57) (xy 135.89 115.57)
+			(xy 121.92 115.57) (xy 135.89 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3413,6 +3311,16 @@
 			(type default)
 		)
 		(uuid "ac76ca84-87c3-4e0d-9315-1b5ab3f459c1")
+	)
+	(wire
+		(pts
+			(xy 17.78 50.8) (xy 55.88 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad018f86-0e27-43f6-bdbc-1c77a660734c")
 	)
 	(wire
 		(pts
@@ -3486,7 +3394,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 161.29) (xy 125.73 161.29)
+			(xy 113.03 161.29) (xy 114.3 161.29)
 		)
 		(stroke
 			(width 0)
@@ -3503,16 +3411,6 @@
 			(type default)
 		)
 		(uuid "ccd578e7-ddd9-4059-90ac-b7b9cd1abdf4")
-	)
-	(wire
-		(pts
-			(xy 35.56 55.88) (xy 35.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d34e2d90-6fe9-4f11-8f14-d6b85cbfdbfe")
 	)
 	(wire
 		(pts
@@ -3563,6 +3461,16 @@
 			(type default)
 		)
 		(uuid "db0f319c-ef83-4ffe-bd76-a9deac96b49b")
+	)
+	(wire
+		(pts
+			(xy 25.4 45.72) (xy 25.4 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de891a29-be00-4fc6-b2f6-35073e7dc244")
 	)
 	(wire
 		(pts
@@ -3626,6 +3534,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 45.72) (xy 45.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e940447d-0c6d-4282-9042-85082219a77d")
+	)
+	(wire
+		(pts
 			(xy 189.23 93.98) (xy 172.72 93.98)
 		)
 		(stroke
@@ -3665,7 +3583,7 @@
 		(uuid "f45b923c-0b9d-4e53-b5be-ec350b1d68e3")
 	)
 	(label "AINr3"
-		(at 124.46 161.29 180)
+		(at 113.03 161.29 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3675,7 +3593,7 @@
 		(uuid "037fce41-ef7c-4795-872e-eaa9d6ac8f00")
 	)
 	(label "AINc0"
-		(at 33.02 45.72 90)
+		(at 25.4 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3695,7 +3613,7 @@
 		(uuid "12e850dc-0bf6-4189-9064-f50203eeb94d")
 	)
 	(label "AINr1"
-		(at 124.46 130.81 180)
+		(at 113.03 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3705,7 +3623,7 @@
 		(uuid "1415969a-bec8-41b5-9c1c-980430a6d8c6")
 	)
 	(label "AINr0"
-		(at 124.46 115.57 180)
+		(at 113.03 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3725,7 +3643,7 @@
 		(uuid "2f75739f-86b6-4910-bfb3-609be918da9c")
 	)
 	(label "AINr2"
-		(at 124.46 146.05 180)
+		(at 113.03 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3754,6 +3672,16 @@
 		)
 		(uuid "3a136ca8-aa43-4fb2-833f-e085ce34591b")
 	)
+	(label "AINbp1"
+		(at 127 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3bacb208-9eda-4220-8d2b-b6a963e5b51e")
+	)
 	(label "AINr3"
 		(at 146.05 99.06 0)
 		(effects
@@ -3773,6 +3701,26 @@
 			(justify right bottom)
 		)
 		(uuid "5cac84cb-8119-45ec-aa25-1eb9b074ca70")
+	)
+	(label "AINbp2"
+		(at 127 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "611d216e-facf-47a2-9c89-99cada843548")
+	)
+	(label "AINbp0"
+		(at 127 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f1243e4-a619-43fc-a6bd-2be91c2340bb")
 	)
 	(label "AINb1"
 		(at 172.72 93.98 180)
@@ -3813,6 +3761,16 @@
 			(justify right bottom)
 		)
 		(uuid "9b8b4e22-905c-4bf4-849f-fadcf184aae4")
+	)
+	(label "AINbp3"
+		(at 127 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9caeae57-cd00-4bf6-8462-360536ba438b")
 	)
 	(label "AIN2"
 		(at 213.36 96.52 180)
@@ -3875,7 +3833,7 @@
 		(uuid "b6a8d5b6-66d3-485e-8109-8fbaf4ba5975")
 	)
 	(label "AINc1"
-		(at 38.1 45.72 90)
+		(at 35.56 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3905,7 +3863,7 @@
 		(uuid "c96d4978-5500-406f-9eb5-8c0265b395c5")
 	)
 	(label "AINc3"
-		(at 53.34 45.72 90)
+		(at 55.88 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3925,7 +3883,7 @@
 		(uuid "cedd5a8b-adb6-44e9-a2a1-092ad2bbd1c6")
 	)
 	(label "AINc2"
-		(at 48.26 45.72 90)
+		(at 45.72 38.1 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4053,6 +4011,100 @@
 			(justify right)
 		)
 		(uuid "31973b79-2840-4422-a413-c6477b13a1e9")
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 55.88 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06ef467d-eb8b-4019-a7f8-3e7513c621c3")
+		(property "Reference" "D191"
+			(at 55.88 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 55.88 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 55.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 55.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 55.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 55.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0830cf66-daf7-4eb7-bb5d-c9d9491e31bf")
+		)
+		(pin "2"
+			(uuid "2f12d31c-dfdd-4a62-a243-9aec9757d1dd")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "D195")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "D191")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4242,6 +4294,100 @@
 				)
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
 					(reference "RV8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 25.4 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "101c4a1c-9ab4-4e07-88c3-89f376f632a4")
+		(property "Reference" "D188"
+			(at 25.4 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 25.4 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 25.4 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 25.4 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 25.4 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 25.4 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49e58697-2664-4fc1-9ecc-05f31f26d86d")
+		)
+		(pin "2"
+			(uuid "e87d45c7-5357-4f64-9770-d7f63d8c0526")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "D192")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "D188")
 					(unit 1)
 				)
 			)
@@ -4442,7 +4588,7 @@
 	)
 	(symbol
 		(lib_id "HL_Amplifier_Operational:OPA4388xD")
-		(at 143.51 118.11 0)
+		(at 143.51 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4452,7 +4598,7 @@
 		(dnp no)
 		(uuid "17ecf4b9-530a-488e-b131-3e91a5d9ba2b")
 		(property "Reference" "U16"
-			(at 146.05 121.92 0)
+			(at 146.05 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4462,7 +4608,7 @@
 			)
 		)
 		(property "Value" "OPA4388ID(UMW)"
-			(at 146.05 124.46 0)
+			(at 146.05 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4472,7 +4618,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 143.51 118.11 0)
+			(at 143.51 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4483,7 +4629,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4388.pdf"
-			(at 143.51 118.11 0)
+			(at 143.51 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4494,7 +4640,7 @@
 			)
 		)
 		(property "Description" "Quad 10 MHz, zero-drift, zero-crossover, rail-to-rail input/output operational amplifier, 2.5-5.5 V, SOIC-14"
-			(at 143.51 118.11 0)
+			(at 143.51 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4505,7 +4651,7 @@
 			)
 		)
 		(property "LCSC" "C22469438"
-			(at 143.51 118.11 0)
+			(at 143.51 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,7 +4738,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 185.928 98.298 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4602,7 +4748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 193.04 100.838 90)
 			(hide yes)
 			(show_name no)
@@ -4635,7 +4781,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
+		(property "LCSC" "C25076"
 			(at 193.04 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4787,7 +4933,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 96.52 133.35 0)
+		(at 85.09 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4797,7 +4943,7 @@
 		(dnp no)
 		(uuid "218f2592-8d0d-41d8-ab9f-15dff1eb2888")
 		(property "Reference" "#PWR0290"
-			(at 96.52 137.16 0)
+			(at 85.09 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4808,7 +4954,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 96.52 129.794 0)
+			(at 85.09 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4818,7 +4964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 133.35 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4829,7 +4975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 133.35 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4840,7 +4986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 96.52 133.35 0)
+			(at 85.09 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5010,7 +5156,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 146.05 270)
+		(at 118.11 146.05 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5022,7 +5168,7 @@
 		(fields_autoplaced yes)
 		(uuid "408cabda-c937-4d99-93b3-f3450053a441")
 		(property "Reference" "R150"
-			(at 129.54 139.7 90)
+			(at 118.11 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5032,7 +5178,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 129.54 142.24 90)
+			(at 118.11 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5041,8 +5187,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 129.54 146.05 90)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 118.11 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5053,7 +5199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 146.05 0)
+			(at 118.11 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5064,7 +5210,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 146.05 0)
+			(at 118.11 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5074,8 +5220,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 129.54 146.05 0)
+		(property "LCSC" "C25744"
+			(at 118.11 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,7 +5434,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 161.29 270)
+		(at 118.11 161.29 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5300,7 +5446,7 @@
 		(fields_autoplaced yes)
 		(uuid "4709bfd1-617a-4682-830b-b9866a2f2b1d")
 		(property "Reference" "R151"
-			(at 129.54 154.94 90)
+			(at 118.11 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5310,7 +5456,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 129.54 157.48 90)
+			(at 118.11 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5319,8 +5465,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 129.54 161.29 90)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 118.11 161.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5331,7 +5477,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 161.29 0)
+			(at 118.11 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5342,7 +5488,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 161.29 0)
+			(at 118.11 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5352,8 +5498,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 129.54 161.29 0)
+		(property "LCSC" "C25744"
+			(at 118.11 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5404,7 +5550,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 185.928 95.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +5560,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 193.04 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -5447,7 +5593,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
+		(property "LCSC" "C25076"
 			(at 193.04 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5598,103 +5744,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 35.56 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "58a36087-1a82-4802-b631-d5c28df72ccc")
-		(property "Reference" "D34"
-			(at 35.56 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SZNUP2105L"
-			(at 35.56 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 35.56 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 35.56 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 35.56 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C233494"
-			(at 35.56 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "8ca8c470-4016-4415-b045-88d13dd60fae")
-		)
-		(pin "1"
-			(uuid "49a5438e-f87e-444f-87bb-da90c215c84e")
-		)
-		(pin "2"
-			(uuid "28915306-19e3-45f5-8dcc-ed9cea62cf4c")
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
-					(reference "D36")
-					(unit 1)
-				)
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
-					(reference "D34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 193.04 91.44 270)
 		(mirror x)
@@ -5716,7 +5765,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 185.928 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5726,7 +5775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 193.04 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -5759,7 +5808,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
+		(property "LCSC" "C25076"
 			(at 193.04 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -5801,7 +5850,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 83.82 137.16 0)
+		(at 72.39 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5811,7 +5860,7 @@
 		(dnp no)
 		(uuid "63e92e41-8838-40e7-9203-94bb98ca041d")
 		(property "Reference" "#PWR0278"
-			(at 83.82 140.97 0)
+			(at 72.39 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5822,7 +5871,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 83.82 133.604 0)
+			(at 72.39 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5832,7 +5881,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 137.16 0)
+			(at 72.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5843,7 +5892,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 137.16 0)
+			(at 72.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,7 +5903,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 83.82 137.16 0)
+			(at 72.39 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5914,7 +5963,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5947,7 +5996,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6178,7 +6227,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 83.82 140.97 0)
+		(at 72.39 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6189,7 +6238,7 @@
 		(fields_autoplaced yes)
 		(uuid "6bff0edf-7a62-4a66-85d7-d4455930f346")
 		(property "Reference" "C46"
-			(at 87.63 139.6999 0)
+			(at 76.2 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6200,7 +6249,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 87.63 142.2399 0)
+			(at 76.2 139.6999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6211,7 +6260,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 83.82 140.97 0)
+			(at 72.39 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,7 +6271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 140.97 0)
+			(at 72.39 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +6282,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 83.82 140.97 0)
+			(at 72.39 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6293,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 83.82 140.97 0)
+			(at 72.39 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6557,7 +6606,7 @@
 	)
 	(symbol
 		(lib_id "HL_Amplifier_Operational:OPA4388xD")
-		(at 143.51 133.35 0)
+		(at 143.51 148.59 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6567,7 +6616,7 @@
 		(dnp no)
 		(uuid "94424fbf-0905-4789-aa45-36a62341976d")
 		(property "Reference" "U16"
-			(at 146.05 137.16 0)
+			(at 146.05 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6577,7 +6626,7 @@
 			)
 		)
 		(property "Value" "OPA4388ID(UMW)"
-			(at 146.05 139.7 0)
+			(at 146.05 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6587,7 +6636,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 143.51 133.35 0)
+			(at 143.51 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6598,7 +6647,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4388.pdf"
-			(at 143.51 133.35 0)
+			(at 143.51 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6609,7 +6658,7 @@
 			)
 		)
 		(property "Description" "Quad 10 MHz, zero-drift, zero-crossover, rail-to-rail input/output operational amplifier, 2.5-5.5 V, SOIC-14"
-			(at 143.51 133.35 0)
+			(at 143.51 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6620,7 +6669,7 @@
 			)
 		)
 		(property "LCSC" "C22469438"
-			(at 143.51 133.35 0)
+			(at 143.51 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6687,7 +6736,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 25.4 58.42 0)
+		(at 17.78 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6697,7 +6746,7 @@
 		(dnp no)
 		(uuid "963523e3-bbe8-4a9b-8081-a5392d74ebdd")
 		(property "Reference" "#PWR0368"
-			(at 25.4 64.77 0)
+			(at 17.78 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +6757,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 25.4 62.23 0)
+			(at 17.78 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6718,7 +6767,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 25.4 58.42 0)
+			(at 17.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6729,7 +6778,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 58.42 0)
+			(at 17.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6740,7 +6789,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 58.42 0)
+			(at 17.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6851,7 +6900,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 148.59 0)
+		(at 85.09 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6861,7 +6910,7 @@
 		(dnp no)
 		(uuid "a15197a6-563b-435c-8c1a-63a429e90182")
 		(property "Reference" "#PWR0291"
-			(at 96.52 154.94 0)
+			(at 85.09 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6872,7 +6921,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 152.4 0)
+			(at 85.09 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6882,7 +6931,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 148.59 0)
+			(at 85.09 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6893,7 +6942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 148.59 0)
+			(at 85.09 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6904,7 +6953,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 148.59 0)
+			(at 85.09 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7250,7 +7299,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 185.928 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,7 +7309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 193.04 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -7293,7 +7342,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17408"
+		(property "LCSC" "C25076"
 			(at 193.04 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7367,7 +7416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 207.01 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7400,7 +7449,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 207.01 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -7432,7 +7481,7 @@
 	)
 	(symbol
 		(lib_id "HL_Amplifier_Operational:OPA4388xD")
-		(at 143.51 163.83 0)
+		(at 143.51 118.11 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7442,7 +7491,7 @@
 		(dnp no)
 		(uuid "b5b579a0-899b-416f-aed8-283ae7c1736b")
 		(property "Reference" "U16"
-			(at 147.32 167.64 0)
+			(at 147.32 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7452,7 +7501,7 @@
 			)
 		)
 		(property "Value" "OPA4388ID(UMW)"
-			(at 147.32 170.18 0)
+			(at 147.32 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7462,7 +7511,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 143.51 163.83 0)
+			(at 143.51 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,7 +7522,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4388.pdf"
-			(at 143.51 163.83 0)
+			(at 143.51 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7484,7 +7533,7 @@
 			)
 		)
 		(property "Description" "Quad 10 MHz, zero-drift, zero-crossover, rail-to-rail input/output operational amplifier, 2.5-5.5 V, SOIC-14"
-			(at 143.51 163.83 0)
+			(at 143.51 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7495,7 +7544,7 @@
 			)
 		)
 		(property "LCSC" "C22469438"
-			(at 143.51 163.83 0)
+			(at 143.51 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7760,7 +7809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 199.39 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7793,7 +7842,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 199.39 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7824,8 +7873,102 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 45.72 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8435492-6d7c-4ec5-96db-62677f51b9d2")
+		(property "Reference" "D190"
+			(at 45.72 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 45.72 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 45.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10db0c57-13b2-4e7b-b2a9-1e09da56533d")
+		)
+		(pin "2"
+			(uuid "a685256b-df1b-4255-bd12-458c76d3b3f9")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "D194")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "D190")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "HL_Amplifier_Operational:OPA4388xD")
-		(at 143.51 148.59 0)
+		(at 143.51 163.83 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7835,7 +7978,7 @@
 		(dnp no)
 		(uuid "d0791571-db0e-45f7-aa62-4f6a3e72ad4d")
 		(property "Reference" "U16"
-			(at 146.05 152.4 0)
+			(at 146.05 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7845,7 +7988,7 @@
 			)
 		)
 		(property "Value" "OPA4388ID(UMW)"
-			(at 146.05 154.94 0)
+			(at 146.05 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7855,7 +7998,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 143.51 148.59 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,7 +8009,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4388.pdf"
-			(at 143.51 148.59 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,7 +8020,7 @@
 			)
 		)
 		(property "Description" "Quad 10 MHz, zero-drift, zero-crossover, rail-to-rail input/output operational amplifier, 2.5-5.5 V, SOIC-14"
-			(at 143.51 148.59 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7888,7 +8031,7 @@
 			)
 		)
 		(property "LCSC" "C22469438"
-			(at 143.51 148.59 0)
+			(at 143.51 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7955,7 +8098,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 115.57 270)
+		(at 118.11 115.57 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7967,7 +8110,7 @@
 		(fields_autoplaced yes)
 		(uuid "d72c3fd8-3ffc-45ff-9762-b57ace4b0b82")
 		(property "Reference" "R148"
-			(at 129.54 109.22 90)
+			(at 118.11 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7977,7 +8120,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 129.54 111.76 90)
+			(at 118.11 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7986,8 +8129,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 129.54 115.57 90)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 118.11 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7998,7 +8141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 115.57 0)
+			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8009,7 +8152,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 115.57 0)
+			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8019,8 +8162,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 129.54 115.57 0)
+		(property "LCSC" "C25744"
+			(at 118.11 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8234,7 +8377,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 129.54 130.81 270)
+		(at 118.11 130.81 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8246,7 +8389,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8c15558-fb91-42cb-9d4d-15b27f6c1771")
 		(property "Reference" "R149"
-			(at 129.54 124.46 90)
+			(at 118.11 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8256,7 +8399,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 129.54 127 90)
+			(at 118.11 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8265,8 +8408,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 129.54 130.81 90)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 118.11 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8277,7 +8420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 130.81 0)
+			(at 118.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8288,7 +8431,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 129.54 130.81 0)
+			(at 118.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8298,8 +8441,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
-			(at 129.54 130.81 0)
+		(property "LCSC" "C25744"
+			(at 118.11 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8329,105 +8472,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SZNUP2105L")
-		(at 50.8 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ef6ce4ec-2045-4435-9694-52b8ff7de7cf")
-		(property "Reference" "D35"
-			(at 50.8 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SZNUP2105L"
-			(at 50.8 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 50.8 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub_link/Collateral/NUP2105L-D.PDF"
-			(at 50.8 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Dual Line CAN Bus Protector, 24Vrwm, Automotive Grade"
-			(at 50.8 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C233494"
-			(at 50.8 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "b14ea361-e33a-4fa2-adb9-00e37d313546")
-		)
-		(pin "1"
-			(uuid "74556cae-48e0-4f8e-ba70-229aec20c19d")
-		)
-		(pin "2"
-			(uuid "0d2b7a71-6ae3-4ab8-a22c-e19755969cd0")
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
-					(reference "D37")
-					(unit 1)
-				)
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
-					(reference "D35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 83.82 144.78 0)
+		(at 72.39 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8437,7 +8483,7 @@
 		(dnp no)
 		(uuid "f026960a-1c85-465f-a7f3-6bf65b41469c")
 		(property "Reference" "#PWR0279"
-			(at 83.82 151.13 0)
+			(at 72.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8448,7 +8494,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 148.59 0)
+			(at 72.39 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8458,7 +8504,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 144.78 0)
+			(at 72.39 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8469,7 +8515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 144.78 0)
+			(at 72.39 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8480,7 +8526,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 144.78 0)
+			(at 72.39 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,8 +8553,102 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 35.56 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f18d7ba9-b934-4aa7-944d-81113ecb78f2")
+		(property "Reference" "D189"
+			(at 35.56 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "H24VL10B"
+			(at 35.56 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 35.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
+			(at 35.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
+			(at 35.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20617912"
+			(at 35.56 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c6fb41e-43b7-4d5d-9e6a-596b50b5c748")
+		)
+		(pin "2"
+			(uuid "fc46a6bd-6793-4ddf-9624-f76e5ab94977")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "D193")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "D189")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "HL_Amplifier_Operational:OPA4388xD")
-		(at 99.06 140.97 0)
+		(at 87.63 138.43 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8518,7 +8658,7 @@
 		(dnp no)
 		(uuid "f2d60a49-a4c4-48af-b953-a91ac7c9edcc")
 		(property "Reference" "U16"
-			(at 99.06 137.16 0)
+			(at 87.63 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8529,7 +8669,7 @@
 			)
 		)
 		(property "Value" "OPA4388ID(UMW)"
-			(at 99.06 144.78 0)
+			(at 87.63 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8540,7 +8680,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 99.06 140.97 0)
+			(at 87.63 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8551,7 +8691,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4388.pdf"
-			(at 99.06 140.97 0)
+			(at 87.63 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +8702,7 @@
 			)
 		)
 		(property "Description" "Quad 10 MHz, zero-drift, zero-crossover, rail-to-rail input/output operational amplifier, 2.5-5.5 V, SOIC-14"
-			(at 99.06 140.97 0)
+			(at 87.63 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8573,7 +8713,7 @@
 			)
 		)
 		(property "LCSC" "C22469438"
-			(at 99.06 140.97 0)
+			(at 87.63 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8754,7 +8894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 210.82 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8787,7 +8927,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C1525"
 			(at 210.82 120.65 0)
 			(hide yes)
 			(show_name no)

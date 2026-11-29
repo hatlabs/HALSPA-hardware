@@ -62,10 +62,10 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.2,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
-          "pad_connection": 1,
+          "min_thickness": 0.15,
+          "pad_connection": 3,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -83,11 +83,11 @@
       ],
       "drc_exclusions": [
         [
-          "footprint_type_mismatch|153880000|160010000|d3faadb1-da32-4b2c-b5f3-9026293ef2b0|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|252660000|97810000|d3faadb1-da32-4b2c-b5f3-9026293ef2b0|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "footprint_type_mismatch|176022000|160010000|eab3c3a3-1db5-4f1e-8f4a-3bf07949c138|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|256410000|84650000|eab3c3a3-1db5-4f1e-8f4a-3bf07949c138|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -551,7 +551,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.3,
+        "clearance": 0.1,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -570,7 +570,6 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
         "diff_pair_gap": 0.4,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -594,6 +593,7 @@
         "tuning_profile": ""
       },
       {
+        "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_width": 0.2182,
         "name": "Diff90ohm",
@@ -603,7 +603,6 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.3,
         "name": "Digital",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
@@ -614,7 +613,6 @@
         "via_drill": 0.3
       },
       {
-        "clearance": 0.3,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 5,
@@ -641,7 +639,6 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.3,
         "diff_pair_gap": 0.4,
         "diff_pair_width": 0.2,
         "line_style": 0,
@@ -1200,7 +1197,7 @@
         "uuid": "7eeba806-440e-4671-bc07-69fe183910a7"
       }
     ],
-    "used_designators": "#FLG1-2,#FLG23",
+    "used_designators": "#FLG1-2,#FLG23,#PWR397,U65",
     "variants": []
   },
   "sheets": [

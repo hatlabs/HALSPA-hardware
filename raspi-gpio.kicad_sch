@@ -16740,7 +16740,7 @@
 		(uuid "04a4b18a-3e6a-41b6-b0d6-f3c7ccc46ac7")
 	)
 	(label "GPIO17"
-		(at 226.06 63.5 180)
+		(at 187.96 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16750,7 +16750,7 @@
 		(uuid "07cac3ab-90ce-4bbc-9100-b85a0d88c771")
 	)
 	(label "GPIO7"
-		(at 187.96 86.36 180)
+		(at 226.06 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16790,7 +16790,7 @@
 		(uuid "0fa5aea6-eee7-4436-aaec-4e45c4d63659")
 	)
 	(label "GPIO23"
-		(at 226.06 86.36 180)
+		(at 187.96 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16830,7 +16830,7 @@
 		(uuid "175f7198-851a-45fb-99f5-c924a7db7229")
 	)
 	(label "GPIO16"
-		(at 226.06 60.96 180)
+		(at 226.06 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16840,7 +16840,7 @@
 		(uuid "176830fa-e34c-4d6c-bd5e-141450cf8808")
 	)
 	(label "GPIO8"
-		(at 187.96 96.52 180)
+		(at 187.96 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16850,7 +16850,7 @@
 		(uuid "1891bfbc-7121-4a1b-8529-5380c34fcd00")
 	)
 	(label "GPIO9"
-		(at 187.96 99.06 180)
+		(at 187.96 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16900,7 +16900,7 @@
 		(uuid "2fc11070-a85d-4a23-98a3-ab9a778bb6fd")
 	)
 	(label "GPIO26"
-		(at 226.06 101.6 180)
+		(at 226.06 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16930,7 +16930,7 @@
 		(uuid "391bc390-bb41-4ce9-a751-fe8b91dfaaad")
 	)
 	(label "GPIO10"
-		(at 187.96 101.6 180)
+		(at 187.96 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16950,7 +16950,7 @@
 		(uuid "3dfa8d7f-0ccc-43f3-a7b3-787b45309736")
 	)
 	(label "GPIO12"
-		(at 187.96 114.3 180)
+		(at 226.06 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16970,7 +16970,7 @@
 		(uuid "4560eec7-9f39-4c7d-ab73-f8db19e3e002")
 	)
 	(label "GPIO20"
-		(at 226.06 78.74 180)
+		(at 226.06 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17010,7 +17010,7 @@
 		(uuid "4ea758c4-362b-49b4-820b-8b28f875d2fa")
 	)
 	(label "GPIO22"
-		(at 226.06 83.82 180)
+		(at 187.96 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17090,7 +17090,7 @@
 		(uuid "5fc9c66b-86ff-4c30-b790-24e2d4f1882e")
 	)
 	(label "GPIO19"
-		(at 226.06 68.58 180)
+		(at 226.06 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17130,7 +17130,7 @@
 		(uuid "6e18f5fd-4a97-4ded-a306-79e816560b7d")
 	)
 	(label "GPIO25"
-		(at 226.06 99.06 180)
+		(at 187.96 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17140,7 +17140,7 @@
 		(uuid "7286390a-ff85-4656-b972-be4ae7156dcb")
 	)
 	(label "GPIO13"
-		(at 187.96 116.84 180)
+		(at 226.06 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17250,7 +17250,7 @@
 		(uuid "92b6956b-e1a5-4229-97dd-120e6b315fd7")
 	)
 	(label "GPIO5"
-		(at 187.96 81.28 180)
+		(at 226.06 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17260,7 +17260,7 @@
 		(uuid "93078ca8-8132-4ba5-8a48-536684a7f9d8")
 	)
 	(label "GPIO1"
-		(at 187.96 63.5 180)
+		(at 226.06 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17270,7 +17270,7 @@
 		(uuid "93613cd0-2f78-4e18-a03d-b089dc86c33f")
 	)
 	(label "GPIO27"
-		(at 226.06 104.14 180)
+		(at 187.96 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17280,7 +17280,7 @@
 		(uuid "941a7652-f14a-464f-8713-8b36b874d08b")
 	)
 	(label "GPIO18"
-		(at 226.06 66.04 180)
+		(at 187.96 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17340,7 +17340,7 @@
 		(uuid "a17f0c67-585f-46dc-97ef-7e6e55940992")
 	)
 	(label "GPIO6"
-		(at 187.96 83.82 180)
+		(at 226.06 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17350,7 +17350,7 @@
 		(uuid "a3cf20de-96a5-4d1c-ab62-fcdda04b266b")
 	)
 	(label "GPIO0"
-		(at 187.96 60.96 180)
+		(at 226.06 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17360,7 +17360,7 @@
 		(uuid "a4507397-342f-4dd6-ac02-bc045d63bad1")
 	)
 	(label "GPIO3"
-		(at 187.96 68.58 180)
+		(at 187.96 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17370,7 +17370,7 @@
 		(uuid "a4a0a49c-d9bc-4e6a-b7e2-62585c4d637e")
 	)
 	(label "GPIO2"
-		(at 187.96 66.04 180)
+		(at 187.96 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17390,7 +17390,7 @@
 		(uuid "aaaefba4-a5a2-4de8-936e-6557e634d4e7")
 	)
 	(label "GPIO21"
-		(at 226.06 81.28 180)
+		(at 226.06 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17520,7 +17520,7 @@
 		(uuid "cd6d4cef-05e7-4afa-932a-801bfa0f6a03")
 	)
 	(label "GPIO11"
-		(at 187.96 104.14 180)
+		(at 187.96 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17530,7 +17530,7 @@
 		(uuid "cdca27d2-8c13-4014-b351-8ffa0b5ead5f")
 	)
 	(label "GPIO4"
-		(at 187.96 78.74 180)
+		(at 187.96 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17550,7 +17550,7 @@
 		(uuid "d40abf62-85af-4e9d-a32b-98730112bd29")
 	)
 	(label "GPIO14"
-		(at 187.96 119.38 180)
+		(at 187.96 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17620,7 +17620,7 @@
 		(uuid "f33ccac5-9388-4db3-aeca-1bef47e236db")
 	)
 	(label "GPIO15"
-		(at 187.96 121.92 180)
+		(at 187.96 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17630,7 +17630,7 @@
 		(uuid "f4fe093e-fb9a-4fcb-84c0-6f65bf2fc958")
 	)
 	(label "GPIO24"
-		(at 226.06 96.52 180)
+		(at 187.96 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
