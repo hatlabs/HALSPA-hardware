@@ -3130,7 +3130,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
