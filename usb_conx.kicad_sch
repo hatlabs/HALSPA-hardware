@@ -3372,6 +3372,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 213.36 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47273637-6e41-4859-b3dc-6be47cfc0f79")
 		)

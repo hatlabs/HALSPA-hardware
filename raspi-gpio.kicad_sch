@@ -18351,6 +18351,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 193.04 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e76d0c13-8df9-4fb8-8187-2b7c4d80d0d2")
 		)
@@ -18521,6 +18532,17 @@
 			)
 		)
 		(property "LCSC" "C22390021"
+			(at 231.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
 			(at 231.14 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -18859,6 +18881,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 193.04 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49b3e6ef-d908-40e2-a783-5bd64d6d14de")
 		)
@@ -18950,6 +18983,17 @@
 			)
 		)
 		(property "LCSC" "C22390021"
+			(at 193.04 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
 			(at 193.04 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19587,6 +19631,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 231.14 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "529490fa-fb82-4d07-b0bc-d5221c7dc724")
 		)
@@ -19835,6 +19890,17 @@
 			)
 		)
 		(property "LCSC" "C22390021"
+			(at 193.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
 			(at 193.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -20254,6 +20320,17 @@
 			)
 		)
 		(property "LCSC" "C22390021"
+			(at 231.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
 			(at 231.14 83.82 0)
 			(hide yes)
 			(show_name no)
