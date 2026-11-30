@@ -3983,6 +3983,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 104.14 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e27779b3-0443-43d2-9810-2c231a969aa5")
 		)
@@ -4100,7 +4111,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-10.16;270"
+		(property "JLCPCB_CORRECTION" "1.27;10.16;270"
 			(at 276.86 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5297,6 +5308,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 134.62 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e63d7ea-ebcd-4d78-ab98-bed0904556fe")
 		)
@@ -5933,6 +5955,17 @@
 			)
 		)
 		(property "LCSC" "C22466373"
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
 			(at 124.46 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7141,6 +7174,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 63.5 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e098793d-dba1-4000-a8dd-39d15f180733")
 		)
@@ -7236,6 +7280,17 @@
 			)
 		)
 		(property "LCSC" "C22466373"
+			(at 73.66 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
 			(at 73.66 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7532,6 +7587,17 @@
 			)
 		)
 		(property "LCSC" "C22466373"
+			(at 114.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
 			(at 114.3 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7841,6 +7907,17 @@
 			)
 		)
 		(property "LCSC" "C22466373"
+			(at 144.78 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
 			(at 144.78 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8364,6 +8441,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 83.82 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12e5e1e0-2cf0-4cef-ac2f-f535fd9817bf")
 		)
@@ -8459,6 +8547,17 @@
 			)
 		)
 		(property "LCSC" "C22466373"
+			(at 93.98 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
 			(at 93.98 104.14 0)
 			(hide yes)
 			(show_name no)
