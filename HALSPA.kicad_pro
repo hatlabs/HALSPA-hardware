@@ -594,8 +594,8 @@
       },
       {
         "clearance": 0.2,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.2182,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.2631,
         "name": "Diff90ohm",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
@@ -926,7 +926,7 @@
       "/~{UFLT}": [
         "Digital"
       ],
-      "Net-(FH1-~)": [
+      "Net-(J2-Pin_2)": [
         "Power"
       ],
       "SCL": [
