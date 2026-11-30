@@ -253410,9 +253410,6 @@
 				)
 			)
 		)
-		(component_classes
-			(class "fine_pitch")
-		)
 		(property ki_fp_filters "RQF0009A")
 		(path "/025d7156-b273-4ebf-9273-69060ea78a25/0b93010e-7186-4c56-8cf0-7650ecdc2789/9c548faf-b03c-41ed-a294-5e32d5913e54")
 		(sheetname "/Board Power/Buck 5V/")
@@ -329187,9 +329184,6 @@
 					(thickness 0.15)
 				)
 			)
-		)
-		(component_classes
-			(class "fine_pitch")
 		)
 		(property ki_fp_filters "RQF0009A")
 		(path "/8a7bd3c3-3783-4a08-9c22-bb373aae5663/b99533d9-3b4f-461f-95f4-04c4f9d347c7/7b67b815-2c33-4e82-b191-c3bb5863ae7b")
@@ -603193,9 +603187,6 @@
 					(thickness 0.15)
 				)
 			)
-		)
-		(component_classes
-			(class "fine_pitch")
 		)
 		(property ki_fp_filters "RQF0009A")
 		(path "/8a7bd3c3-3783-4a08-9c22-bb373aae5663/3b017fe7-4da4-47f0-996e-c80c0d6dd0eb/42c6fd29-fcea-49b3-b018-1d7439e13e85")
