@@ -1002700,7 +1002700,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Use JLCPCB JLC0416H-7628 stackup"
+	(gr_text "Use JLCPCB JLC04161H-7628 stackup"
 		(at 231.58 206.51 0)
 		(layer "Cmts.User")
 		(uuid "92a29a8e-bf95-4fd8-948c-8c678f7e703d")
