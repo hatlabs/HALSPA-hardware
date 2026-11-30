@@ -1812,6 +1812,17 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "1.27;1.27;270"
+			(at 167.64 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "851e2e03-88fc-46fd-a775-e2d7c6d2b49a")
 		)
@@ -2083,6 +2094,17 @@
 			)
 		)
 		(property "LCSC" "C36658"
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
 			(at 127 96.52 0)
 			(hide yes)
 			(show_name no)
