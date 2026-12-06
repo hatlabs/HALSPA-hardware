@@ -15420,7 +15420,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-13.97;270"
+		(property "JLCPCB_CORRECTION" "1.22;13.97;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30235,6 +30235,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dfe6ea60-edf5-413f-ab7e-99a628b34bc5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a269c30-f2e1-46f1-a7ee-7a1b839192a9")
 			(effects
 				(font
 					(size 1 1)
@@ -98229,6 +98242,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e16a95eb-0354-43c7-83bd-43e3bbb1e69d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Potentiometer*")
 		(path "/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d/195ae72f-6f90-44a5-8b05-95c0776ea307")
 		(sheetname "/ADC/ADS1115 1/")
@@ -103780,6 +103806,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1e15b0a9-338a-42ef-99de-b88cfd890459")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be9f45e1-e1a9-4a0d-922d-81563f94386f")
 			(effects
 				(font
 					(size 1 1)
@@ -129163,6 +129202,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ba6e5b3f-26de-4113-8c24-d9b955f09666")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75744d57-6b66-4d96-a5e0-dd2a7884d3be")
 			(effects
 				(font
 					(size 1 1)
@@ -162360,7 +162412,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;-26.67;270"
+		(property "JLCPCB_CORRECTION" "0;24.13;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -170079,6 +170131,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb0fcba2-da58-49b3-88aa-211458340f6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a26d7be-dcbe-4960-a511-1ad1cce74fba")
 			(effects
 				(font
 					(size 1 1)
@@ -223239,6 +223304,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4977f3f6-9e93-4373-ac86-c7276bf7730d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Potentiometer*")
 		(path "/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893/4ae1d4a4-485b-4809-8d1b-436286dac174")
 		(sheetname "/ADC/ADS1115 2/")
@@ -252671,6 +252749,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9e2fd59-6e87-40e3-b7b8-6bd02a3fb6a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;-0.087;0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cbd067f-c403-4bf4-9ac4-48545a8f0c6b")
 			(effects
 				(font
 					(size 1 1)
@@ -305454,6 +305545,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de4124e8-ff89-4fbe-9021-8e4a0032a0e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23* *SC*70*")
 		(path "/8a7bd3c3-3783-4a08-9c22-bb373aae5663/e3bbb823-378e-479b-b487-992af39023d2/2fac6489-707e-4a6e-8f6c-e8bc0f087a0e")
 		(sheetname "/DUT Power/eFuse 2/")
@@ -306459,6 +306563,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "754b8c75-e7df-416b-8e5e-7c4ad6d21f57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05690968-54f9-403f-a76d-760488f74b82")
 			(effects
 				(font
 					(size 1 1)
@@ -327558,6 +327675,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ff9a87e2-bfa3-40f1-8817-641277f4db12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;-0.087;0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce0ca857-7866-491a-b08c-9333076c8158")
 			(effects
 				(font
 					(size 1 1)
@@ -359614,6 +359744,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2c437a98-26c4-4dfc-885b-7ec84ccf255f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "586c0941-5345-42d3-8dbd-18f9125f8c03")
 			(effects
 				(font
 					(size 1 1)
@@ -401118,6 +401261,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aa87441e-8311-4198-9721-025ed5ce2370")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6995719-1724-498c-b7df-de993d846da3")
 			(effects
 				(font
 					(size 1 1)
@@ -446440,6 +446596,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b32893a-6789-4dd8-8425-c7c2ecc827c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23* *SC*70*")
 		(path "/8a7bd3c3-3783-4a08-9c22-bb373aae5663/bdd06149-f2cd-411d-9834-295c431deac0/2fac6489-707e-4a6e-8f6c-e8bc0f087a0e")
 		(sheetname "/DUT Power/eFuse 1/")
@@ -491365,7 +491534,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;0;180"
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -496861,7 +497030,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;-2.54;270"
+		(property "JLCPCB_CORRECTION" "0;2.54;270"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -500923,6 +501092,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e370e721-9435-4110-989e-b59e87ec56e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5738162f-7483-412a-84b4-470f13a53a7c")
 			(effects
 				(font
 					(size 1 1)
@@ -578806,6 +578988,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f62088ba-7654-44a3-9264-4b21b3dcaaa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/df0dddf1-f85e-4929-aa20-d1404765faf3/a62a468c-7b7d-420d-8a95-2ce5b20d661b/e36dadd6-963b-4948-bc5a-94b8a69aa40d")
 		(sheetname "/RS-485/RS-485 1/")
@@ -595789,6 +595984,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;-0.087;0"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ced01ce3-2d37-4e5d-8fac-3bde12e4593f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "RQF0009A")
 		(path "/8a7bd3c3-3783-4a08-9c22-bb373aae5663/3b017fe7-4da4-47f0-996e-c80c0d6dd0eb/42c6fd29-fcea-49b3-b018-1d7439e13e85")
 		(sheetname "/DUT Power/DUT Buck 5V/")
@@ -599310,6 +599518,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a9e9a27-ddb8-4b98-9b71-7d5bf44f60fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cdf3113d-b417-4a48-bbf3-80c217b3ff39")
 			(effects
 				(font
 					(size 1 1)
@@ -605609,6 +605830,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4b025725-9993-4e52-9595-ed9a568d1ab0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f114e04a-64bc-4e67-92ed-cd6a8ecc1243")
 			(effects
 				(font
 					(size 1 1)
@@ -680073,7 +680307,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;-2.54;270"
+		(property "JLCPCB_CORRECTION" "0;2.54;270"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -682104,7 +682338,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;-26.67;270"
+		(property "JLCPCB_CORRECTION" "0;24.13;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -715489,7 +715723,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-11.43;270"
+		(property "JLCPCB_CORRECTION" "1.27;11.43;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -800471,6 +800705,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;90"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c63d556-777d-455f-a32a-80e7648872ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Potentiometer*")
 		(path "/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893/195ae72f-6f90-44a5-8b05-95c0776ea307")
 		(sheetname "/ADC/ADS1115 2/")
@@ -821909,7 +822156,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;0;180"
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -847401,6 +847648,19 @@
 				)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "-0.315;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "666098e3-3884-43a4-8c69-7e704cc1e131")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "SOT*223*")
 		(path "/025d7156-b273-4ebf-9273-69060ea78a25/70f35db7-4b44-482e-8c3a-8633b5a2bfe9")
 		(sheetname "/Board Power/")
@@ -849717,6 +849977,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f0a07bf3-d105-44cf-b5e2-a0eee6be4623")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "1.27;1.27;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78331559-ac6d-43b5-b2b4-7c47d307cf7a")
 			(effects
 				(font
 					(size 1 1)
@@ -854743,7 +855016,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;-26.67;270"
+		(property "JLCPCB_CORRECTION" "0;24.13;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -865464,6 +865737,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5a4b18ba-d373-46d0-871a-434c98f3fa78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/46acceae-4ea0-46a5-a584-514959be1e76")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -865830,6 +866117,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4761fb1a-0ea2-456a-885e-32262ebb5c3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "02f37182-8a3b-4bea-8bb9-f123bf8aedb8")
 			(effects
 				(font
 					(size 1 1)
@@ -867845,6 +868146,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "59f8b5c5-e95a-4380-af1e-761322680b1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/93528cc8-9ea6-4e83-9001-dc55f14534f1/94e92d81-db52-4b46-9736-4379a2d97051")
 		(sheetname "/Analog IO/Analog MUX 3/")
@@ -868864,6 +869179,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "885e86c3-04ff-43d2-990c-8494fe090d76")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/021e8be3-d4c1-454d-a86a-34dee07ef26b")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -869431,7 +869760,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -871255,6 +871584,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "40836921-66b3-4eb4-9675-73aa032e57dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/287cd379-f4b2-4841-8e8b-7f585dc4b968")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -871643,7 +871986,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -872151,7 +872494,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -872659,7 +873002,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -874307,7 +874650,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -874897,6 +875240,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f663c608-713e-4006-90ab-5a558ce3ccbe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/d2563b9c-21b7-43a8-ad57-d0568fac8495/1a3d9d75-fc54-4894-8a6a-c5b6a33959d5")
 		(sheetname "/USB serial interface/")
@@ -875243,7 +875600,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -875754,7 +876111,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -877745,6 +878102,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bbe745a7-3577-4dce-b572-93698d7b9930")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/3e131f2a-dbd5-4c45-87ea-4e6b43df983f/9a4d0e88-2ccb-49d9-b97d-eaecb61de3c6")
 		(sheetname "/Digital IO/")
@@ -878069,6 +878440,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6097f463-2d30-4e07-8403-a65626c1ec1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "13403887-af60-413b-9da3-6bc705ff5603")
 			(effects
 				(font
 					(size 1 1)
@@ -878580,6 +878965,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "dbb2e915-90aa-46fb-b72c-1803a664c5a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "dbe3a6e7-2a3f-42ec-864f-fec3888e689d")
 			(effects
 				(font
 					(size 1 1)
@@ -880624,6 +881023,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8abe6d2b-716c-4ac2-a23d-cb6f1c58402a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/b6c02d55-474a-4f77-8f6b-a9c865313f54")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -882434,6 +882847,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4cd853be-1309-446e-9516-921182093b9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/93528cc8-9ea6-4e83-9001-dc55f14534f1/46acceae-4ea0-46a5-a584-514959be1e76")
 		(sheetname "/Analog IO/Analog MUX 3/")
@@ -883740,6 +884167,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e348037-8a8f-4546-b8b1-2f0c27ed841e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/e4f423f0-e90b-4685-9935-3d103c3d91f9")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -884520,7 +884961,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -885233,6 +885674,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "daf33455-848e-478d-bf56-701835539a7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f455353d-22c1-469a-b717-6acdd05ff5d3")
 			(effects
 				(font
 					(size 1 1)
@@ -886146,6 +886601,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0a9f2e55-bf64-4bc3-a12d-3ab98007d00b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/d60c1020-d2cb-4d48-a4f2-2128439747bd/d88768c8-d499-4fa8-ac31-166316efd644")
 		(sheetname "/Raspberry Pi GPIO/")
@@ -886470,6 +886939,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "371d943b-5ac0-465b-b745-23168d8d5d5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4e77b5ed-e107-4e50-b595-a227bf11c41e")
 			(effects
 				(font
 					(size 1 1)
@@ -887209,7 +887692,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -888766,6 +889249,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "975d0990-82c7-4ed9-a876-52a1131d79e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/47d24875-8df4-4f2a-9eb7-424cf9f25e0d/4304b6a7-6777-41d5-bf80-5a857b1f4ba6")
 		(sheetname "/Level Shifting/")
@@ -889090,6 +889587,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "070ea57f-92f6-46f5-97d5-401e252a4451")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5d09c465-a3ef-4647-a113-b7fedd04c4f6")
 			(effects
 				(font
 					(size 1 1)
@@ -889762,7 +890273,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -890466,6 +890977,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2fd36c17-ba6a-48d9-b959-c1c947f544a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f47f1745-09f0-413b-8623-5b6c190a4a40")
 			(effects
 				(font
 					(size 1 1)
@@ -893271,6 +893796,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "31f7d362-a0c2-4431-84d0-dd1f57775d98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/8b39b11a-fe78-4846-84e3-ff13436e4cf3/606c95bc-9873-4888-8498-6779b70051ab")
 		(sheetname "/Control Header/")
@@ -894931,6 +895470,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37bc0b83-37ba-48df-8938-3e4e972b2740")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/47d24875-8df4-4f2a-9eb7-424cf9f25e0d/1c882e04-8ba2-4fa7-9984-a16ff5b88864")
 		(sheetname "/Level Shifting/")
@@ -895264,6 +895817,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "4898501f-c044-4b74-9e9e-a95db52d61ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "34031c0a-7790-40ff-8e1c-c00935605283")
 			(effects
 				(font
 					(size 1 1)
@@ -895964,6 +896531,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "722cc2b5-f99c-4994-b814-72cff89ab0c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/3e131f2a-dbd5-4c45-87ea-4e6b43df983f/05b0d407-c202-4806-a619-91991d957680")
 		(sheetname "/Digital IO/")
@@ -896297,6 +896878,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "45a3cc4a-f27c-4fc2-90b9-e3a936661d52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3039f184-0275-4399-8ee7-1d9ce74ab79f")
 			(effects
 				(font
 					(size 1 1)
@@ -896679,6 +897274,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "50ca4e07-5a50-4371-9558-87bc4fa7807a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/183183b6-f68e-4c50-bf3a-f8488e2a08da/e0e0c176-72ac-4f7f-956b-4d968a9729d8")
 		(sheetname "/CAN FD/")
@@ -897003,6 +897612,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c1ea3332-f9f3-4991-8a75-5a15e5209cf1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4d92dc21-1b13-4a0f-984b-8fbf986c3d77")
 			(effects
 				(font
 					(size 1 1)
@@ -897531,6 +898154,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ce8eed05-d07c-46a6-95fa-c03a4995217a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/93528cc8-9ea6-4e83-9001-dc55f14534f1/a7a51d5f-5f1e-4d5b-a982-c5d0a33de4f2")
 		(sheetname "/Analog IO/Analog MUX 3/")
@@ -897906,6 +898543,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "20ce2a41-d530-4f2a-a279-3f3a80ff4d29")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4ad56de8-ba59-4574-9e40-447f43bf19e8")
 			(effects
 				(font
 					(size 1 1)
@@ -900040,6 +900691,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3a003dce-e378-41b6-9d7b-a2d416e2bf5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16/5acc39fc-2fb9-4a09-b4e8-85eaf39af396")
 		(sheetname "/MCU 1/")
@@ -900565,7 +901230,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -901479,7 +902144,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -902357,6 +903022,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "260ad792-1b66-4975-95c5-f8bc3e2881dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2afa6e08-8012-4db4-b6a4-dcef88846432")
 			(effects
 				(font
 					(size 1 1)
@@ -904630,7 +905309,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -905674,7 +906353,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -908033,7 +908712,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-24.13;270"
+		(property "JLCPCB_CORRECTION" "1.27;24.13;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -910261,6 +910940,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0bba4479-237a-4040-a097-91c06e3d8e65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/90140ac2-7238-4ff5-89d2-abb252787ea8")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -910649,7 +911342,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-10.16;270"
+		(property "JLCPCB_CORRECTION" "1.27;10.16;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -912287,7 +912980,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-10.16;270"
+		(property "JLCPCB_CORRECTION" "1.27;10.16;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -914538,7 +915231,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-24.13;270"
+		(property "JLCPCB_CORRECTION" "1.27;24.13;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -917235,6 +917928,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0866c6f1-f5e2-4e2c-8ccf-16ee613b2d21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/90140ac2-7238-4ff5-89d2-abb252787ea8")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -917610,6 +918317,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9d731050-dc48-456c-b3e2-3a7146a0e4d4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b7d118ec-9764-4c0c-89c8-639a8ce382a2")
 			(effects
 				(font
 					(size 1 1)
@@ -918197,6 +918918,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "04d8b4ad-e59f-48a8-919f-68dd9d1354c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8ec80182-8a8d-44d1-aae6-dde9b3e281f8")
 			(effects
 				(font
 					(size 1 1)
@@ -918847,6 +919582,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "fb0687d6-4ac5-4d94-a708-d70678f7cd66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e5576ed5-a6ca-46e1-ad1b-9475967c9c1a")
 			(effects
 				(font
 					(size 1 1)
@@ -921399,6 +922148,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "67b231b1-7a03-49f5-b268-e1bc9775f99c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/93528cc8-9ea6-4e83-9001-dc55f14534f1/90140ac2-7238-4ff5-89d2-abb252787ea8")
 		(sheetname "/Analog IO/Analog MUX 3/")
@@ -922100,6 +922863,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "988868ef-e0b7-4a99-8946-b2555c00ba5d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/46acceae-4ea0-46a5-a584-514959be1e76")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -922475,6 +923252,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "835f06a2-0213-487e-bf19-9b80776a6af5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3ebe0a4b-b0ef-4e84-86f2-178a74aeb474")
 			(effects
 				(font
 					(size 1 1)
@@ -923375,6 +924166,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab081eed-bcdd-4f5e-8d8f-64844cb18d06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16/8dd0f9ad-35d1-4129-abce-ef6e8c3f73c2")
 		(sheetname "/MCU 1/")
@@ -923699,6 +924504,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "905d6ef6-bb64-4da4-b3cf-00b9a2ff94cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "086c9fb5-6093-4684-8e77-e0919c4fb66a")
 			(effects
 				(font
 					(size 1 1)
@@ -925998,6 +926817,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2bf0b2d7-cd05-4128-ac32-81ff506cfe3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/3e131f2a-dbd5-4c45-87ea-4e6b43df983f/ff162269-1460-4c7b-8cfa-540113c14cf7")
 		(sheetname "/Digital IO/")
@@ -926523,6 +927356,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ba1ce264-aba2-421d-85eb-ed4dd94050d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/d60c1020-d2cb-4d48-a4f2-2128439747bd/5eccca35-c0a3-49af-a1e7-3349edabf02c")
 		(sheetname "/Raspberry Pi GPIO/")
@@ -926847,6 +927694,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a2c418e1-ef79-4f09-bc58-cfa198033e14")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "db6e58e5-7a6a-407c-b16e-82a1baf0b6b1")
 			(effects
 				(font
 					(size 1 1)
@@ -927188,6 +928049,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "76c4c2b1-29d8-4ae2-b21b-f54fb40b07fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ee8fa2c9-54d1-4f33-a6ad-3b547abfd8d8")
 			(effects
 				(font
 					(size 1 1)
@@ -927880,6 +928755,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ce7e9d27-9f44-490b-b9b5-d8fc2e5c592e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3b3b99d7-b382-4e31-827b-2c515ae85b40")
 			(effects
 				(font
 					(size 1 1)
@@ -929409,7 +930298,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -930414,7 +931303,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -931118,6 +932007,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "89f55e82-113b-4e37-9af7-deb7bfc7fed9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0d4c052-bb05-497e-82da-9f6e2782fe45")
 			(effects
 				(font
 					(size 1 1)
@@ -932952,6 +933855,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "898caa72-d4e6-4504-a7f1-12e058a68e62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/021e8be3-d4c1-454d-a86a-34dee07ef26b")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -933340,7 +934257,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -934254,7 +935171,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -934981,6 +935898,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0ad71df4-d45d-4a8e-ad21-392a2ad926e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "29eee7d6-042d-40a5-8552-8d75c5edd53e")
 			(effects
 				(font
 					(size 1 1)
@@ -936218,6 +937149,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7c926c07-2054-4f70-90bb-70e9b6086359")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/59dd24a4-adfb-44de-8e54-6eb8023dd64e/90c5489a-bf3e-4357-a001-26952e823c39")
 		(sheetname "/Power Connectors/")
@@ -936922,6 +937867,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f138e24e-9b1d-4ccf-84aa-9de340a9aa5f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "80cc7f00-d5a3-4530-abee-be3315579466")
 			(effects
 				(font
 					(size 1 1)
@@ -938216,6 +939175,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0ad64baf-e848-473b-a286-52030ad8665e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/d60c1020-d2cb-4d48-a4f2-2128439747bd/34a0d3cf-0547-4891-8d76-a67b202e27fd")
 		(sheetname "/Raspberry Pi GPIO/")
@@ -939044,6 +940017,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7ba7b68b-4f73-46cb-8cec-92e32b5f4278")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/df0dddf1-f85e-4929-aa20-d1404765faf3/cc1ba0fb-a13b-4e22-ab60-a00b505ad8dd/491b7b59-063d-436a-9e8e-445e4efba134")
 		(sheetname "/RS-485/RS-485 2/")
@@ -939368,6 +940355,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0cf43512-f02f-454d-b924-be92615cabcd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5259e5a4-e376-45de-bd22-6e2135f15a0e")
 			(effects
 				(font
 					(size 1 1)
@@ -939919,6 +940920,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "952d91cc-d767-4326-967b-e7e52c00e758")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b17780d6-fdc3-440b-abc4-3e446940d024")
 			(effects
 				(font
 					(size 1 1)
@@ -940791,6 +941806,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e633fc1c-bd3b-4827-88de-bbbbf9e4e0c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/3e131f2a-dbd5-4c45-87ea-4e6b43df983f/6c840f99-101c-4877-bffc-f5ce331417fb")
 		(sheetname "/Digital IO/")
@@ -941424,6 +942453,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "83950089-4b2b-4a43-9648-5d6a56a793eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "001bc9e7-3099-4eb6-84a9-837853841939")
 			(effects
 				(font
 					(size 1 1)
@@ -943507,7 +944550,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -944449,6 +945492,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1c923188-fa72-4228-8564-a5ba63136c68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/d56e2d2a-95a0-404d-8d60-37655adbaaeb")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -944815,6 +945872,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8d9e1ad7-e8e9-4f59-9ef3-404a6385da7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3d853c6a-bdd8-42fc-8136-c9052a07156d")
 			(effects
 				(font
 					(size 1 1)
@@ -945554,7 +946625,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -946753,6 +947824,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "22b44906-72e6-4f39-800d-6c449c4afd66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4376e929-c4d9-481c-a3f4-05b8a4d3b8bb")
 			(effects
 				(font
 					(size 1 1)
@@ -948535,6 +949620,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e00d066b-4c6d-462d-8158-7c18dd6d3cf3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/287cd379-f4b2-4841-8e8b-7f585dc4b968")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -948923,7 +950022,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-10.16;270"
+		(property "JLCPCB_CORRECTION" "1.27;10.16;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -951167,6 +952266,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ac5431e4-5303-4ad4-8efe-59ef42e01d0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/8b39b11a-fe78-4846-84e3-ff13436e4cf3/76f48878-3999-4ec6-8a72-97491c767a81")
 		(sheetname "/Control Header/")
@@ -952921,6 +954034,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7158095d-18ff-4fc6-9a7d-6d85e5ded854")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/f2d397a4-57b8-4dfd-ad0e-3ee5ac65fe16/6f79480b-adb9-45fa-b904-77183d083eb0")
 		(sheetname "/MCU 1/")
@@ -953750,6 +954877,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "18f9b171-7ae6-4f60-b8f8-4a2e8b0577a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/d60c1020-d2cb-4d48-a4f2-2128439747bd/847120ef-b1e8-4420-9728-ed36aa96ccef")
 		(sheetname "/Raspberry Pi GPIO/")
@@ -954384,6 +955525,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d9fb2cb0-7366-4bde-9730-c2df4b9b79da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bfb940ec-83ab-4b62-ab94-fae7130e27c8")
 			(effects
 				(font
 					(size 1 1)
@@ -955304,6 +956459,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a98ae869-39d0-4369-a194-02579acd706c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0be0e0dc-426c-4ac1-841f-9e5e0ac69138")
 			(effects
 				(font
 					(size 1 1)
@@ -957259,6 +958428,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a4c33f14-9382-4ce1-9120-ec0a8f4591cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c3f8fa30-c4da-4b02-8f48-336ad011ce8f")
 			(effects
 				(font
 					(size 1 1)
@@ -959528,6 +960711,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e52a270-dbca-4fae-b5bb-252a8fb6d378")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/e4f423f0-e90b-4685-9935-3d103c3d91f9")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -961739,6 +962936,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bee5224b-8aa2-4c4d-a6eb-24ab3fcaabec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/021e8be3-d4c1-454d-a86a-34dee07ef26b")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -962114,6 +963325,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5834c6e3-7da6-43c2-b2d7-51bf292b8318")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "779c95df-5f8b-4865-abde-e79ef5c94908")
 			(effects
 				(font
 					(size 1 1)
@@ -962868,7 +964093,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -963699,6 +964924,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "878a7065-a8e9-4fb2-b505-0f5839b6f8e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "USON*2.5x1.0mm*P0.5mm*FlowThrough*")
 		(path "/47d24875-8df4-4f2a-9eb7-424cf9f25e0d/232e8577-cbec-4f2c-89e6-f49acb7a2e96")
 		(sheetname "/Level Shifting/")
@@ -964032,6 +965271,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "de8c4df0-fc87-41a7-9b7d-e9ef4a0c3a2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47943ee0-0f96-43b4-9027-01f2990c304b")
 			(effects
 				(font
 					(size 1 1)
@@ -964870,6 +966123,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "427842c9-2def-4960-a556-66ad944721ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0ccca17e-16b2-46ee-a148-aa9ab5793dbf")
 			(effects
 				(font
 					(size 1 1)
@@ -966010,7 +967277,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -966843,7 +968110,7 @@
 		(units
 			(unit
 				(name "A")
-				(pins "2" "1")
+				(pins "1" "2")
 			)
 		)
 		(attr smd)
@@ -967146,7 +968413,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-11.43;270"
+		(property "JLCPCB_CORRECTION" "1.27;11.43;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -968377,6 +969644,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "91d83d97-4f9d-4826-85eb-d80d3fcf9b95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/884a68a7-a98a-499d-b804-4c3e5a6711fb/94e92d81-db52-4b46-9736-4379a2d97051")
 		(sheetname "/Analog IO/Analog MUX 2/")
@@ -968765,7 +970046,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-2.54;270"
+		(property "JLCPCB_CORRECTION" "1.27;2.54;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -972071,7 +973352,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-5.08;270"
+		(property "JLCPCB_CORRECTION" "1.27;5.08;270"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -973115,7 +974396,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -974628,7 +975909,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -975219,6 +976500,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4469b77-82e8-4a93-8c2b-cfcc030317c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/e4f423f0-e90b-4685-9935-3d103c3d91f9")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -975602,6 +976897,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "20b397ce-8778-42da-a0c3-db3098a9e318")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/287cd379-f4b2-4841-8e8b-7f585dc4b968")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -975968,6 +977277,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0f6d8749-7549-4388-b0cf-1ec8159e74fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "519eea2f-2d74-495b-9550-66e2446b7c7a")
 			(effects
 				(font
 					(size 1 1)
@@ -977978,6 +979301,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0fe86e71-62d6-4160-bc9f-84d1bcea981a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/6bf2b6cc-eb81-4d9f-a81d-b7f6cfd4faa9/a7a51d5f-5f1e-4d5b-a982-c5d0a33de4f2")
 		(sheetname "/Analog IO/Analog MUX 1/")
@@ -978858,6 +980195,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0;0;180"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ec0446ed-fc22-406c-939f-887ea25d8364")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?323*")
 		(path "/c1640104-e93c-4dad-89ee-86b02155c684/7f1d0812-6a9e-4744-8af9-695086760ff2/a7a51d5f-5f1e-4d5b-a982-c5d0a33de4f2")
 		(sheetname "/Analog IO/Analog MUX 4/")
@@ -979459,7 +980810,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-10.16;270"
+		(property "JLCPCB_CORRECTION" "1.27;10.16;270"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -980572,7 +981923,7 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-13.97;270"
+		(property "JLCPCB_CORRECTION" "1.22;13.97;270"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -981991,6 +983342,20 @@
 				(justify mirror)
 			)
 		)
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2cad79de-21a7-442b-9760-73d070afc40f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "SOT?23*")
 		(path "/df0dddf1-f85e-4929-aa20-d1404765faf3/cc1ba0fb-a13b-4e22-ab60-a00b505ad8dd/e36dadd6-963b-4948-bc5a-94b8a69aa40d")
 		(sheetname "/RS-485/RS-485 2/")
@@ -982377,6 +983742,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9cc9d01e-f6e6-4c01-8729-48f73e3eb5cc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB_CORRECTION" "0;0;270"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "594b8cf6-0aed-4beb-85bb-d63e1fe89f4a")
 			(effects
 				(font
 					(size 1 1)
