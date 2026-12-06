@@ -3599,7 +3599,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;0;180"
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
 			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3716,7 +3716,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "0;0;180"
+		(property "JLCPCB_CORRECTION" "0.055;0;180"
 			(at 165.1 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +4144,7 @@
 				)
 			)
 		)
-		(property "JLCPCB_CORRECTION" "1.27;-3.81;270"
+		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
 			(at 238.76 77.47 0)
 			(hide yes)
 			(show_name no)
