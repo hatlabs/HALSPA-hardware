@@ -4217,10 +4217,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "4e4a1969-4eee-47dc-b014-ab031958bdea")
 		(property "Reference" "J14"
 			(at 158.75 97.79 0)

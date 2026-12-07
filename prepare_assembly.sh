@@ -31,4 +31,4 @@ kikit fab jlcpcb \
     ${BOARD}-panel.kicad_pcb \
     assembly-panel
 
-rm -f ${BOARD}-panel.*
+rm -f ${BOARD}-panel.* "~${BOARD}-panel.kicad_pro.lck"
