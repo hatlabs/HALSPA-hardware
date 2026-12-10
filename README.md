@@ -15,3 +15,8 @@ files. The Gerbers do not carry the stackup, so set it in the JLCPCB order:
   In1.Cu ground plane) uses 0.2631 mm tracks with a 0.15 mm gap: 90 Ω
   differential on this stackup, from the JLCPCB impedance calculator. On another
   stackup the impedance is wrong; JLC04161H-3313 gives about 66 Ω.
+
+The `JLCPCB_CORRECTION` values of bottom-side parts need a KiKit with
+[yaqwsx/KiKit PR 953](https://github.com/yaqwsx/KiKit/pull/953), which applies
+them in the component-side frame on both sides. KiKit 1.8.1 as released places
+those parts 2×|Y| off, up to 48 mm.
