@@ -11911,7 +11911,7 @@
 			)
 		)
 		(property "Value" "H5VL10B"
-			(at 135.89 153.67000000000002 90)
+			(at 135.89 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
