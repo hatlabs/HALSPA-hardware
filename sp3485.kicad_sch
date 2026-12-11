@@ -2554,7 +2554,7 @@
 		(uuid "acf9f917-f3be-435b-aa06-2b19357a4456")
 	)
 	(label "DI"
-		(at 238.76 40.64 180)
+		(at 165.1 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2574,7 +2574,7 @@
 		(uuid "d64164ab-b5a2-413f-bddb-431f8407ae40")
 	)
 	(label "RO"
-		(at 238.76 38.1 180)
+		(at 165.1 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2594,7 +2594,7 @@
 		(uuid "ebfda3a4-0ea7-4e51-a825-593c86c032d7")
 	)
 	(label "~{RE}"
-		(at 238.76 45.72 180)
+		(at 165.1 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2604,7 +2604,7 @@
 		(uuid "f8327a34-d89d-4b62-9e10-10f0d11092ad")
 	)
 	(label "DE"
-		(at 238.76 43.18 180)
+		(at 165.1 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3155,7 +3155,7 @@
 	)
 	(symbol
 		(lib_id "HL_Power_Protection:TPD4E05U06DQA")
-		(at 243.84 43.18 0)
+		(at 170.18 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3165,7 +3165,7 @@
 		(dnp no)
 		(uuid "491b7b59-063d-436a-9e8e-445e4efba134")
 		(property "Reference" "U83"
-			(at 247.65 41.91 0)
+			(at 173.99 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3176,7 +3176,7 @@
 			)
 		)
 		(property "Value" "TPD4E05U06DQAR"
-			(at 247.65 44.45 0)
+			(at 173.99 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3187,7 +3187,7 @@
 			)
 		)
 		(property "Footprint" "HL_Package_SON:USON-10_2.5x1.0mm_P0.5mm_FlowThrough"
-			(at 243.84 43.18 0)
+			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3198,7 +3198,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0c15d1c4b149ef029b0347bbd38767df.pdf?productCode=C22390021"
-			(at 243.84 43.18 0)
+			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3209,7 +3209,7 @@
 			)
 		)
 		(property "Description" "4-channel unidirectional ESD protection array, 5 V, DFN2510-10"
-			(at 243.84 43.18 0)
+			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3220,7 +3220,7 @@
 			)
 		)
 		(property "LCSC" "C22390021"
-			(at 243.84 43.18 0)
+			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3231,7 +3231,7 @@
 			)
 		)
 		(property "JLCPCB_CORRECTION" "0;0;270"
-			(at 243.84 43.18 0)
+			(at 170.18 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,7 +4329,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 238.76 48.26 0)
+		(at 165.1 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4339,7 +4339,7 @@
 		(dnp no)
 		(uuid "f8a53758-cf20-4067-a08e-3e576d616493")
 		(property "Reference" "#PWR0454"
-			(at 238.76 54.61 0)
+			(at 165.1 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4350,7 +4350,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.76 52.07 0)
+			(at 165.1 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4360,7 +4360,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4371,7 +4371,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4382,7 +4382,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 238.76 48.26 0)
+			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

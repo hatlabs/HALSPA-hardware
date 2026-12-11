@@ -1175,7 +1175,7 @@
         "uuid": "7eeba806-440e-4671-bc07-69fe183910a7"
       }
     ],
-    "used_designators": "#FLG1-2,#FLG23,#PWR397,U65",
+    "used_designators": "#FLG1-2,#FLG23,#PWR292,#PWR294,#PWR297-298,#PWR302-303,#PWR307-309,#PWR370-371,#PWR387-391,#PWR396-397,#PWR423,#PWR449,#PWR451,#PWR464-471,U65",
     "variants": []
   },
   "sheets": [
