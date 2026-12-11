@@ -2324,6 +2324,12 @@
 		(uuid "2a9e4e4f-6b32-4925-bc7e-edfd95a778ab")
 	)
 	(junction
+		(at 34.29 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02423707-beae-4d16-be38-b08e0aebd489")
+	)
+	(junction
 		(at 207.01 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2372,13 +2378,19 @@
 		(uuid "3451ed42-bdd3-4e74-bee8-64a77e7fed28")
 	)
 	(junction
+		(at 39.37 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "370ada10-e913-4c70-ade6-3a379da5bdc6")
+	)
+	(junction
 		(at 139.7 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3d32da53-13e8-4461-9cf3-1b3cbafbc60a")
 	)
 	(junction
-		(at 49.53 80.01)
+		(at 53.34 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42312526-1d9a-4a3d-8daf-36974eb7417d")
@@ -2390,7 +2402,7 @@
 		(uuid "44b52790-edc3-4f0f-9541-c19be94aee54")
 	)
 	(junction
-		(at 49.53 82.55)
+		(at 53.34 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "471f93f1-4b63-4e4e-a925-3ada7b25f51c")
@@ -2406,6 +2418,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59d7dc07-fa53-4fcb-9865-eab3e7efdf0e")
+	)
+	(junction
+		(at 24.13 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7782e27a-cd90-449e-b2e7-ebceaf4f33d4")
 	)
 	(junction
 		(at 152.4 118.11)
@@ -2438,16 +2456,10 @@
 		(uuid "b621840e-1769-42a7-ba1a-9db1f12dd896")
 	)
 	(junction
-		(at 35.56 50.8)
+		(at 29.21 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "be64517c-5b5e-4898-a96f-4c786b6091b1")
-	)
-	(junction
-		(at 25.4 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bfd511e0-f3d3-4ee5-9677-546f4572a60b")
+		(uuid "c37198c7-9556-451b-a1fc-e502f0cb01b0")
 	)
 	(junction
 		(at 74.93 68.58)
@@ -2456,7 +2468,7 @@
 		(uuid "cd5319b3-2422-408c-b490-21bc981f121c")
 	)
 	(junction
-		(at 49.53 77.47)
+		(at 53.34 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0256f28-e622-463c-bf70-86df9758f6fd")
@@ -2478,12 +2490,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d727a564-6e20-4224-84d1-2beca7852a05")
-	)
-	(junction
-		(at 45.72 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dec14f13-e8b5-4c36-bf13-f490af50d851")
 	)
 	(wire
 		(pts
@@ -2507,7 +2513,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 74.93) (xy 49.53 77.47)
+			(xy 53.34 74.93) (xy 53.34 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2554,6 +2560,16 @@
 			(type default)
 		)
 		(uuid "091fa181-19ad-43a4-9e1e-fa61a719091b")
+	)
+	(wire
+		(pts
+			(xy 24.13 82.55) (xy 24.13 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0adbd629-cf5f-485c-b439-92733e77aec4")
 	)
 	(wire
 		(pts
@@ -2607,7 +2623,17 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 82.55) (xy 49.53 85.09)
+			(xy 29.21 80.01) (xy 40.64 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f292a4-bdcf-4588-a8ab-d6a20868cfe4")
+	)
+	(wire
+		(pts
+			(xy 53.34 82.55) (xy 53.34 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2694,6 +2720,16 @@
 			(type default)
 		)
 		(uuid "2caca41f-d9e6-4392-b5b0-3ef9571b626a")
+	)
+	(wire
+		(pts
+			(xy 21.59 77.47) (xy 34.29 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd98b83-018f-4eea-8ec3-2de4b70c31ef")
 	)
 	(wire
 		(pts
@@ -2797,6 +2833,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 74.93) (xy 39.37 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f531d36-3ecb-458c-949a-5e9906908b10")
+	)
+	(wire
+		(pts
 			(xy 151.13 148.59) (xy 152.4 148.59)
 		)
 		(stroke
@@ -2817,7 +2863,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 77.47) (xy 49.53 80.01)
+			(xy 53.34 77.47) (xy 53.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2887,16 +2933,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 45.72) (xy 55.88 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5844b490-5eec-471a-a7e3-982860d431e3")
-	)
-	(wire
-		(pts
 			(xy 102.87 68.58) (xy 102.87 93.98)
 		)
 		(stroke
@@ -2904,6 +2940,16 @@
 			(type default)
 		)
 		(uuid "5a71e54b-8acd-4b70-8e70-82068e078782")
+	)
+	(wire
+		(pts
+			(xy 21.59 82.55) (xy 24.13 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b0631fd-ecd1-495e-8c50-4e739e6dcf77")
 	)
 	(wire
 		(pts
@@ -3007,6 +3053,16 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 82.55) (xy 40.64 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fa3a0db-0a0d-4f43-a9ce-1d995ffb9711")
+	)
+	(wire
+		(pts
 			(xy 69.85 63.5) (xy 69.85 64.77)
 		)
 		(stroke
@@ -3044,6 +3100,16 @@
 			(type default)
 		)
 		(uuid "778cdac5-e599-48d9-8880-a7897257f557")
+	)
+	(wire
+		(pts
+			(xy 21.59 80.01) (xy 29.21 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77a16737-6ed8-4ec7-9421-b73aca98a117")
 	)
 	(wire
 		(pts
@@ -3237,6 +3303,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 77.47) (xy 40.64 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96dbb993-c84b-4ebe-ae3c-75f8b82088c4")
+	)
+	(wire
+		(pts
 			(xy 196.85 96.52) (xy 207.01 96.52)
 		)
 		(stroke
@@ -3307,16 +3383,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 45.72) (xy 35.56 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a593f702-8681-48b4-857b-14f2397bbdc2")
-	)
-	(wire
-		(pts
 			(xy 134.62 120.65) (xy 135.89 120.65)
 		)
 		(stroke
@@ -3337,6 +3403,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 74.93) (xy 40.64 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac065881-103c-4ef8-9ce8-a120039437f7")
+	)
+	(wire
+		(pts
 			(xy 134.62 74.93) (xy 134.62 82.55)
 		)
 		(stroke
@@ -3344,16 +3420,6 @@
 			(type default)
 		)
 		(uuid "ac76ca84-87c3-4e0d-9315-1b5ab3f459c1")
-	)
-	(wire
-		(pts
-			(xy 17.78 50.8) (xy 55.88 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad018f86-0e27-43f6-bdbc-1c77a660734c")
 	)
 	(wire
 		(pts
@@ -3374,6 +3440,26 @@
 			(type default)
 		)
 		(uuid "b157ffe1-733b-4d11-9bcc-5a1a787dd3d3")
+	)
+	(wire
+		(pts
+			(xy 34.29 77.47) (xy 34.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b30ce7dc-0914-43a7-893b-b37fdff0f18a")
+	)
+	(wire
+		(pts
+			(xy 29.21 80.01) (xy 29.21 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b50e8806-c65d-41c1-a85a-b1605151df5a")
 	)
 	(wire
 		(pts
@@ -3487,23 +3573,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 80.01) (xy 49.53 82.55)
+			(xy 53.34 80.01) (xy 53.34 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "db0f319c-ef83-4ffe-bd76-a9deac96b49b")
-	)
-	(wire
-		(pts
-			(xy 25.4 45.72) (xy 25.4 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de891a29-be00-4fc6-b2f6-35073e7dc244")
 	)
 	(wire
 		(pts
@@ -3567,16 +3643,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 45.72) (xy 45.72 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e940447d-0c6d-4282-9042-85082219a77d")
-	)
-	(wire
-		(pts
 			(xy 189.23 93.98) (xy 172.72 93.98)
 		)
 		(stroke
@@ -3615,6 +3681,16 @@
 		)
 		(uuid "f45b923c-0b9d-4e53-b5be-ec350b1d68e3")
 	)
+	(wire
+		(pts
+			(xy 39.37 74.93) (xy 39.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5601c34-10c2-4abd-bd22-efea7dc7b012")
+	)
 	(label "AINr3"
 		(at 113.03 161.29 180)
 		(effects
@@ -3624,16 +3700,6 @@
 			(justify right bottom)
 		)
 		(uuid "037fce41-ef7c-4795-872e-eaa9d6ac8f00")
-	)
-	(label "AINc0"
-		(at 25.4 38.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0d1988ab-059e-4ed1-8d45-4a576793f0fc")
 	)
 	(label "AINr2"
 		(at 124.46 96.52 0)
@@ -3726,7 +3792,7 @@
 		(uuid "3ff2b75e-415c-48db-8f0c-c3447f7feffc")
 	)
 	(label "AINc1"
-		(at 36.83 80.01 180)
+		(at 21.59 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3766,7 +3832,7 @@
 		(uuid "7dec7d41-a45a-4a49-9141-d70462c191a6")
 	)
 	(label "AINc0"
-		(at 36.83 82.55 180)
+		(at 21.59 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3865,18 +3931,8 @@
 		)
 		(uuid "b6a8d5b6-66d3-485e-8109-8fbaf4ba5975")
 	)
-	(label "AINc1"
-		(at 35.56 38.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bddaf3c4-c647-4e95-81ad-623fc30dd5b2")
-	)
 	(label "AINc2"
-		(at 36.83 77.47 180)
+		(at 21.59 77.47 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3896,16 +3952,6 @@
 		(uuid "c96d4978-5500-406f-9eb5-8c0265b395c5")
 	)
 	(label "AINc3"
-		(at 55.88 38.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb4db820-f132-43b2-8094-805b078c3e0c")
-	)
-	(label "AINc3"
 		(at 134.62 60.96 180)
 		(effects
 			(font
@@ -3914,16 +3960,6 @@
 			(justify right bottom)
 		)
 		(uuid "cedd5a8b-adb6-44e9-a2a1-092ad2bbd1c6")
-	)
-	(label "AINc2"
-		(at 45.72 38.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d0f5270b-543e-4bfd-b8ef-802c6f9fdbe0")
 	)
 	(label "AIN1"
 		(at 213.36 93.98 180)
@@ -3936,7 +3972,7 @@
 		(uuid "d1c3db48-0814-456f-961f-d2154ce588d3")
 	)
 	(label "AINc3"
-		(at 36.83 74.93 180)
+		(at 21.59 74.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4047,7 +4083,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 55.88 41.91 90)
+		(at 39.37 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4057,7 +4093,7 @@
 		(dnp no)
 		(uuid "06ef467d-eb8b-4019-a7f8-3e7513c621c3")
 		(property "Reference" "D191"
-			(at 55.88 54.61 90)
+			(at 39.37 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4067,7 +4103,7 @@
 			)
 		)
 		(property "Value" "H24VL10B"
-			(at 55.88 57.15 90)
+			(at 39.37 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4077,7 +4113,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 55.88 41.91 0)
+			(at 39.37 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4088,7 +4124,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
-			(at 55.88 41.91 0)
+			(at 39.37 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4099,7 +4135,7 @@
 			)
 		)
 		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
-			(at 55.88 41.91 0)
+			(at 39.37 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4110,7 +4146,7 @@
 			)
 		)
 		(property "LCSC" "C20617912"
-			(at 55.88 41.91 0)
+			(at 39.37 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4345,7 +4381,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 25.4 41.91 90)
+		(at 24.13 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4355,7 +4391,7 @@
 		(dnp no)
 		(uuid "101c4a1c-9ab4-4e07-88c3-89f376f632a4")
 		(property "Reference" "D188"
-			(at 25.4 54.61 90)
+			(at 24.13 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4365,7 +4401,7 @@
 			)
 		)
 		(property "Value" "H24VL10B"
-			(at 25.4 57.15 90)
+			(at 24.13 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4375,7 +4411,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 25.4 41.91 0)
+			(at 24.13 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4422,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
-			(at 25.4 41.91 0)
+			(at 24.13 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,7 +4433,7 @@
 			)
 		)
 		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
-			(at 25.4 41.91 0)
+			(at 24.13 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4408,7 +4444,7 @@
 			)
 		)
 		(property "LCSC" "C20617912"
-			(at 25.4 41.91 0)
+			(at 24.13 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5003,6 +5039,89 @@
 				)
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
 					(reference "RV9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f2235ff-a49f-40c2-a17d-a758c79e944e")
+		(property "Reference" "#PWR0307"
+			(at 29.21 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1d7f8e0-0117-4989-b5da-f5a39e72b092")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "#PWR0308")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
@@ -5826,6 +5945,89 @@
 				)
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
 					(reference "RV10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52303491-c149-4349-9b87-08b97a6f2f80")
+		(property "Reference" "#PWR0371"
+			(at 39.37 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5681163e-edae-41ef-b6c5-f6d45cb2c866")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "#PWR0423")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "#PWR0371")
 					(unit 1)
 				)
 			)
@@ -6835,87 +7037,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 17.78 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "963523e3-bbe8-4a9b-8081-a5392d74ebdd")
-		(property "Reference" "#PWR0368"
-			(at 17.78 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 17.78 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 17.78 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 17.78 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 17.78 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4527a045-542a-4f7a-973f-1903a270e24a")
-		)
-		(instances
-			(project "HALSPA"
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
-					(reference "#PWR0369")
-					(unit 1)
-				)
-				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
-					(reference "#PWR0368")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 69.85 82.55 0)
 		(mirror y)
 		(unit 1)
@@ -7080,7 +7201,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
-		(at 44.45 77.47 0)
+		(at 48.26 77.47 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7091,7 +7212,7 @@
 		(dnp no)
 		(uuid "a288c597-bb94-4ebe-8001-5dd60f449785")
 		(property "Reference" "J22"
-			(at 43.18 68.58 0)
+			(at 46.99 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7101,7 +7222,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05_Pin"
-			(at 43.18 71.12 0)
+			(at 46.99 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7111,7 +7232,7 @@
 			)
 		)
 		(property "Footprint" "HL_Connector_Pad_2.54mm:Pad_2x04_P2.54_1.7x1.7_Rect-Oct"
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7122,7 +7243,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,7 +7254,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,7 +7265,7 @@
 			)
 		)
 		(property "THT_LCSC" ""
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7154,7 +7275,7 @@
 			)
 		)
 		(property "LCSC" "C492421"
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7165,7 +7286,7 @@
 			)
 		)
 		(property "JLCPCB_CORRECTION" "1.27;3.81;270"
-			(at 44.45 77.47 0)
+			(at 48.26 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7371,6 +7492,89 @@
 				)
 				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
 					(reference "#PWR0175")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ada500ab-27ea-49f2-aeae-68df8901a6c6")
+		(property "Reference" "#PWR0302"
+			(at 24.13 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 24.13 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "607638b7-408c-4e7f-91c3-2c6cf550497b")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "#PWR0303")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -7984,7 +8188,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 45.72 41.91 90)
+		(at 34.29 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7994,7 +8198,7 @@
 		(dnp no)
 		(uuid "c8435492-6d7c-4ec5-96db-62677f51b9d2")
 		(property "Reference" "D190"
-			(at 45.72 54.61 90)
+			(at 34.29 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8004,7 +8208,7 @@
 			)
 		)
 		(property "Value" "H24VL10B"
-			(at 45.72 57.15 90)
+			(at 34.29 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8014,7 +8218,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 45.72 41.91 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,7 +8229,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
-			(at 45.72 41.91 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8036,7 +8240,7 @@
 			)
 		)
 		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
-			(at 45.72 41.91 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8047,7 +8251,7 @@
 			)
 		)
 		(property "LCSC" "C20617912"
-			(at 45.72 41.91 0)
+			(at 34.29 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8218,6 +8422,89 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 34.29 91.44 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d54f7669-79b2-4e9e-890a-42ca72d79c47")
+		(property "Reference" "#PWR0309"
+			(at 34.29 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 34.29 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 34.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5ebeac3-e6a0-4363-905f-128eccce5ef3")
+		)
+		(instances
+			(project "HALSPA"
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/1500ebc1-0d01-4231-ba8c-9a8727fae893"
+					(reference "#PWR0370")
+					(unit 1)
+				)
+				(path "/7eeba806-440e-4671-bc07-69fe183910a7/f863d577-5163-4667-a0b3-93abcffbcf80/e2db82f5-5de5-4c0b-9bb4-4c6c7f22ca6d"
+					(reference "#PWR0309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 118.11 115.57 270)
 		(mirror x)
@@ -8315,7 +8602,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 49.53 85.09 0)
+		(at 53.34 85.09 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8327,7 +8614,7 @@
 		(fields_autoplaced yes)
 		(uuid "d9cf3e9a-ac9b-4c00-9211-1346ef58e866")
 		(property "Reference" "#PWR0168"
-			(at 49.53 91.44 0)
+			(at 53.34 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8338,7 +8625,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 90.17 0)
+			(at 53.34 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8348,7 +8635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 85.09 0)
+			(at 53.34 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8359,7 +8646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 85.09 0)
+			(at 53.34 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8370,7 +8657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 85.09 0)
+			(at 53.34 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8675,7 +8962,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 35.56 41.91 90)
+		(at 29.21 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8685,7 +8972,7 @@
 		(dnp no)
 		(uuid "f18d7ba9-b934-4aa7-944d-81113ecb78f2")
 		(property "Reference" "D189"
-			(at 35.56 54.61 90)
+			(at 29.21 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8695,7 +8982,7 @@
 			)
 		)
 		(property "Value" "H24VL10B"
-			(at 35.56 57.15 90)
+			(at 29.21 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8705,7 +8992,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 35.56 41.91 0)
+			(at 29.21 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8716,7 +9003,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/14013f685d218d67c4810109b7680be5.pdf?productCode=C20617912"
-			(at 35.56 41.91 0)
+			(at 29.21 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8727,7 +9014,7 @@
 			)
 		)
 		(property "Description" "24V bidirectional TVS diode, 26pF, DFN1006-2L"
-			(at 35.56 41.91 0)
+			(at 29.21 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,7 +9025,7 @@
 			)
 		)
 		(property "LCSC" "C20617912"
-			(at 35.56 41.91 0)
+			(at 29.21 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
