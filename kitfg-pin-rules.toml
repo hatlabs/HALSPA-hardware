@@ -1,0 +1,143 @@
+# kitfg pin rules and symbol units for the HALSPA_v0.5.0 symbol in HL-KiCad's HL_Board.kicad_sym
+# (generate-kipart-input --pin-rules; the steps are in HL-KiCad's README, "DUT parts").
+# Pin types are as seen from an adapter (sandwich) schematic: HALSPA supplies the rails,
+# so they are power outputs. Pins whose function depends on the jig (mux pads, edge lines,
+# test signals) match no rule and are passive.
+
+# Every rail and ground pin goes to this unit, whatever its sheet. A top-level key must
+# come before the first table.
+power_unit = "POWER"
+
+# Every pin on the right of its unit, facing the DUT symbol, whose pins are all on the left.
+pin_side = "right"
+
+# Power. The rail and ground sets must stay as they are: they set pin numbering, and the
+# footprint's pad numbers follow it.
+[[rule]]
+pattern = '^(GND|AGND|DGND|PGND|VSS)'
+type = "power_in"
+power = "ground"
+
+[[rule]]
+pattern = '^\+.*V'
+type = "power_out"
+power = "rail"
+
+# Digital I/O through HALSPA's GPIO, expander, Pico and serial interfaces.
+[[rule]]
+pattern = '^r?GPIO\d+(_ADC\d+)?$'
+type = "bidirectional"
+
+[[rule]]
+pattern = '^P\d+r\d+$'
+type = "bidirectional"
+
+[[rule]]
+pattern = '^(PICO_SCL|PICO_SDA|SCK|RXD|TXD|BOOT|EN|DTRsj|RTSsj|CANH|CANL|MHL\+|MHL-)$'
+type = "bidirectional"
+
+[[rule]]
+pattern = '^~\{(DINT\d+|INT|PINT)\}$'
+type = "bidirectional"
+
+# Level shifter A and B sides: the TXS0108E senses direction, so either side can drive.
+[[rule]]
+pattern = '^(Ac|Bc)\d+$'
+type = "bidirectional"
+
+# Inputs: ADC and current-sense inputs, op-amp inputs, chip selects, enables, supply inputs.
+[[rule]]
+pattern = '^(AINc\d+|IN\d*|CS|~\{CS\}|UEN|Vin)$'
+type = "input"
+
+# Op-amp outputs. eFuse Vout is left passive: each eFuse has two Vout pins on one net.
+[[rule]]
+pattern = '^OUT\d*$'
+type = "output"
+
+# Symbol units. A pad's unit is the first table whose regex matches the sheet of its
+# footprint, as KiCad names it. The table order sets the unit numbers. Every rail and
+# ground pin goes to POWER (power_unit, at the top of the file), whatever its sheet.
+
+[[unit]]
+name = "POWER"
+
+[[unit]]
+name = "CTRL"
+sheets = ['^/Control Header/$']
+
+[[unit]]
+name = "LSW"
+sheets = ['^/DUT Power/(CLS|eFuse) \d+/$']
+
+[[unit]]
+name = "DIGIO"
+sheets = ['^/Digital IO/$']
+
+[[unit]]
+name = "ADC"
+sheets = ['^/ADC/']
+
+[[unit]]
+name = "CSA"
+sheets = ['^/Current Sense/']
+
+[[unit]]
+name = "LVLSHFT"
+sheets = ['^/Level Shifting/$']
+
+[[unit]]
+name = "ANAMUX_1"
+sheets = ['^/Analog IO/Analog MUX 1/$']
+
+[[unit]]
+name = "ANAMUX_2"
+sheets = ['^/Analog IO/Analog MUX 2/$']
+
+[[unit]]
+name = "ANAMUX_3"
+sheets = ['^/Analog IO/Analog MUX 3/$']
+
+[[unit]]
+name = "ANAMUX_4"
+sheets = ['^/Analog IO/Analog MUX 4/$']
+
+[[unit]]
+name = "OPAMP"
+sheets = ['^/Opamp/$']
+
+[[unit]]
+name = "USBSER"
+sheets = ['^/USB serial interface/$']
+
+[[unit]]
+name = "USBRAW"
+sheets = ['^/USB connector/$']
+
+[[unit]]
+name = "MCU_1"
+sheets = ['^/MCU 1/$']
+
+[[unit]]
+name = "RPIGPIO"
+sheets = ['^/Raspberry Pi GPIO/$']
+
+[[unit]]
+name = "EDGE"
+sheets = ['^/Edge Connectors/$']
+
+[[unit]]
+name = "VREF"
+sheets = ['^/Voltage Reference/$']
+
+[[unit]]
+name = "CAN"
+sheets = ['^/CAN FD/$']
+
+[[unit]]
+name = "RS485_1"
+sheets = ['^/RS-485/RS-485 1/$']
+
+[[unit]]
+name = "RS485_2"
+sheets = ['^/RS-485/RS-485 2/$']
