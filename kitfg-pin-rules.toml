@@ -141,3 +141,67 @@ sheets = ['^/RS-485/RS-485 1/$']
 [[unit]]
 name = "RS485_2"
 sheets = ['^/RS-485/RS-485 2/$']
+
+# Sandwich features written into the HALSPA footprint. The footprint sits on the
+# sandwich's B.Cu rotated 180°, which maps a footprint point (x, y) to (-x, y)
+# on the sandwich; the frame values below are the HALSER sandwich's positions
+# mapped back through that placement.
+
+# Keep only the silkscreen of the headers along the board edges; the interior
+# stays empty for the DUT's markings.
+[[silkscreen.exclude]]
+position = [0, -6.5]
+size = [220, 145]
+
+# Jig frame: 260 x 200 mm outline centred on HALSPA, M3 holes 5 mm in from the
+# corners, three asymmetric tooling holes and three fiducials (on the sandwich's
+# top copper, so "back" here).
+[frame]
+size = [260, 200]
+corner_radius = 3
+
+[[frame.hole]]
+diameter = 3.2
+position = [-125, -95]
+
+[[frame.hole]]
+diameter = 3.2
+position = [125, -95]
+
+[[frame.hole]]
+diameter = 3.2
+position = [-125, 95]
+
+[[frame.hole]]
+diameter = 3.2
+position = [125, 95]
+
+[[frame.hole]]
+diameter = 1.152
+position = [115, -95]
+
+[[frame.hole]]
+diameter = 1.152
+position = [-115, -95]
+
+[[frame.hole]]
+diameter = 1.152
+position = [115, 95]
+
+[[frame.fiducial]]
+copper_diameter = 1
+mask_diameter = 2
+side = "back"
+position = [105, -95]
+
+[[frame.fiducial]]
+copper_diameter = 1
+mask_diameter = 2
+side = "back"
+position = [-110, -95]
+
+[[frame.fiducial]]
+copper_diameter = 1
+mask_diameter = 2
+side = "back"
+position = [110, 95]
