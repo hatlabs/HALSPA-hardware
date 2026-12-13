@@ -150,8 +150,8 @@ sheets = ['^/RS-485/RS-485 2/$']
 # Keep only the silkscreen of the headers along the board edges; the interior
 # stays empty for the DUT's markings.
 [[silkscreen.exclude]]
-position = [0, -6.5]
-size = [220, 145]
+position = [0, 0]
+size = [224, 163]
 
 # Jig frame: 260 x 200 mm outline centred on HALSPA, M3 holes 5 mm in from the
 # corners, three asymmetric tooling holes and three fiducials (on the sandwich's
